@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Singularity — Three.js Deterministic Shader Scene | Liyang Wan</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #03050a;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace;
+      color: #e2e8f0;
+      user-select: none;
+    }
+    #canvas-container {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    #back-portfolio {
+      position: fixed;
+      top: 18px;
+      left: 18px;
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.84);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #e0f2fe;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      backdrop-filter: blur(10px);
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+    #back-portfolio:hover {
+      background: rgba(2, 132, 199, 0.85);
+      border-color: rgba(125, 211, 252, 0.75);
+      transform: translateY(-1px);
+    }
+    body.headless #back-portfolio {
+      display: none !important;
+    }
+    /* Cinematic HUD Overlay (Rendered onto DOM, or toggled in headless mode) */
+    #cinematic-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 5.5% 4.5% 4%;
+      z-index: 10;
+    }
+    .hud-top, .hud-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: clamp(10px, 0.85vw, 15px);
+      color: rgba(148, 163, 184, 0.82);
+      text-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+    }
+    .hud-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(8, 15, 30, 0.55);
+      backdrop-filter: blur(6px);
+      border-radius: 4px;
+    }
+    .hud-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 10px #38bdf8;
+    }
+    .title-card {
+      position: absolute;
+      left: 4.5%;
+      bottom: 13%;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .title-card h1 {
+      font-size: clamp(24px, 3.2vw, 60px);
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: linear-gradient(95deg, #ffffff 0%, #7dd3fc 50%, #c084fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 0 28px rgba(56, 189, 248, 0.35));
+      margin-bottom: 6px;
+    }
+    .title-card p {
+      font-size: clamp(11px, 1vw, 18px);
+      letter-spacing: 0.32em;
+      color: rgba(186, 230, 253, 0.78);
+      text-transform: uppercase;
+    }
+    /* Interactive Preview Control Bar (Hidden automatically during Headless Render) */
+    #preview-controls {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 18px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 999px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      font-size: 13px;
+    }
+    body.headless #preview-controls {
+      display: none !important;
+    }
+    #preview-controls button {
+      background: #0284c7;
+      color: #fff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 12px;
+      transition: background 0.15s;
+    }
+    #preview-controls button:hover {
+      background: #0369a1;
+    }
+    #preview-controls input[type="range"] {
+      width: 240px;
+      accent-color: #38bdf8;
+      cursor: pointer;
+    }
+    .mono {
+      font-variant-numeric: tabular-nums;
+      font-family: 'JetBrains Mono', Consolas, monospace;
+    }
+    @media (max-width: 640px) {
+      #preview-controls {
+        width: 92vw;
+        gap: 8px;
+        padding: 8px 12px;
+      }
+      #preview-controls input[type="range"] {
+        width: 110px;
+        flex: 1;
+      }
+      .hud-top, .hud-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        font-size: 9px;
+      }
+    }
+  </style>
+
+  <!-- Three.js r164 + Postprocessing via ESM Import Map -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a id="back-portfolio" href="../index.html">← Portfolio</a>
+
+  <div id="canvas-container">
+    <!-- Cinematic Sci-Fi Telemetry HUD (Included in video render) -->
+    <div id="cinematic-overlay">
+      <div class="hud-top">
+        <div class="hud-badge">
+          <span class="hud-dot"></span>
+          <span>CHRONO-SYNTH // RENDER PIPELINE V2.4</span>
+        </div>
+        <div class="mono" id="hud-telemetry">CAM_FOV: 45.0° | BLOOM: ACTIVE | GPU: WEBGL2</div>
+      </div>
+
+      <div class="title-card" id="title-card">
+        <h1>QUANTUM SINGULARITY</h1>
+        <p>DETERMINISTIC THREE.JS + FFMPEG CLOUD RENDER</p>
+      </div>
+
+      <div class="hud-bottom">
+        <div class="mono" id="hud-phase">PHASE 01 // IGNITION SEQUENCE</div>
+        <div class="mono" id="hud-timecode">TC 00:00:00:00 [FRAME 0000]</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Scrubbing Bar (Only visible in normal browser preview, auto-hidden in headless mode) -->
+  <div id="preview-controls">
+    <button id="btn-toggle">Pause</button>
+    <input type="range" id="frame-slider" min="0" max="599" value="0" step="1" aria-label="Frame scrubber" />
+    <span class="mono" id="preview-status">Frame: 0 / 600 (0.00s)</span>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+    import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+    import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+    import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+
+    // 1. URL PARAMS & CONFIGURATION
+    const params = new URLSearchParams(window.location.search);
+    const IS_HEADLESS = params.get('headless') === '1' || window.__HEADLESS__ === true;
+    if (IS_HEADLESS) {
+      document.body.classList.add('headless');
+    }
+
+    let CONFIG = {
+      width: parseInt(params.get('width') || window.innerWidth, 10),
+      height: parseInt(params.get('height') || window.innerHeight, 10),
+      fps: parseInt(params.get('fps') || 60, 10),
+      duration: parseFloat(params.get('duration') || 10.0)
+    };
+    CONFIG.totalFrames = Math.round(CONFIG.fps * CONFIG.duration);
+
+    // 2. SCENE, CAMERA, RENDERER & POST-PROCESSING
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x02040a);
+    scene.fog = new THREE.FogExp2(0x02040a, 0.018);
+
+    const camera = new THREE.PerspectiveCamera(45, CONFIG.width / CONFIG.height, 0.1, 300);
+
+    const renderer = new THREE.WebGLRenderer({
+      antialias: true,
+      powerPreference: 'high-performance',
+      preserveDrawingBuffer: true
+    });
+    renderer.setSize(CONFIG.width, CONFIG.height);
+    renderer.setPixelRatio(IS_HEADLESS ? 1 : Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.15;
+    container.appendChild(renderer.domElement);
+
+    const renderTarget = new THREE.WebGLRenderTarget(CONFIG.width, CONFIG.height, {
+      type: THREE.HalfFloatType,
+      samples: 4
+    });
+    const composer = new EffectComposer(renderer, renderTarget);
+    composer.addPass(new RenderPass(scene, camera));
+
+    const bloomPass = new UnrealBloomPass(
+      new THREE.Vector2(CONFIG.width, CONFIG.height),
+      1.35,
+      0.55,
+      0.18
+    );
+    composer.addPass(bloomPass);
+
+    const CinematicShader = {
+      uniforms: {
+        tDiffuse: { value: null },
+        uTime: { value: 0.0 },
+        uAberration: { value: 0.0022 }
+      },
+      vertexShader: /* glsl */`
+        varying vec2 vUv;
+        void main() {
+          vUv = uv;
+          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        }
+      `,
+      fragmentShader: /* glsl */`
+        uniform sampler2D tDiffuse;
+        uniform float uTime;
+        uniform float uAberration;
+        varying vec2 vUv;
+
+        float hash(vec2 p) {
+          return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
+        }
+
+        void main() {
+          vec2 centered = vUv - 0.5;
+          float dist = length(centered);
+          vec2 offset = centered * uAberration * (0.5 + dist * 1.8);
+
+          float r = texture2D(tDiffuse, vUv + offset).r;
+          float g = texture2D(tDiffuse, vUv).g;
+          float b = texture2D(tDiffuse, vUv - offset).b;
+          vec3 color = vec3(r, g, b);
+
+          float vignette = smoothstep(0.95, 0.28, dist);
+          color *= mix(0.45, 1.0, vignette);
+
+          float grain = (hash(vUv * 500.0 + uTime * 13.7) - 0.5) * 0.022;
+          color += grain;
+
+          gl_FragColor = vec4(color, 1.0);
+        }
+      `
+    };
+    const cinematicPass = new ShaderPass(CinematicShader);
+    composer.addPass(cinematicPass);
+
+    // 3. 3D SCENE OBJECTS
+    const rootGroup = new THREE.Group();
+    scene.add(rootGroup);
+
+    const coreGeo = new THREE.IcosahedronGeometry(2.2, 16);
+    const coreMat = new THREE.ShaderMaterial({
+      uniforms: {
+        uTime: { value: 0 },
+        uPulse: { value: 0 },
+        uColorA: { value: new THREE.Color(0x0ea5e9) },
+        uColorB: { value: new THREE.Color(0xa855f7) },
+        uColorHot: { value: new THREE.Color(0xe0f2fe) }
+      },
+      vertexShader: /* glsl */`
+        uniform float uTime;
+        uniform float uPulse;
+        varying vec3 vNormal;
+        varying vec3 vPosition;
+        varying float vDisplacement;
+
+        float waveNoise(vec3 p, float t) {
+          float n = sin(p.x * 2.5 + t * 2.2) * cos(p.y * 2.5 - t * 1.8) * sin(p.z * 2.5 + t * 2.0);
+          n += 0.5 * sin(p.x * 5.2 - t * 3.5) * cos(p.z * 5.2 + t * 2.9);
+          return n;
+        }
+
+        void main() {
+          vNormal = normalize(normalMatrix * normal);
+          float disp = waveNoise(position, uTime) * (0.22 + uPulse * 0.25);
+          vDisplacement = disp;
+          vec3 newPos = position + normal * disp;
+          vPosition = (modelViewMatrix * vec4(newPos, 1.0)).xyz;
+          gl_Position = projectionMatrix * vec4(vPosition, 1.0);
+        }
+      `,
+      fragmentShader: /* glsl */`
+        uniform vec3 uColorA;
+        uniform vec3 uColorB;
+        uniform vec3 uColorHot;
+        uniform float uPulse;
+        varying vec3 vNormal;
+        varying vec3 vPosition;
+        varying float vDisplacement;
+
+        void main() {
+          vec3 viewDir = normalize(-vPosition);
+          float fresnel = pow(1.0 - max(dot(viewDir, normalize(vNormal)), 0.0), 2.4);
+          vec3 baseCol = mix(uColorA, uColorB, smoothstep(-0.3, 0.3, vDisplacement));
+          vec3 finalCol = mix(baseCol, uColorHot, fresnel * 0.85 + max(vDisplacement, 0.0) * 1.6);
+          finalCol *= (1.3 + uPulse * 1.2);
+          gl_FragColor = vec4(finalCol, 1.0);
+        }
+      `
+    });
+    const coreMesh = new THREE.Mesh(coreGeo, coreMat);
+    rootGroup.add(coreMesh);
+
+    const cageGeo = new THREE.IcosahedronGeometry(3.05, 2);
+    const cageMat = new THREE.MeshBasicMaterial({
+      color: 0x38bdf8,
+      wireframe: true,
+      transparent: true,
+      opacity: 0.35
+    });
+    const cageMesh = new THREE.Mesh(cageGeo, cageMat);
+    rootGroup.add(cageMesh);
+
+    const ringsGroup = new THREE.Group();
+    rootGroup.add(ringsGroup);
+    const rings = [];
+    const ringConfigs = [
+      { radius: 4.2, tube: 0.035, color: 0x38bdf8, speedX: 0.6, speedY: 0.9, speedZ: 0.2 },
+      { radius: 5.1, tube: 0.025, color: 0xc084fc, speedX: -0.8, speedY: 0.4, speedZ: 0.7 },
+      { radius: 6.3, tube: 0.04, color: 0x22d3ee, speedX: 0.3, speedY: -0.7, speedZ: -0.5 },
+      { radius: 7.8, tube: 0.02, color: 0x818cf8, speedX: -0.4, speedY: -0.5, speedZ: 0.9 }
+    ];
+
+    ringConfigs.forEach((cfg, idx) => {
+      const geo = new THREE.TorusGeometry(cfg.radius, cfg.tube, 16, 160);
+      const mat = new THREE.MeshStandardMaterial({
+        color: cfg.color,
+        emissive: cfg.color,
+        emissiveIntensity: 1.6,
+        roughness: 0.2,
+        metalness: 0.8
+      });
+      const mesh = new THREE.Mesh(geo, mat);
+      ringsGroup.add(mesh);
+      rings.push({ mesh, cfg, idx });
+    });
+
+    const SHARD_COUNT = 2400;
+    const shardGeo = new THREE.OctahedronGeometry(0.08, 0);
+    const shardMat = new THREE.MeshStandardMaterial({
+      color: 0xffffff,
+      emissive: 0x38bdf8,
+      emissiveIntensity: 1.2,
+      roughness: 0.1,
+      metalness: 0.9
+    });
+    const shardInstanced = new THREE.InstancedMesh(shardGeo, shardMat, SHARD_COUNT);
+    rootGroup.add(shardInstanced);
+
+    function mulberry32(seed) {
+      return function() {
+        let t = seed += 0x6D2B79F5;
+        t = Math.imul(t ^ t >>> 15, t | 1);
+        t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+    }
+    const rand = mulberry32(42069);
+
+    const shardData = [];
+    const dummy = new THREE.Object3D();
+    const colorPalette = [
+      new THREE.Color(0x38bdf8),
+      new THREE.Color(0x818cf8),
+      new THREE.Color(0xc084fc),
+      new THREE.Color(0x2dd4bf)
+    ];
+
+    for (let i = 0; i < SHARD_COUNT; i++) {
+      const orbitRadius = 4.8 + Math.pow(rand(), 1.4) * 26.0;
+      const angle0 = rand() * Math.PI * 2;
+      const speed = (0.25 + rand() * 0.85) * (i % 2 === 0 ? 1 : -1) * (8.0 / orbitRadius);
+      const ySpread = (rand() - 0.5) * 9.0 * (orbitRadius / 18.0);
+      const scale = 0.4 + rand() * 1.8;
+      const tilt = (rand() - 0.5) * 0.9;
+      const phase = rand() * Math.PI * 2;
+
+      shardData.push({ orbitRadius, angle0, speed, ySpread, scale, tilt, phase });
+      shardInstanced.setColorAt(i, colorPalette[i % colorPalette.length]);
+    }
+    shardInstanced.instanceColor.needsUpdate = true;
+
+    const gridHelperBottom = new THREE.GridHelper(120, 60, 0x0ea5e9, 0x0f172a);
+    gridHelperBottom.position.y = -11;
+    scene.add(gridHelperBottom);
+
+    const gridHelperTop = new THREE.GridHelper(120, 60, 0xa855f7, 0x0f172a);
+    gridHelperTop.position.y = 11;
+    scene.add(gridHelperTop);
+
+    const ambientLight = new THREE.AmbientLight(0x1e293b, 1.8);
+    scene.add(ambientLight);
+
+    const pointLightA = new THREE.PointLight(0x38bdf8, 60, 45);
+    const pointLightB = new THREE.PointLight(0xc084fc, 60, 45);
+    scene.add(pointLightA, pointLightB);
+
+    // 4. DETERMINISTIC FRAME STEPPING FUNCTION
+    const hudTelemetry = document.getElementById('hud-telemetry');
+    const hudPhase = document.getElementById('hud-phase');
+    const hudTimecode = document.getElementById('hud-timecode');
+    const titleCard = document.getElementById('title-card');
+    const previewStatus = document.getElementById('preview-status');
+    const frameSlider = document.getElementById('frame-slider');
+    frameSlider.max = CONFIG.totalFrames - 1;
+
+    function smoothstep(edge0, edge1, x) {
+      const t = Math.max(0, Math.min(1, (x - edge0) / (edge1 - edge0)));
+      return t * t * (3 - 2 * t);
+    }
+
+    function renderFrame(frameIndex) {
+      const t = frameIndex / CONFIG.fps;
+      const progress = (frameIndex % CONFIG.totalFrames) / CONFIG.totalFrames;
+      const loopAngle = progress * Math.PI * 2;
+      const pulse = Math.sin(progress * Math.PI) * Math.pow(Math.sin(progress * Math.PI * 2 + 0.5), 2);
+
+      coreMat.uniforms.uTime.value = t;
+      coreMat.uniforms.uPulse.value = pulse;
+      coreMesh.rotation.y = t * 0.45;
+      coreMesh.rotation.z = t * 0.25;
+
+      const cageScale = 1.0 + 0.08 * Math.sin(t * 3.0) + pulse * 0.15;
+      cageMesh.scale.setScalar(cageScale);
+      cageMesh.rotation.y = -t * 0.6;
+      cageMesh.rotation.x = t * 0.35;
+
+      for (let i = 0; i < rings.length; i++) {
+        const { mesh, cfg, idx } = rings[i];
+        mesh.rotation.x = t * cfg.speedX + idx * 0.7;
+        mesh.rotation.y = t * cfg.speedY + idx * 1.1;
+        mesh.rotation.z = t * cfg.speedZ;
+        const rScale = 1.0 + pulse * 0.12 * (idx % 2 === 0 ? 1 : -0.6);
+        mesh.scale.setScalar(rScale);
+      }
+
+      for (let i = 0; i < SHARD_COUNT; i++) {
+        const d = shardData[i];
+        const currentAngle = d.angle0 + t * d.speed;
+        const radialWave = 1.0 + 0.14 * Math.sin(t * 2.0 + d.phase) + pulse * 0.22;
+        const r = d.orbitRadius * radialWave;
+
+        const x = Math.cos(currentAngle) * r;
+        const z = Math.sin(currentAngle) * r;
+        const y = d.ySpread + Math.sin(t * 1.8 + d.phase) * 0.7 + x * Math.sin(d.tilt) * 0.25;
+
+        dummy.position.set(x, y, z);
+        dummy.rotation.set(t * 1.5 + d.phase, t * 2.1, currentAngle);
+        const s = d.scale * (0.85 + 0.35 * Math.sin(t * 4.0 + d.phase));
+        dummy.scale.setScalar(s);
+        dummy.updateMatrix();
+        shardInstanced.setMatrixAt(i, dummy.matrix);
+      }
+      shardInstanced.instanceMatrix.needsUpdate = true;
+
+      const gridOffset = (t * 6.0) % 2.0;
+      gridHelperBottom.position.z = gridOffset;
+      gridHelperTop.position.z = gridOffset;
+
+      pointLightA.position.set(Math.cos(t * 1.2) * 10, Math.sin(t * 0.9) * 5, Math.sin(t * 1.2) * 10);
+      pointLightB.position.set(Math.cos(-t * 1.1) * 10, Math.cos(t * 0.8) * 5, Math.sin(-t * 1.1) * 10);
+
+      const camDist = 17.5 - 6.5 * Math.sin(progress * Math.PI) + 2.0 * Math.cos(loopAngle * 2.0);
+      const camAzimuth = loopAngle + 0.35 * Math.sin(loopAngle * 2.0);
+      const camElevation = 3.2 * Math.sin(loopAngle) + 1.8 * Math.cos(loopAngle * 2.0);
+
+      camera.position.set(
+        Math.sin(camAzimuth) * camDist,
+        camElevation,
+        Math.cos(camAzimuth) * camDist
+      );
+      camera.lookAt(0, 0, 0);
+      camera.rotation.z += 0.14 * Math.sin(loopAngle * 2.0);
+
+      bloomPass.strength = 1.25 + pulse * 0.65;
+      cinematicPass.uniforms.uTime.value = t;
+      cinematicPass.uniforms.uAberration.value = 0.0018 + pulse * 0.0035;
+
+      if (progress < 0.33) {
+        hudPhase.textContent = 'PHASE 01 // QUANTUM IGNITION SEQUENCE';
+      } else if (progress < 0.68) {
+        hudPhase.textContent = 'PHASE 02 // HARMONIC RESONANCE OVERDRIVE';
+      } else {
+        hudPhase.textContent = 'PHASE 03 // SINGULARITY STABILIZATION';
+      }
+
+      const titleAlpha = smoothstep(0.04, 0.15, progress) * (1.0 - smoothstep(0.78, 0.92, progress));
+      titleCard.style.opacity = titleAlpha.toFixed(3);
+
+      const secs = Math.floor(t);
+      const framesRem = frameIndex % CONFIG.fps;
+      hudTimecode.textContent = `TC 00:00:${String(secs).padStart(2, '0')}:${String(framesRem).padStart(2, '0')} [FRAME ${String(frameIndex).padStart(4, '0')}/${CONFIG.totalFrames}]`;
+      hudTelemetry.textContent = `DIST: ${camDist.toFixed(2)}m | BLOOM: ${bloomPass.strength.toFixed(2)} | ENERGY: ${(100 + pulse * 140).toFixed(0)}%`;
+
+      composer.render();
+
+      if (!IS_HEADLESS) {
+        frameSlider.value = frameIndex;
+        previewStatus.textContent = `Frame: ${frameIndex} / ${CONFIG.totalFrames} (${t.toFixed(2)}s)`;
+      }
+    }
+
+    // 5. EXPOSE GLOBAL API FOR HEADLESS BROWSER
+    let isPlaying = !IS_HEADLESS;
+    let currentFrame = 0;
+
+    window.initRenderer = function(width, height, fps, duration) {
+      isPlaying = false;
+      document.body.classList.add('headless');
+      CONFIG.width = width || CONFIG.width;
+      CONFIG.height = height || CONFIG.height;
+      CONFIG.fps = fps || CONFIG.fps;
+      CONFIG.duration = duration || CONFIG.duration;
+      CONFIG.totalFrames = Math.round(CONFIG.fps * CONFIG.duration);
+
+      camera.aspect = CONFIG.width / CONFIG.height;
+      camera.updateProjectionMatrix();
+      renderer.setPixelRatio(1);
+      renderer.setSize(CONFIG.width, CONFIG.height);
+      composer.setSize(CONFIG.width, CONFIG.height);
+      bloomPass.resolution.set(CONFIG.width, CONFIG.height);
+
+      const gl = renderer.getContext();
+      const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+      const gpuRenderer = dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+      const gpuVendor = dbg ? gl.getParameter(dbg.UNMASKED_VENDOR_WEBGL) : gl.getParameter(gl.VENDOR);
+
+      return {
+        width: CONFIG.width,
+        height: CONFIG.height,
+        fps: CONFIG.fps,
+        totalFrames: CONFIG.totalFrames,
+        gpuVendor,
+        gpuRenderer
+      };
+    };
+
+    window.renderFrame = renderFrame;
+    window.__READY__ = true;
+
+    // 6. INTERACTIVE BROWSER PREVIEW LOOP
+    const btnToggle = document.getElementById('btn-toggle');
+    btnToggle.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      btnToggle.textContent = isPlaying ? 'Pause' : 'Play';
+    });
+
+    frameSlider.addEventListener('input', (e) => {
+      isPlaying = false;
+      btnToggle.textContent = 'Play';
+      currentFrame = parseInt(e.target.value, 10);
+      renderFrame(currentFrame);
+    });
+
+    window.addEventListener('resize', () => {
+      if (IS_HEADLESS) return;
+      CONFIG.width = window.innerWidth;
+      CONFIG.height = window.innerHeight;
+      camera.aspect = CONFIG.width / CONFIG.height;
+      camera.updateProjectionMatrix();
+      renderer.setSize(CONFIG.width, CONFIG.height);
+      composer.setSize(CONFIG.width, CONFIG.height);
+      renderFrame(currentFrame);
+    });
+
+    function animate() {
+      requestAnimationFrame(animate);
+      if (isPlaying) {
+        renderFrame(currentFrame);
+        currentFrame = (currentFrame + 1) % CONFIG.totalFrames;
+      }
+    }
+
+    renderFrame(0);
+    if (!IS_HEADLESS) {
+      requestAnimationFrame(animate);
+    }
+  </script>
+</body>
+</html>
