@@ -12,6 +12,7 @@
       heroSubtitle:
         'Software developer & applied mathematics graduate based in Hangzhou. I build cross-cloud GPU orchestration relays, MCP developer tooling, deterministic Three.js & Blender Python rendering pipelines, and domain-specific full-stack web simulators.',
       ctaWebgl: 'Launch Live WebGL Shader Demo →',
+      ctaStudio: 'Explore 3D Asset Studio →',
       ctaEmail: 'Contact via Email',
       metric1: 'Shots & frames verified via Rec.709 QA',
       metric2: 'Deterministic Headless WebGL2 pipeline',
@@ -26,6 +27,7 @@
       hintPower: 'Prioritizing electricity market clearing software, time-series wavelet modeling, and automation infrastructure.',
       hintGame: 'Prioritizing numerical game economy verification, 68-shot 3D storyboard production, and interactive systems.',
       badgeLiveDemo: 'Interactive Demo',
+      badgeLive3d: 'Interactive 3D Studio',
       badgeSelfHosted: 'Self-Hosted Service',
       pInfraTitle: 'Cross-Cloud GPU Dispatch Relay, Custom MCP Scheduler & LiteLLM Budget Guard',
       pInfraSummary:
@@ -51,6 +53,9 @@
         'Authored Blender bpy scripts for character IK rigging (including physical upper/lower beak separation for lip-sync), procedural glass-curtain skyscrapers, hoverbike thrusters, and volumetric smoke/explosions.',
       pMvPt2:
         'Engineered pure-CPU QA scripts computing Rec.709 mean luminance across all 4,293 frames to catch intra-shot flicker spikes and verify -0.93 dBFS zero-clipping audio before final FFmpeg muxing.',
+      btnOpen3dStudio: 'Launch 3D Asset Studio →',
+      btnOpenLiveWorkbench: 'Live Full Workbench (mc) ↗',
+      note3dStudio: '360° PBR orbit, wireframe, explode view & shot presets',
       pPowerTitle: 'Electricity Market Clearing Engine & Level-4 Power Trader Simulation Workbench',
       pPowerSummary:
         'Zero-dependency Python + SQLite full-stack simulation platform built and deployed to production Linux (Nginx + systemd) in 7 days. Implements core Chinese electricity market clearing algorithms, settlement deviation auditing, and an adapted Spring Boot + Redis + Vue 3 ETS trading sandbox.',
@@ -99,6 +104,7 @@
       heroSubtitle:
         '现居杭州，数学与应用数学本科毕业。专注于跨端云 GPU 算力调度中继、MCP 开发者工具链、Three.js / Blender Python 确定性渲染管线，以及 Python + Web 全栈仿真与数值建模系统。',
       ctaWebgl: '在线运行 WebGL 着色器场景 →',
+      ctaStudio: '进入 3D 资产交互展厅 →',
       ctaEmail: '邮件联系',
       metric1: '逐帧 Rec.709 亮度质检闭环镜头/帧数',
       metric2: '无头 Playwright + FFmpeg 离线渲染规格',
@@ -113,6 +119,7 @@
       hintPower: '当前视角：电力交易与数据分析 —— 优先展示电力出清仿真工作台、小波神经网络时序论文与自动化基建。',
       hintGame: '当前视角：游戏系统与数值策划 —— 优先展示《人生卡牌》数值架构与概率验算、68 镜分镜成片与交互系统。',
       badgeLiveDemo: '浏览器在线体验',
+      badgeLive3d: '3D 交互审查台',
       badgeSelfHosted: '自有服务器在线运行',
       pInfraTitle: '跨端云 GPU 算力调度中继、自定义 MCP 调度器与本地 LiteLLM 预算守卫基建',
       pInfraSummary:
@@ -138,6 +145,9 @@
         '编写 Blender bpy 脚本完成角色骨骼 IK 绑定（含上下喙物理切分实现张合对口型）、程序化玻璃幕墙城市高架、推进器特效与体积烟雾/爆炸构建。',
       pMvPt2:
         '开发纯 CPU 质检脚本逐帧计算全部 4,293 帧 Rec.709 均值亮度曲线，定位镜头内帧间亮度突变尖峰排查闪烁，配合 -0.93 dBFS 音频峰值零削波校验完成多轮自动验收。',
+      btnOpen3dStudio: '打开 3D 资产交互展厅 →',
+      btnOpenLiveWorkbench: '打开全量实时工作台 (mc) ↗',
+      note3dStudio: '支持 360° 自由旋转、线框叠加、爆炸拆解与镜头特写预设',
       pPowerTitle: '四级电力交易员全栈实操仿真与市场出清验算系统',
       pPowerSummary:
         '约 7 天从零构建并部署至 Linux 服务器（Nginx + systemd）的零外部依赖 Python + SQLite 全栈系统。覆盖电力市场中长期/现货核心出清与结算验算，并完成开源 ETS 交易模拟器（Spring Boot + Redis + Vue 3）考纲本地化改造。',

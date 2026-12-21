@@ -1,0 +1,122 @@
+{
+  "mode": "showcase",
+  "title": "Liyang Wan | 3D 资产交互展厅 (Showcase)",
+  "homeUrl": "../../index.html",
+  "homeLabel": "← 返回作品集",
+  "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
+  "companionLabel": "全量实时工作台 (mc) ↗",
+  "defaultProject": "pelican-v11",
+  "projects": [
+    {
+      "id": "pelican-v11",
+      "title": "Pelican - Axel F MV v11",
+      "defaultModel": "assembly",
+      "models": [
+        {
+          "id": "assembly",
+          "label": "【人车合体骑乘】",
+          "url": "./models/pelican-v11/v11_rider_bike_assembly.glb",
+          "size_bytes": 10550752,
+          "updated": "2026-12-21",
+          "description": "反派赛博骑士与悬浮机车精确 2-Bone IK 骑乘总成（185,910 三角面，零穿模零脱把）。"
+        },
+        {
+          "id": "cyborg",
+          "label": "【反派骑士】",
+          "url": "./models/pelican-v11/v11_cyborg_parts.glb",
+          "size_bytes": 5015612,
+          "updated": "2026-12-21",
+          "description": "颈环精准切分骷髅头盔 + 内嵌双红光核、弧面 No.42 胸背甲、独立双肩甲、五指握把手甲与精雕战靴。"
+        },
+        {
+          "id": "hoverbike",
+          "label": "【悬浮机车】",
+          "url": "./models/pelican-v11/v11_hoverbike_assembly.glb",
+          "size_bytes": 5533760,
+          "updated": "2026-12-21",
+          "description": "硬表面 CNC 驾驶舱/上联板/车把油门、外露气缸散热鳍片/镂空脚踏连杆与 16 瓣烧蓝钛金属双涡喷。"
+        },
+        {
+          "id": "truck",
+          "label": "【重装母车】",
+          "url": "./models/pelican-v11/v11_bounty_truck_assembly.glb",
+          "size_bytes": 7051116,
+          "updated": "2026-12-21",
+          "description": "暗黑钢甲追猎母车：多层菲涅尔大灯护网、铆钉防弹百叶护眉、32 齿深纹五辐越野轮组与车顶双三脚雷达。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "shot_005",
+          "label": "shot_005 大灯/车头",
+          "tag": "TRUCK",
+          "targetModel": "truck",
+          "mode": "named_scaled",
+          "keywordGroups": [["Headlight_R"], ["Headlight_L", "Headlight"]],
+          "minScale": 0.32,
+          "mirrorBySideX": true,
+          "offsetMult": [0.72, 0.28, 1.95],
+          "fallbackEye": [-0.9, -2.5, 1.0],
+          "fallbackTarget": [0.0, -1.6, 0.85]
+        },
+        {
+          "id": "shot_006",
+          "label": "shot_006 车顶双雷达",
+          "tag": "TRUCK",
+          "targetModel": "truck",
+          "mode": "named_scaled",
+          "keywordGroups": [["RoofRadar", "Radar"]],
+          "minScale": 0.70,
+          "mirrorBySideX": false,
+          "offsetMult": [-1.15, 0.65, 1.35],
+          "fallbackEye": [-1.2, -1.4, 2.8],
+          "fallbackTarget": [0.0, 0.0, 2.1]
+        },
+        {
+          "id": "shot_012_014",
+          "label": "shot_012/014 握把与胸甲头盔",
+          "tag": "RIDER",
+          "targetModel": "assembly",
+          "mode": "named_offset",
+          "keywords": ["Cyborg_Helmet", "Cyborg_Hand_R", "ThrottleGrip"],
+          "offset": [-0.56, 0.14, 0.72],
+          "fallbackTarget": [-0.08, -0.14, 1.05]
+        },
+        {
+          "id": "shot_015",
+          "label": "shot_015 战靴踩换挡杆",
+          "tag": "MACRO",
+          "targetModel": "assembly",
+          "mode": "named_offset",
+          "keywords": ["Cyborg_Boot_R", "ShiftPedal_R"],
+          "offset": [-0.54, 0.12, 0.22],
+          "fallbackTarget": [-0.24, 0.06, 0.52]
+        },
+        {
+          "id": "shot_017",
+          "label": "shot_017 双涡喷尾口",
+          "tag": "BIKE",
+          "preferModels": ["assembly", "hoverbike"],
+          "mode": "named_offset",
+          "keywords": ["Exhaust", "Nozzle", "Afterburner"],
+          "offset": [-0.42, 0.18, -0.78],
+          "fallbackTarget": [0.0, 0.92, 0.62]
+        },
+        {
+          "id": "shot_064",
+          "label": "shot_064 重装母车低仰角",
+          "tag": "TRUCK",
+          "targetModel": "truck",
+          "mode": "named_scaled",
+          "keywordGroups": [null],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [-0.68, -0.06, 1.02],
+          "targetMult": [0.0, 0.04, 0.15],
+          "fallbackEye": [-2.2, -3.6, 0.7],
+          "fallbackTarget": [0.0, -0.6, 1.25]
+        }
+      ]
+    }
+  ]
+}
