@@ -5,8 +5,136 @@
   "homeLabel": "← 返回作品集",
   "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
   "companionLabel": "全量实时工作台 (mc) ↗",
-  "defaultProject": "pelican-aviator",
+  "defaultProject": "reliquary-dreadnought",
   "projects": [
+    {
+      "id": "reliquary-dreadnought",
+      "title": "Reliquary Dreadnought — 圣龛无畏重装机甲",
+      "defaultModel": "reliquary_dreadnought",
+      "models": [
+        {
+          "id": "reliquary_dreadnought",
+          "label": "【圣龛无畏重装机甲 · v2 骨骼动作版】",
+          "url": "./models/reliquary-dreadnought/reliquary_dreadnought.glb?v=2",
+          "size_bytes": 24833244,
+          "updated": "2026-12-25",
+          "description": "【v2 骨骼绑定与动作版】213,128 tris / 23.68 MB 哥特式圣龛无畏重装机甲（28 根骨骼 / 29 组可爆炸拆解 SkinnedMesh 总成 / 12 组写实 PBR 材质含 ORM+NormalGL+AO+Emissive / 精确 3.2000 m 身高与 Y=0.0000 m 平底接地 / 背部十二辐炽橙反应炉），内置 4 段无缝循环 NLA 骨骼动作：待机警戒 (4.0s)、重装行军 (3.0s)、铁拳重击 (3.6s) 与圣龛宣誓 (3.33s)。"
+        },
+        {
+          "id": "reliquary_dreadnought_v1",
+          "label": "【原版静态基线 · v1】",
+          "url": "./models/reliquary-dreadnought/reliquary_dreadnought_v1.glb?v=1",
+          "size_bytes": 20992980,
+          "updated": "2026-12-25",
+          "description": "【v1 原版静态基线】骨骼绑定前的静态基准资产（213,128 tris / 20.02 MB / 12 组写实 PBR），保留在同展厅供与 v2 骨骼动作版随时切换对比。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "dreadnought_hero",
+          "label": "3/4 英雄全貌视角",
+          "tag": "HERO",
+          "targetModel": "reliquary_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Dreadnought_Torso_Cathedral",
+            "Dreadnought_Pauldron_L",
+            "Dreadnought_Leg_L"
+          ],
+          "offset": [
+            3.55,
+            0.7,
+            4.35
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.56,
+            0.0
+          ]
+        },
+        {
+          "id": "dreadnought_cathedral",
+          "label": "圣龛胸甲三联拱 / 头盔橙眼",
+          "tag": "CATHEDRAL",
+          "targetModel": "reliquary_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Dreadnought_Head_Helmet",
+            "Dreadnought_Torso_Cathedral"
+          ],
+          "offset": [
+            0.58,
+            0.14,
+            2.15
+          ],
+          "fallbackTarget": [
+            0.0,
+            2.22,
+            0.58
+          ]
+        },
+        {
+          "id": "dreadnought_reactor",
+          "label": "背部十二辐骸骨反应炉 / 双烟囱",
+          "tag": "REACTOR",
+          "targetModel": "reliquary_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Dreadnought_Dorsal_Reactor"
+          ],
+          "offset": [
+            -1.25,
+            0.24,
+            -2.55
+          ],
+          "fallbackTarget": [
+            0.0,
+            2.32,
+            -0.58
+          ]
+        },
+        {
+          "id": "dreadnought_pauldron",
+          "label": "斜条纹巨型肩甲 / 背面花窗",
+          "tag": "PAULDRON",
+          "targetModel": "reliquary_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Dreadnought_Pauldron_L"
+          ],
+          "offset": [
+            1.85,
+            0.26,
+            1.55
+          ],
+          "fallbackTarget": [
+            0.95,
+            2.34,
+            0.05
+          ]
+        },
+        {
+          "id": "dreadnought_greaves",
+          "label": "膝甲骸骨圆章 / 胫甲液压 & 重足",
+          "tag": "GREAVES",
+          "targetModel": "reliquary_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Dreadnought_Leg_L"
+          ],
+          "offset": [
+            1.55,
+            0.24,
+            1.95
+          ],
+          "fallbackTarget": [
+            0.55,
+            0.52,
+            0.0
+          ]
+        }
+      ]
+    },
     {
       "id": "pelican-aviator",
       "title": "Aviator Biker Pelican — 飞行员机车大白鹈鹕",

@@ -168,6 +168,38 @@
     .mini-btn:hover { border-color: var(--accent); }
     .mini-btn.active { background: rgba(56,189,248,0.24); border-color: var(--accent); color: #fff; }
 
+    /* Skeletal Animation Controls (shown only for rigged/animated GLBs) */
+    .anim-clip-grid { display: grid; grid-template-columns: 1fr; gap: 5px; margin-bottom: 9px; }
+    .anim-clip-btn {
+      text-align: left; padding: 7px 10px; border-radius: 8px;
+      background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.10);
+      color: var(--text); font-size: 12px; font-weight: 500;
+      cursor: pointer; transition: all 0.14s ease;
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    }
+    .anim-clip-btn:hover { border-color: var(--accent); background: rgba(56,189,248,0.12); }
+    .anim-clip-btn.active {
+      background: linear-gradient(135deg, rgba(56,189,248,0.24), rgba(14,116,144,0.34));
+      border-color: var(--accent); color: #fff;
+      box-shadow: 0 0 12px rgba(56,189,248,0.22);
+    }
+    .anim-clip-btn .clip-dur {
+      font-size: 10px; color: #94a3b8; font-family: Consolas, monospace; flex-shrink: 0;
+    }
+    .anim-clip-btn.active .clip-dur { color: #bae6fd; }
+    .anim-clip-btn.rest-btn { border-style: dashed; color: #cbd5e1; }
+    .anim-clip-btn.rest-btn.active {
+      border-style: solid; border-color: var(--accent-amber);
+      background: rgba(245, 158, 11, 0.20); color: #fef3c7;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.18);
+    }
+    .anim-ctrl-row { display: flex; gap: 5px; margin-bottom: 8px; align-items: center; }
+    .anim-speed-group { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; flex: 1.4; }
+    .anim-time-row {
+      display: flex; justify-content: space-between; font-size: 11px; color: var(--muted);
+      font-family: Consolas, monospace; margin-bottom: 4px;
+    }
+
     /* Search & Library Filter (auto shown when > 6 models) */
     .search-box {
       width: 100%; padding: 6px 9px; margin-bottom: 8px; border-radius: 7px;
@@ -298,6 +330,29 @@
       <div class="preset-grid" id="presetGrid"></div>
     </div>
 
+    <div class="card" id="animCard" style="display:none;">
+      <div class="card-title">
+        <span>骨骼动作控制</span>
+        <span id="animBadge" style="font-size:10px;color:#7dd3fc;font-family:Consolas,monospace;">0 Clips</span>
+      </div>
+      <div class="anim-clip-grid" id="animClipGrid"></div>
+      <div class="anim-ctrl-row">
+        <button class="mini-btn active" id="btnAnimPlayPause" style="flex:1;">⏸ 暂停</button>
+        <div class="anim-speed-group" id="animSpeedGroup">
+          <button class="seg-btn" data-speed="0.5">0.5×</button>
+          <button class="seg-btn active" data-speed="1">1.0×</button>
+          <button class="seg-btn" data-speed="1.5">1.5×</button>
+        </div>
+      </div>
+      <div class="slider-row" style="margin-bottom:0;">
+        <div class="anim-time-row">
+          <span id="animActiveLabel">--</span>
+          <span id="animTimeText">0.00 / 0.00 s</span>
+        </div>
+        <input type="range" id="animScrubber" min="0" max="1000" value="0" step="1" />
+      </div>
+    </div>
+
     <div class="card">
       <div class="card-title"><span>显示模式与爆炸图</span></div>
       <div class="seg-group" id="wireModeGroup">
@@ -339,6 +394,7 @@
         <div class="stat-box"><div class="stat-k">部件节点 (Parts)</div><div class="stat-v" id="stParts">--</div></div>
         <div class="stat-box"><div class="stat-k">体积 (Size)</div><div class="stat-v" id="stSize">--</div></div>
         <div class="stat-box"><div class="stat-k">更新时间</div><div class="stat-v" id="stUpdated">--</div></div>
+        <div class="stat-box" id="stRigBox" style="grid-column:span 2;display:none;"><div class="stat-k">骨骼 / 动作 (Skeleton / Clips)</div><div class="stat-v" id="stRig">--</div></div>
         <div class="stat-box" style="grid-column:span 2;"><div class="stat-k">尺寸 W × L × H (Blender Z-up m)</div><div class="stat-v" id="stDims">--</div></div>
       </div>
       <div class="model-desc" id="modelDesc"></div>
@@ -389,6 +445,23 @@
       let activeModelKey = null; // `${projectId}::${modelId}`
       let wireMode = 'solid';
       let explodeAmount = 0;
+      let animSpeed = 1.0;
+      let animPaused = false;
+      let lastFrameNow = performance.now();
+      let isScrubbingAnim = false;
+
+      const ANIM_LABELS = {
+        '01_Idle_Vigil': '待机警戒 · 炉芯呼吸',
+        '02_Heavy_March': '重装行军 · 液压踏步',
+        '03_Crusader_Smash': '铁拳重击 · 蓄力挥砸',
+        '04_Sanctuary_Salute': '圣龛宣誓 · 双拳礼赞',
+      };
+
+      function formatAnimLabel(clipName) {
+        if (!clipName) return 'Action';
+        if (ANIM_LABELS[clipName]) return ANIM_LABELS[clipName];
+        return String(clipName).replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim();
+      }
 
       const loadedCache = {}; // modelKey -> entry
 
@@ -519,13 +592,39 @@
         return { eye: center.clone().addScaledVector(dir, dist), tgt: center };
       }
 
-      // Generalized Semantic Part Collector (works for V11_* AND any future arbitrary GLB!)
-      function prepareModelEntry(gltfScene) {
+      // Generalized Semantic Part Collector (works for V11_*, Dreadnought_*, Pelican_* AND arbitrary GLBs!)
+      function prepareModelEntry(gltfScene, gltfAnimations) {
         gltfScene.updateMatrixWorld(true);
         const fullBox = new THREE.Box3().setFromObject(gltfScene);
         const centroid = fullBox.getCenter(new THREE.Vector3());
         const size = fullBox.getSize(new THREE.Vector3());
         const radius = Math.max(0.30, size.length() * 0.5);
+
+        // Snapshot rest-pose skeletons & bone local transforms before any mixer updates
+        const skeletons = [];
+        const skeletonSet = new Set();
+        const boneSet = new Set();
+        const restBones = [];
+        function captureBone(b) {
+          if (!b || !b.isBone || boneSet.has(b)) return;
+          boneSet.add(b);
+          restBones.push({
+            bone: b,
+            pos: b.position.clone(),
+            quat: b.quaternion.clone(),
+            scale: b.scale.clone(),
+          });
+        }
+        gltfScene.traverse(o => {
+          if (o.isBone) captureBone(o);
+          if (o.isSkinnedMesh && o.skeleton && !skeletonSet.has(o.skeleton)) {
+            skeletonSet.add(o.skeleton);
+            skeletons.push(o.skeleton);
+            if (Array.isArray(o.skeleton.bones)) {
+              o.skeleton.bones.forEach(captureBone);
+            }
+          }
+        });
 
         function isMultiPrimShard(childName, parentName) {
           if (!childName || !parentName) return false;
@@ -541,6 +640,11 @@
           node.traverse(o => { if (o.isMesh) found = true; });
           return found;
         }
+        function containsBone(node) {
+          let found = false;
+          node.traverse(o => { if (o.isBone) found = true; });
+          return found;
+        }
         function allChildrenAreShardsOf(node) {
           const children = node.children || [];
           if (children.length === 0) return false;
@@ -549,7 +653,17 @@
           return children.every(ch => ch.isMesh && (ch.children || []).length === 0 && (isMultiPrimShard(ch.name || '', pname) || !ch.name || /^mesh(_|\.)?\d*$/i.test(ch.name)));
         }
         function isKnownSemanticPrefix(nm) {
-          return Boolean(nm && (nm.startsWith('V11_') || nm === 'BountyTruck_Body'));
+          return Boolean(
+            nm && (
+              nm.startsWith('V11_') ||
+              nm === 'BountyTruck_Body' ||
+              nm.startsWith('Dreadnought_') ||
+              nm.startsWith('Pelican_') ||
+              nm.startsWith('Aviator_') ||
+              nm.startsWith('Biker_') ||
+              nm.startsWith('Harbor_')
+            )
+          );
         }
         function hasDistinctSemanticChild(node) {
           const pname = node.name || '';
@@ -563,13 +677,14 @@
 
         const partNodes = [];
         function collectParts(node, depth) {
+          if (node.isBone) return;
           const children = node.children || [];
           const nm = node.name || '';
-          if (depth > 0 && isKnownSemanticPrefix(nm) && hasAnyMesh(node) && !hasDistinctSemanticChild(node)) {
+          if (depth > 0 && !containsBone(node) && isKnownSemanticPrefix(nm) && hasAnyMesh(node) && !hasDistinctSemanticChild(node)) {
             partNodes.push(node);
             return;
           }
-          if (depth > 0 && hasAnyMesh(node) && allChildrenAreShardsOf(node)) {
+          if (depth > 0 && !containsBone(node) && hasAnyMesh(node) && allChildrenAreShardsOf(node)) {
             partNodes.push(node);
             return;
           }
@@ -640,13 +755,40 @@
           });
           solidMeshes.push({ mesh: m, origMaterial: m.material });
 
-          const wm = new THREE.Mesh(m.geometry, wireOverlayMat);
+          let wm;
+          if (m.isSkinnedMesh && m.skeleton) {
+            // Preserve rest-pose bindMatrix captured after updateMatrixWorld(true), then detach so explode translates cleanly
+            m.frustumCulled = false;
+            m.bindMode = 'detached';
+            if (m.bindMatrix && m.bindMatrixInverse) {
+              m.bindMatrixInverse.copy(m.bindMatrix).invert();
+            }
+            wm = new THREE.SkinnedMesh(m.geometry, wireOverlayMat);
+            wm.bind(m.skeleton, m.bindMatrix);
+            wm.bindMode = 'detached';
+            wm.frustumCulled = false;
+          } else {
+            wm = new THREE.Mesh(m.geometry, wireOverlayMat);
+          }
           wm.name = (m.name || 'mesh') + '__wireOverlay';
           wm.userData.isWireOverlay = true;
           wm.visible = false;
           wm.renderOrder = 5;
           m.add(wm);
           wireOverlays.push(wm);
+        }
+
+        const animations = Array.isArray(gltfAnimations) ? gltfAnimations.slice() : [];
+        let mixer = null;
+        const actions = {};
+        if (animations.length > 0) {
+          mixer = new THREE.AnimationMixer(gltfScene);
+          for (const clip of animations) {
+            if (!clip || !clip.name) continue;
+            const act = mixer.clipAction(clip);
+            act.setLoop(THREE.LoopRepeat, Infinity);
+            actions[clip.name] = act;
+          }
         }
 
         return {
@@ -657,12 +799,142 @@
           wireOverlayMat,
           pureWireMat,
           ghostMat,
+          animations,
+          mixer,
+          actions,
+          skeletons,
+          restBones,
+          boneCount: boneSet.size,
+          activeAction: null,
+          activeClipName: null,
           stats: {
             tris: totalTris,
             parts: explodeEntries.length,
             dimsText: `${size.x.toFixed(2)} × ${size.z.toFixed(2)} × ${size.y.toFixed(2)} m`,
           },
         };
+      }
+
+      function stopEntryAnimation(entry) {
+        if (!entry || !entry.mixer) return;
+        entry.mixer.stopAllAction();
+        entry.activeAction = null;
+        entry.activeClipName = null;
+      }
+
+      function restoreRestPose(entry) {
+        if (!entry) return;
+        if (entry.mixer) {
+          entry.mixer.stopAllAction();
+          entry.activeAction = null;
+          entry.activeClipName = null;
+        }
+        if (Array.isArray(entry.skeletons)) {
+          entry.skeletons.forEach(s => s.pose());
+        }
+        // Re-apply captured exact local bone rest transforms to avoid double-rotation under non-identity Armature parents
+        if (Array.isArray(entry.restBones)) {
+          for (const rb of entry.restBones) {
+            rb.bone.position.copy(rb.pos);
+            rb.bone.quaternion.copy(rb.quat);
+            rb.bone.scale.copy(rb.scale);
+            rb.bone.updateMatrix();
+          }
+        }
+        entry.root.updateMatrixWorld(true);
+        if (entry.mixer) entry.mixer.update(0);
+      }
+
+      function playEntryClip(entry, clipName) {
+        if (!entry || !entry.mixer || !entry.actions || !entry.actions[clipName]) return;
+        entry.mixer.stopAllAction();
+        const act = entry.actions[clipName];
+        act.reset();
+        act.enabled = true;
+        act.paused = false;
+        act.setLoop(THREE.LoopRepeat, Infinity);
+        act.setEffectiveTimeScale(1.0);
+        act.setEffectiveWeight(1.0);
+        act.play();
+        entry.activeAction = act;
+        entry.activeClipName = clipName;
+        animPaused = false;
+        entry.mixer.update(0);
+        updateAnimUI(entry);
+      }
+
+      function updateAnimTimeReadout(entry) {
+        const scrubber = document.getElementById('animScrubber');
+        const timeEl = document.getElementById('animTimeText');
+        const lblEl = document.getElementById('animActiveLabel');
+        if (!entry || !entry.activeAction || !entry.activeClipName) {
+          if (!isScrubbingAnim) scrubber.value = '0';
+          timeEl.textContent = '0.00 / 0.00 s';
+          lblEl.textContent = '静止原姿 (Rest Pose)';
+          return;
+        }
+        const dur = entry.activeAction.getClip().duration || 0;
+        const rawT = entry.activeAction.time || 0;
+        const curT = dur > 0 ? (((rawT % dur) + dur) % dur) : 0;
+        if (!isScrubbingAnim && dur > 0) {
+          scrubber.value = String(Math.round((curT / dur) * 1000));
+        }
+        timeEl.textContent = `${curT.toFixed(2)} / ${dur.toFixed(2)} s`;
+        lblEl.textContent = formatAnimLabel(entry.activeClipName);
+      }
+
+      function updateAnimUI(entry) {
+        const card = document.getElementById('animCard');
+        const grid = document.getElementById('animClipGrid');
+        const badge = document.getElementById('animBadge');
+        const playBtn = document.getElementById('btnAnimPlayPause');
+        const scrubber = document.getElementById('animScrubber');
+
+        if (!entry || !entry.animations || entry.animations.length === 0) {
+          card.style.display = 'none';
+          return;
+        }
+        card.style.display = 'block';
+        badge.textContent = `${entry.animations.length} Clips` + (entry.boneCount > 0 ? ` · ${entry.boneCount} Bones` : '');
+        grid.innerHTML = '';
+
+        for (const clip of entry.animations) {
+          const btn = document.createElement('button');
+          btn.className = 'anim-clip-btn' + (entry.activeClipName === clip.name ? ' active' : '');
+          const labelSpan = document.createElement('span');
+          labelSpan.textContent = formatAnimLabel(clip.name);
+          const durSpan = document.createElement('span');
+          durSpan.className = 'clip-dur';
+          durSpan.textContent = `${(clip.duration || 0).toFixed(1)}s`;
+          btn.appendChild(labelSpan);
+          btn.appendChild(durSpan);
+          btn.title = clip.name;
+          btn.addEventListener('click', () => playEntryClip(entry, clip.name));
+          grid.appendChild(btn);
+        }
+
+        const restBtn = document.createElement('button');
+        restBtn.className = 'anim-clip-btn rest-btn' + (!entry.activeClipName ? ' active' : '');
+        const rLbl = document.createElement('span');
+        rLbl.textContent = '静止原姿 (Rest Pose)';
+        const rTag = document.createElement('span');
+        rTag.className = 'clip-dur';
+        rTag.textContent = 'BIND';
+        restBtn.appendChild(rLbl);
+        restBtn.appendChild(rTag);
+        restBtn.addEventListener('click', () => {
+          restoreRestPose(entry);
+          animPaused = true;
+          updateAnimUI(entry);
+        });
+        grid.appendChild(restBtn);
+
+        playBtn.disabled = !entry.activeAction;
+        playBtn.textContent = (!entry.activeAction || animPaused) ? '▶ 播放' : '⏸ 暂停';
+        playBtn.classList.toggle('active', Boolean(entry.activeAction && !animPaused));
+        scrubber.disabled = !entry.activeAction;
+
+        updateAnimTimeReadout(entry);
       }
 
       function applyWireframeMode(entry) {
@@ -809,7 +1081,12 @@
         }
       }
 
+      let activeEntry = null;
       function activateEntry(proj, modelMeta, entry, jumpHero = true) {
+        if (activeEntry && activeEntry !== entry) {
+          stopEntryAnimation(activeEntry);
+        }
+        activeEntry = entry;
         while (assetRootGroup.children.length > 0) {
           assetRootGroup.remove(assetRootGroup.children[0]);
         }
@@ -820,12 +1097,28 @@
         renderPartList(entry, '');
         renderPresetButtons(proj, modelMeta);
 
+        // Auto-play clip 0 (prefer 01_Idle_Vigil if present) on animated/rigged models
+        if (entry.animations && entry.animations.length > 0 && entry.mixer) {
+          const defaultClip = entry.animations.find(c => c.name === '01_Idle_Vigil') || entry.animations[0];
+          playEntryClip(entry, defaultClip.name);
+        } else {
+          updateAnimUI(entry);
+        }
+
         document.getElementById('stTris').textContent = entry.stats.tris.toLocaleString();
         document.getElementById('stParts').textContent = String(entry.stats.parts);
         document.getElementById('stSize').textContent = formatBytes(modelMeta.size_bytes);
         document.getElementById('stUpdated').textContent = modelMeta.updated || '--';
         document.getElementById('stDims').textContent = entry.stats.dimsText;
         document.getElementById('modelDesc').textContent = modelMeta.description || '';
+
+        const rigBox = document.getElementById('stRigBox');
+        if (entry.boneCount > 0 || (entry.animations && entry.animations.length > 0)) {
+          rigBox.style.display = 'block';
+          document.getElementById('stRig').textContent = `${entry.boneCount} Bones · ${entry.animations.length} Actions`;
+        } else {
+          rigBox.style.display = 'none';
+        }
 
         const box = getNamedBounds(entry.root, null);
         if (box) gridHelper.position.y = Math.min(0, box.min.y);
@@ -834,7 +1127,8 @@
           const hero = computeQuickPose(entry.root, new THREE.Vector3(-0.66, 0.34, 0.67), 1.12);
           animateCameraTo(hero.eye, hero.tgt, 620);
         }
-        setStatus(`已加载 ${modelMeta.label} · ${entry.stats.tris.toLocaleString()} 三角面`, 'ok');
+        const animSuffix = (entry.animations && entry.animations.length > 0) ? ` · ${entry.animations.length} 段动作` : '';
+        setStatus(`已加载 ${modelMeta.label} · ${entry.stats.tris.toLocaleString()} 三角面${animSuffix}`, 'ok');
 
         // Update URL query cleanly (except file://)
         if (window.location.protocol !== 'file:' && window.history && window.history.replaceState) {
@@ -870,7 +1164,7 @@
           loader.load(
             url,
             gltf => {
-              const entry = prepareModelEntry(gltf.scene);
+              const entry = prepareModelEntry(gltf.scene, gltf.animations || []);
               loadedCache[activeModelKey] = entry;
               activateEntry(proj, modelMeta, entry, jumpHero);
               resolve(entry);
@@ -1041,7 +1335,11 @@
           if (forceRescan) {
             // Invalidate cache for refreshed server entries so overwritten models reload fresh
             Object.keys(loadedCache).forEach(k => {
-              if (!k.startsWith('local::')) delete loadedCache[k];
+              if (!k.startsWith('local::')) {
+                stopEntryAnimation(loadedCache[k]);
+                if (loadedCache[k] === activeEntry) activeEntry = null;
+                delete loadedCache[k];
+              }
             });
           }
           await loadModel(proj.id, targetModel, !forceRescan);
@@ -1106,6 +1404,37 @@
         });
       });
 
+      document.getElementById('btnAnimPlayPause').addEventListener('click', () => {
+        const entry = loadedCache[activeModelKey];
+        if (!entry || !entry.activeAction) return;
+        animPaused = !animPaused;
+        entry.activeAction.paused = animPaused;
+        updateAnimUI(entry);
+      });
+
+      document.querySelectorAll('#animSpeedGroup .seg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          animSpeed = Number(btn.dataset.speed) || 1.0;
+          document.querySelectorAll('#animSpeedGroup .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+        });
+      });
+
+      const animScrubberEl = document.getElementById('animScrubber');
+      animScrubberEl.addEventListener('pointerdown', () => { isScrubbingAnim = true; });
+      window.addEventListener('pointerup', () => { isScrubbingAnim = false; });
+      animScrubberEl.addEventListener('input', e => {
+        const entry = loadedCache[activeModelKey];
+        if (!entry || !entry.mixer || !entry.activeAction) return;
+        const pct = Math.max(0, Math.min(1, Number(e.target.value) / 1000));
+        const dur = entry.activeAction.getClip().duration || 0;
+        const wasPaused = entry.activeAction.paused;
+        entry.activeAction.paused = false;
+        entry.activeAction.time = pct * dur;
+        entry.mixer.update(0);
+        entry.activeAction.paused = wasPaused;
+        updateAnimTimeReadout(entry);
+      });
+
       document.getElementById('explodeSlider').addEventListener('input', e => {
         explodeAmount = Number(e.target.value);
         document.getElementById('explodeVal').textContent = explodeAmount + '%';
@@ -1167,6 +1496,13 @@
       // Render Loop
       function animate(now) {
         requestAnimationFrame(animate);
+        const dt = Math.min(0.05, Math.max(0, (now - lastFrameNow) / 1000));
+        lastFrameNow = now;
+        const curEntry = loadedCache[activeModelKey];
+        if (curEntry && curEntry.mixer && curEntry.activeAction && !animPaused && !isScrubbingAnim) {
+          curEntry.mixer.update(dt * animSpeed);
+          updateAnimTimeReadout(curEntry);
+        }
         if (camAnim) {
           const raw = Math.min(1.0, (now - camAnim.t0) / camAnim.dur);
           const ease = raw < 0.5 ? 4 * raw * raw * raw : 1 - Math.pow(-2 * raw + 2, 3) / 2;

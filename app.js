@@ -69,6 +69,19 @@
         'Derived 19 glTF 2.0-native PBR material sets (Albedo + OpenGL +Y Normal + packed ORM) from custom W1/W2/W3/W4 feather, timber, basalt, and marble libraries; passed zero-error GLB structural audit (min_y = 0.0000m, 8 semantic exploded-view groups).',
       btnOpenPelican3d: 'Inspect 3D Pelican in Studio →',
       notePelican3d: 'Interactive 360° PBR viewer, wireframe & 8-group exploded view',
+      pDreadnoughtTitle: '"Reliquary Dreadnought" — Gothic Cathedral Mecha, Skeletal Rigging, 4 NLA Actions & Cloud Cycles OptiX',
+      pDreadnoughtSummary:
+        'Monumental 3.20 m gothic-industrial Reliquary Dreadnought built procedurally in Blender 4.5 Python (bpy) with 213,128 triangles, 12 PBR materials (ORM + OpenGL +Y Normal + AO + Emissive), 28-bone skeletal skinning across 29 semantic assemblies, and 4 seamless looping NLA animations (Idle Vigil 4.0s, Heavy March 3.0s, Crusader Smash 3.6s, Sanctuary Salute 3.33s), look-dev rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.',
+      dreadnoughtCap1: 'Hero 3/4 Key Art (1080p · 160 spp)',
+      dreadnoughtCap2: 'Cathedral Torso & Glowing Helmet Macro',
+      dreadnoughtCap3: 'Dorsal 12-Spoke Skull Reactor Macro',
+      dreadnoughtCap4: '3-View Turnaround (Front / Profile / Back)',
+      pDreadnoughtPt1:
+        'Cathedral-hull torso with recessed triple lancet arches, skull-crested helm and glowing amber visor, asymmetric saint-niche pauldrons with rear stained-glass windows, dorsal 12-spoke skull reactor with twin exhaust stacks, and hydraulic pistons across knees, ankles, and elbows (exact 3.2000 m height, Y = 0.0000 m grounded).',
+      pDreadnoughtPt2:
+        '28-bone glTF 2.0 skeletal rig (29 consolidated SkinnedMesh assemblies, 23.68 MB) driving 4 seamless looping NLA actions (0.00mm/0.000° loop seam) with live Three.js AnimationMixer playback, scrubber, speed toggle, Rest Pose reset, SkinnedMesh-safe exploded view, and animated wireframe overlay; static v1 baseline (20.02 MB) preserved for side-by-side comparison.',
+      btnOpenDreadnought3d: 'Inspect & Animate in 3D Studio →',
+      noteDreadnought3d: 'Live 4-action playback, timeline scrubber, animated wireframe & exploded view',
       pAviatorTitle: '"Aviator Biker Pelican" — Reference-Matched Character Sculpt, Leather Garment Tailoring & Cloud Cycles OptiX',
       pAviatorSummary:
         'Turnaround-matched 3D character build of an Aviator Biker Great White Pelican wearing a vintage distressed leather flying helmet, brow-hugging brushed-chrome pilot goggles, ear-cup pods, and a tailored notched-lapel motorcycle leather vest. Built procedurally in Blender 4.5 Python (bpy) with mathematically conformal garment fitting, W1/W2/W3/W5 PBR textures, and 160-sample Cycles OptiX look-dev on Google Colab G4.',
@@ -187,6 +200,19 @@
         '基于自建 W1/W2/W3/W4 羽毛、旧木、玄武岩与大理石素材库派生 19 套 glTF 2.0 原生 PBR 材质（Albedo + OpenGL +Y Normal + 打包 ORM），通过 GLB 自动化拓扑审计（精确接地 0.0000m，8 组语义层级可一键爆炸拆解）。',
       btnOpenPelican3d: '进入 3D 展厅 360° 赏析大白鹈鹕 →',
       notePelican3d: '支持 360° 实时旋转、线框模式、8 组结构爆炸拆解与特写机位',
+      pDreadnoughtTitle: '《圣龛无畏重装机甲》— 哥特式圣龛机甲程序化精雕、骨骼蒙皮、4 段 NLA 动作与云端 Cycles OptiX 渲染',
+      pDreadnoughtSummary:
+        '3.20 米级哥特工业风圣龛无畏重装机甲：全程以 Blender 4.5 Python（bpy）程序化构建（213,128 三角面 / 12 套写实 PBR 材质含 ORM、OpenGL +Y 法线、AO 与自发光），完成 28 根骨骼蒙皮绑定（29 组语义 SkinnedMesh 总成，23.68 MB）与 4 段无缝循环 NLA 动作（待机警戒 4.0s、重装行军 3.0s、铁拳重击 3.6s、圣龛宣誓 3.33s），在 Google Colab G4（RTX PRO 6000 Blackwell）完成 160 采样 Cycles OptiX 渲染。',
+      dreadnoughtCap1: '英雄 3/4 主视觉（1080p · 160 采样）',
+      dreadnoughtCap2: '圣龛胸甲三联拱与头盔橙眼微距',
+      dreadnoughtCap3: '背部十二辐骸骨反应炉与双烟囱微距',
+      dreadnoughtCap4: '三视图定妆照（正面 / 侧面 / 背面）',
+      pDreadnoughtPt1:
+        '圣龛三联拱胸甲与嵌灯头盔、斜条纹圣徒龛巨型肩甲配背面彩色花窗、背部十二辐炽橙骸骨反应炉与双排气管、双膝骸骨圆章及肘踝液压连杆（精确 3.2000 m 身高、Y = 0.0000 m 平底接地）。',
+      pDreadnoughtPt2:
+        '28 骨原生 glTF 2.0 蒙皮驱动 4 段零接缝循环动作（0.00mm/0.000°），展厅内置 Three.js AnimationMixer 实时播放、时间轴拖拽、倍速切换、静止原姿复位、蒙皮安全爆炸拆解与随动线框叠加，并保留 v1 静态基线（20.02 MB）同台对照。',
+      btnOpenDreadnought3d: '进入 3D 展厅预览骨骼动作 →',
+      noteDreadnought3d: '支持 4 段动作实时播放、时间轴拖拽、随动线框与爆炸拆解',
       pAviatorTitle: '《飞行员机车大白鹈鹕》— 三视图 1:1 程序化角色精雕、贴体皮甲剪裁与云端 Cycles OptiX 渲染',
       pAviatorSummary:
         '严格对照三视图参考精雕打造的飞行员皮甲大白鹈鹕：佩戴做旧复古皮飞行员头盔、额贴镀铬护目镜、铆钉耳罩与双垂下颌带，身着敞怀 V 领翻领铆钉机车皮马甲。全程通过 Blender 4.5 Python（bpy）配合共享体表数学求值实现零穿模服饰剪裁，融合云盘 W1/W2/W3/W5 羽毛与做旧植鞣革贴图并在 Google Colab G4 完成 160 采样 Cycles OptiX 渲染。',
@@ -241,9 +267,9 @@
   };
 
   const TRACK_ORDER = {
-    ai: ['infra', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
-    power: ['power', 'infra', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
-    game: ['game', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
+    ai: ['infra', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
+    power: ['power', 'infra', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
+    game: ['game', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
   };
 
   const TRACK_FEATURED = {
