@@ -79,7 +79,7 @@
       pAviatorPt1:
         'Tailored distressed biker leather vest mathematically fitted over shared torso surface evaluators: folded motorcycle collar, crisp notched lapels with 4 pewter snap rivets, 3D metallic zipper teeth & hanging pull tabs, slanted welt pockets, back pointed V-yoke, princess seams, and double-stitched waistband.',
       pAviatorPt2:
-        'Vintage multi-panel leather flying helmet with sagittal/lateral seam welts, 6-rivet gunmetal ear-cup pods, eyelet & buckle hanging chin straps, forehead-normal-aligned chrome goggles, sculpted salmon-peach bill & wrinkled ochre pouch, compact white-over-black folded wings, and zero-error grounded GLB audit (182,198 tris, min_y = 0.0000m, 7 exploded-view groups).',
+        'Vintage multi-panel leather flying helmet with sagittal/lateral seam welts, 6-rivet gunmetal ear-cup pods, gently curved chin straps, wide rounded-oval forehead goggles, multi-section sculpted salmon-peach bill & soft wrinkled ochre pouch, staggered anatomical white-over-black folded wings, and zero-error grounded GLB audit (151,450 tris, 17.50 MB, min_y = 0.0000m, 7 exploded-view groups; original v1 preserved in studio for side-by-side comparison).',
       btnOpenAviator3d: 'Inspect Aviator Pelican in 3D Studio →',
       noteAviator3d: '360° interactive PBR viewer, 5 camera presets & 7-group exploded view',
       pPowerTitle: 'Electricity Market Clearing Engine & Level-4 Power Trader Simulation Workbench',
@@ -197,7 +197,7 @@
       pAviatorPt1:
         '基于共享体表方程剪裁做旧机车皮马甲：折翻立领、带 4 颗铆钉的锐利缺口大翻领、真实 3D 金属拉链齿与垂坠拉链头、双侧斜插拉链滚边口袋、背面 V 型肩轭车线、公主线与双按扣腰带。',
       pAviatorPt2:
-        '多片拼接复古皮头盔配冠脊/侧缝滚边、6 铆钉枪灰耳罩、打孔/日字扣下颌带、沿额面法线紧贴的镀铬深色护目镜、厚实三棱粉橙喙与皱褶金橙喉囊及白覆黑收拢双翼（182,198 三角面，精确接地 0.0000m，7 组可爆炸拆解）。',
+        '多片拼接圆顶旧皮飞行帽配冠脊/侧缝滚边、6 铆钉枪灰耳罩、自然微弯下颌带、宽额圆角椭圆形镀铬护目镜、深嵌眼窝眼睑、多截面圆润粉橙长喙与贴合皱褶金橙喉囊及错落斜搭白覆黑收拢双翼（151,450 三角面，17.50 MB，精确接地 0.0000m，7 组可爆炸拆解，同展厅保留 v1 原版对照）。',
       btnOpenAviator3d: '进入 3D 展厅 360° 赏析飞行员鹈鹕 →',
       noteAviator3d: '支持 360° 实时 PBR 旋转、5 组特写机位预设与 7 组爆炸拆解',
       pPowerTitle: '四级电力交易员全栈实操仿真与市场出清验算系统',

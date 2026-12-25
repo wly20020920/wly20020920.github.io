@@ -14,17 +14,25 @@
       "models": [
         {
           "id": "pelican_aviator_biker",
-          "label": "【飞行员机车大白鹈鹕】",
+          "label": "【飞行员机车大白鹈鹕 · v2 返修版】",
           "url": "./models/pelican-aviator/pelican_aviator_biker.glb",
+          "size_bytes": 18352684,
+          "updated": "2026-12-25",
+          "description": "【v2 返修精雕版】按三视图正交比例从零重构的成年飞行员机车大白鹈鹕（151,450 tris / 17.50 MB / 7 组可爆炸拆解 / 16 组写实 PBR）：肩翼宽 ~42%H、头宽 20%H、喙尖深入领口、马甲下摆 74%H、翼尖 84%H；颈部缓 S 弯与收腹站姿、多截面圆润粉橙长喙与贴合皱褶金橙喉囊、深嵌眼窝眼睑、圆顶旧皮飞行帽与宽额圆角椭圆形镀铬护目镜、椭圆光滑袖窿无空腔贴体机车皮马甲（哑光旧皮 + 领边下摆暖棕磨损 + 3D 拉链按扣）、错落斜搭肩羽/覆羽与紧凑深色主羽翼尖及凹面连贯接地蹼足。"
+        },
+        {
+          "id": "pelican_aviator_biker_v1",
+          "label": "【原版基线对照 · v1】",
+          "url": "./models/pelican-aviator/pelican_aviator_biker_v1.glb",
           "size_bytes": 21323292,
           "updated": "2026-12-25",
-          "description": "参照用户三视图精雕打造的飞行员皮甲大白鹈鹕（182,198 tris / 7 大语义拆解组 / 16 组 glTF PBR 贴图）：复古深褐做旧皮飞行员头盔与额贴镀铬护目镜、铆钉耳罩与双垂下颌带、厚实三棱粉橙长喙与紧实皱褶金橙喉囊、大敞 V 领翻领铆钉机车皮马甲（含真实 3D 拉链齿、斜插拉链口袋、背面 V 型肩轭与双按扣腰带）、紧凑收拢白覆黑飞羽双翼及精确接地橙红蹼足。"
+          "description": "【v1 原版基线对照】返修前的首版资产（182,198 tris / 20.34 MB），保留在同展厅供与 v2 返修版随时切换对比轮廓、翼羽结构、皮甲贴合度与材质高光差异。"
         }
       ],
       "presets": [
         {
           "id": "aviator_hero",
-          "label": "英雄 3/4 主视角",
+          "label": "英雄 45° 主视角",
           "tag": "HERO",
           "targetModel": "pelican_aviator_biker",
           "mode": "named_scaled",
@@ -34,9 +42,9 @@
           "minScale": 1.0,
           "mirrorBySideX": false,
           "offsetMult": [
-            -0.62,
+            -0.66,
             0.14,
-            0.9
+            0.88
           ],
           "targetMult": [
             0.0,
@@ -44,7 +52,7 @@
             0.0
           ],
           "fallbackEye": [
-            -1.45,
+            -1.5,
             0.72,
             1.85
           ],
@@ -56,7 +64,7 @@
         },
         {
           "id": "aviator_head_goggles",
-          "label": "飞行员头盔 / 护目镜 / 喙与喉囊",
+          "label": "飞行帽 / 宽额护目镜 / 喙与喉囊",
           "tag": "HEAD",
           "targetModel": "pelican_aviator_biker",
           "mode": "named_offset",
@@ -94,7 +102,7 @@
           ],
           "fallbackTarget": [
             0.0,
-            0.54,
+            0.52,
             0.06
           ]
         },
@@ -116,13 +124,13 @@
           ],
           "fallbackTarget": [
             0.0,
-            0.52,
+            0.5,
             -0.06
           ]
         },
         {
           "id": "aviator_webbed_feet",
-          "label": "橙红盾鳞胫足 & 接地全蹼足",
+          "label": "腿根短羽 / 踝部 & 凹面蹼足",
           "tag": "FEET",
           "targetModel": "pelican_aviator_biker",
           "mode": "named_offset",
