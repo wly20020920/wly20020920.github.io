@@ -56,6 +56,19 @@
       btnOpen3dStudio: 'Launch 3D Asset Studio →',
       btnOpenLiveWorkbench: 'Live Full Workbench (mc) ↗',
       note3dStudio: '360° PBR orbit, wireframe, explode view & shot presets',
+      pPelicanTitle: '"Harbor Sentinel" Great White Pelican — Procedural Blender 4.5 Organic Sculpture & Cloud Cycles OptiX Look-Dev',
+      pPelicanSummary:
+        'Museum-grade Great White Pelican (Pelecanus onocrotalus) perched on a weathered coastal harbor timber piling, 3-strand twisted mooring rope, barnacle-studded basalt tide rock, and matte black marble brass plinth. Authored purely in Blender 4.5 Python (bpy) and rendered on Google Colab G4 (RTX PRO 6000 Blackwell) with custom-derived OpenGL +Y normal & glTF ORM PBR texture sets.',
+      pelicanCap1: 'Museum Studio Key Art (1080p · 160 spp)',
+      pelicanCap2: 'Golden-Hour Coastal Lighting (1080p · 160 spp)',
+      pelicanCap3: '6-View Turnaround & Webbed Feet / Beak Macros',
+      pelicanCap4: 'Macro Portrait: Beak, Amber Pouch & Eye',
+      pPelicanPt1:
+        'Built 200+ individually sculpted closed-manifold 3D wing, tail, mantle, and nuchal crest feathers with aligned barb UVs, unified coral-culmen & slate spoon-bill with downturned hook, translucent amber gular pouch, and 4-toed totipalmate webbed feet gripping the harbor piling.',
+      pPelicanPt2:
+        'Derived 19 glTF 2.0-native PBR material sets (Albedo + OpenGL +Y Normal + packed ORM) from custom W1/W2/W3/W4 feather, timber, basalt, and marble libraries; passed zero-error GLB structural audit (min_y = 0.0000m, 8 semantic exploded-view groups).',
+      btnOpenPelican3d: 'Inspect 3D Pelican in Studio →',
+      notePelican3d: 'Interactive 360° PBR viewer, wireframe & 8-group exploded view',
       pPowerTitle: 'Electricity Market Clearing Engine & Level-4 Power Trader Simulation Workbench',
       pPowerSummary:
         'Zero-dependency Python + SQLite full-stack simulation platform built and deployed to production Linux (Nginx + systemd) in 7 days. Implements core Chinese electricity market clearing algorithms, settlement deviation auditing, and an adapted Spring Boot + Redis + Vue 3 ETS trading sandbox.',
@@ -148,6 +161,19 @@
       btnOpen3dStudio: '打开 3D 资产交互展厅 →',
       btnOpenLiveWorkbench: '打开全量实时工作台 (mc) ↗',
       note3dStudio: '支持 360° 自由旋转、线框叠加、爆炸拆解与镜头特写预设',
+      pPelicanTitle: '《海港哨兵 · 大白鹈鹕》— Blender 4.5 纯程序化生物雕塑与云端 Cycles OptiX 渲染',
+      pPelicanSummary:
+        '博物馆收藏级大白鹈鹕（Pelecanus onocrotalus）高精 3D 雕塑：栖息于风化银灰海港木桩、三股绞合麻绳、附着藤壶的湿润玄武岩礁石与拉丝黄铜嵌边黑大理石底座之上。全程以 Blender 4.5 Python（bpy）程序化构建，并在 Google Colab G4（RTX PRO 6000 Blackwell）上完成 160 采样 Cycles OptiX 渲染与全套 OpenGL +Y 法线/ORM PBR 派生。',
+      pelicanCap1: '博物馆棚拍主图（1080p · 160 采样）',
+      pelicanCap2: '黄金时段海岸暮光主图（1080p · 160 采样）',
+      pelicanCap3: '6 视角展示表与全蹼足/喙部特写',
+      pelicanCap4: '头部、珊瑚喙脊、黄金喉囊与眼神光微距',
+      pPelicanPt1:
+        '构建 200+ 根独立封闭流形 3D 飞羽/覆羽/尾羽与枕部冠羽，配齐珊瑚喙脊+蓝灰侧板+弯钩喙尖一体化勺状上喙、半透明琥珀喉囊与紧抓木桩的四趾全蹼足（总计 123,694 三角面）。',
+      pPelicanPt2:
+        '基于自建 W1/W2/W3/W4 羽毛、旧木、玄武岩与大理石素材库派生 19 套 glTF 2.0 原生 PBR 材质（Albedo + OpenGL +Y Normal + 打包 ORM），通过 GLB 自动化拓扑审计（精确接地 0.0000m，8 组语义层级可一键爆炸拆解）。',
+      btnOpenPelican3d: '进入 3D 展厅 360° 赏析大白鹈鹕 →',
+      notePelican3d: '支持 360° 实时旋转、线框模式、8 组结构爆炸拆解与特写机位',
       pPowerTitle: '四级电力交易员全栈实操仿真与市场出清验算系统',
       pPowerSummary:
         '约 7 天从零构建并部署至 Linux 服务器（Nginx + systemd）的零外部依赖 Python + SQLite 全栈系统。覆盖电力市场中长期/现货核心出清与结算验算，并完成开源 ETS 交易模拟器（Spring Boot + Redis + Vue 3）考纲本地化改造。',
@@ -189,9 +215,9 @@
   };
 
   const TRACK_ORDER = {
-    ai: ['infra', 'webgl', 'mv', 'power', 'game'],
-    power: ['power', 'infra', 'webgl', 'mv', 'game'],
-    game: ['game', 'mv', 'power', 'webgl', 'infra']
+    ai: ['infra', 'pelican', 'webgl', 'mv', 'power', 'game'],
+    power: ['power', 'infra', 'pelican', 'webgl', 'mv', 'game'],
+    game: ['game', 'pelican', 'mv', 'power', 'webgl', 'infra']
   };
 
   const TRACK_FEATURED = {

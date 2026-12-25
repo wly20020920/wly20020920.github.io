@@ -5,8 +5,122 @@
   "homeLabel": "← 返回作品集",
   "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
   "companionLabel": "全量实时工作台 (mc) ↗",
-  "defaultProject": "pelican-v11",
+  "defaultProject": "pelican-hero",
   "projects": [
+    {
+      "id": "pelican-hero",
+      "title": "Harbor Sentinel — 大白鹈鹕雕塑",
+      "defaultModel": "pelican_harbor_sentinel",
+      "models": [
+        {
+          "id": "pelican_harbor_sentinel",
+          "label": "【海港哨兵 · 大白鹈鹕】",
+          "url": "./models/pelican-hero/pelican_harbor_sentinel.glb",
+          "size_bytes": 25907828,
+          "updated": "2026-12-25",
+          "description": "大白鹈鹕 (Pelecanus onocrotalus) 高精 3D 雕塑总成：123,694 三角面，19 套基于云盘自研 W1/W3/W4 贴图派生的 PBR 材质，含独立 3D 叠层飞羽、珊瑚喙脊与黄金喉囊、全蹼四趾足、三股麻绳码头木桩与黑大理石博物馆底座（8 组可爆炸拆解）。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "pelican_hero",
+          "label": "英雄 3/4 主视角",
+          "tag": "HERO",
+          "targetModel": "pelican_harbor_sentinel",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            -0.62,
+            0.16,
+            0.92
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            -1.55,
+            1.08,
+            1.85
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.72,
+            0.0
+          ]
+        },
+        {
+          "id": "pelican_head_macro",
+          "label": "头部 / 珊瑚喙 / 黄金喉囊特写",
+          "tag": "HEAD",
+          "targetModel": "pelican_harbor_sentinel",
+          "mode": "named_offset",
+          "keywords": [
+            "Pelican_Head_Bill",
+            "Pelican_Gular_Pouch",
+            "Pelican_Eye_R"
+          ],
+          "offset": [
+            -0.68,
+            0.08,
+            0.42
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.22,
+            0.22
+          ]
+        },
+        {
+          "id": "pelican_wing_macro",
+          "label": "叠层飞羽翼帆特写",
+          "tag": "WING",
+          "targetModel": "pelican_harbor_sentinel",
+          "mode": "named_offset",
+          "keywords": [
+            "Pelican_WingPrimaries_R",
+            "Pelican_WingGreaterCoverts_R"
+          ],
+          "offset": [
+            -0.45,
+            0.48,
+            0.72
+          ],
+          "fallbackTarget": [
+            -0.45,
+            1.05,
+            -0.1
+          ]
+        },
+        {
+          "id": "pelican_feet_piling",
+          "label": "四趾全蹼足 & 码头木桩",
+          "tag": "FEET",
+          "targetModel": "pelican_harbor_sentinel",
+          "mode": "named_offset",
+          "keywords": [
+            "Pelican_Legs_Feet",
+            "Harbor_Iron_Strap",
+            "Harbor_Mooring_Rope"
+          ],
+          "offset": [
+            -0.42,
+            0.22,
+            0.62
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.46,
+            0.02
+          ]
+        }
+      ]
+    },
     {
       "id": "pelican-v11",
       "title": "Pelican - Axel F MV v11",
@@ -52,12 +166,32 @@
           "tag": "TRUCK",
           "targetModel": "truck",
           "mode": "named_scaled",
-          "keywordGroups": [["Headlight_R"], ["Headlight_L", "Headlight"]],
+          "keywordGroups": [
+            [
+              "Headlight_R"
+            ],
+            [
+              "Headlight_L",
+              "Headlight"
+            ]
+          ],
           "minScale": 0.32,
           "mirrorBySideX": true,
-          "offsetMult": [0.72, 0.28, 1.95],
-          "fallbackEye": [-0.9, -2.5, 1.0],
-          "fallbackTarget": [0.0, -1.6, 0.85]
+          "offsetMult": [
+            0.72,
+            0.28,
+            1.95
+          ],
+          "fallbackEye": [
+            -0.9,
+            -2.5,
+            1.0
+          ],
+          "fallbackTarget": [
+            0.0,
+            -1.6,
+            0.85
+          ]
         },
         {
           "id": "shot_006",
@@ -65,12 +199,29 @@
           "tag": "TRUCK",
           "targetModel": "truck",
           "mode": "named_scaled",
-          "keywordGroups": [["RoofRadar", "Radar"]],
-          "minScale": 0.70,
+          "keywordGroups": [
+            [
+              "RoofRadar",
+              "Radar"
+            ]
+          ],
+          "minScale": 0.7,
           "mirrorBySideX": false,
-          "offsetMult": [-1.15, 0.65, 1.35],
-          "fallbackEye": [-1.2, -1.4, 2.8],
-          "fallbackTarget": [0.0, 0.0, 2.1]
+          "offsetMult": [
+            -1.15,
+            0.65,
+            1.35
+          ],
+          "fallbackEye": [
+            -1.2,
+            -1.4,
+            2.8
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.0,
+            2.1
+          ]
         },
         {
           "id": "shot_012_014",
@@ -78,9 +229,21 @@
           "tag": "RIDER",
           "targetModel": "assembly",
           "mode": "named_offset",
-          "keywords": ["Cyborg_Helmet", "Cyborg_Hand_R", "ThrottleGrip"],
-          "offset": [-0.56, 0.14, 0.72],
-          "fallbackTarget": [-0.08, -0.14, 1.05]
+          "keywords": [
+            "Cyborg_Helmet",
+            "Cyborg_Hand_R",
+            "ThrottleGrip"
+          ],
+          "offset": [
+            -0.56,
+            0.14,
+            0.72
+          ],
+          "fallbackTarget": [
+            -0.08,
+            -0.14,
+            1.05
+          ]
         },
         {
           "id": "shot_015",
@@ -88,19 +251,45 @@
           "tag": "MACRO",
           "targetModel": "assembly",
           "mode": "named_offset",
-          "keywords": ["Cyborg_Boot_R", "ShiftPedal_R"],
-          "offset": [-0.54, 0.12, 0.22],
-          "fallbackTarget": [-0.24, 0.06, 0.52]
+          "keywords": [
+            "Cyborg_Boot_R",
+            "ShiftPedal_R"
+          ],
+          "offset": [
+            -0.54,
+            0.12,
+            0.22
+          ],
+          "fallbackTarget": [
+            -0.24,
+            0.06,
+            0.52
+          ]
         },
         {
           "id": "shot_017",
           "label": "shot_017 双涡喷尾口",
           "tag": "BIKE",
-          "preferModels": ["assembly", "hoverbike"],
+          "preferModels": [
+            "assembly",
+            "hoverbike"
+          ],
           "mode": "named_offset",
-          "keywords": ["Exhaust", "Nozzle", "Afterburner"],
-          "offset": [-0.42, 0.18, -0.78],
-          "fallbackTarget": [0.0, 0.92, 0.62]
+          "keywords": [
+            "Exhaust",
+            "Nozzle",
+            "Afterburner"
+          ],
+          "offset": [
+            -0.42,
+            0.18,
+            -0.78
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.92,
+            0.62
+          ]
         },
         {
           "id": "shot_064",
@@ -108,13 +297,31 @@
           "tag": "TRUCK",
           "targetModel": "truck",
           "mode": "named_scaled",
-          "keywordGroups": [null],
+          "keywordGroups": [
+            null
+          ],
           "minScale": 1.0,
           "mirrorBySideX": false,
-          "offsetMult": [-0.68, -0.06, 1.02],
-          "targetMult": [0.0, 0.04, 0.15],
-          "fallbackEye": [-2.2, -3.6, 0.7],
-          "fallbackTarget": [0.0, -0.6, 1.25]
+          "offsetMult": [
+            -0.68,
+            -0.06,
+            1.02
+          ],
+          "targetMult": [
+            0.0,
+            0.04,
+            0.15
+          ],
+          "fallbackEye": [
+            -2.2,
+            -3.6,
+            0.7
+          ],
+          "fallbackTarget": [
+            0.0,
+            -0.6,
+            1.25
+          ]
         }
       ]
     }
