@@ -69,6 +69,19 @@
         'Derived 19 glTF 2.0-native PBR material sets (Albedo + OpenGL +Y Normal + packed ORM) from custom W1/W2/W3/W4 feather, timber, basalt, and marble libraries; passed zero-error GLB structural audit (min_y = 0.0000m, 8 semantic exploded-view groups).',
       btnOpenPelican3d: 'Inspect 3D Pelican in Studio →',
       notePelican3d: 'Interactive 360° PBR viewer, wireframe & 8-group exploded view',
+      pAviatorTitle: '"Aviator Biker Pelican" — Reference-Matched Character Sculpt, Leather Garment Tailoring & Cloud Cycles OptiX',
+      pAviatorSummary:
+        'Turnaround-matched 3D character build of an Aviator Biker Great White Pelican wearing a vintage distressed leather flying helmet, brow-hugging brushed-chrome pilot goggles, ear-cup pods, and a tailored notched-lapel motorcycle leather vest. Built procedurally in Blender 4.5 Python (bpy) with mathematically conformal garment fitting, W1/W2/W3/W5 PBR textures, and 160-sample Cycles OptiX look-dev on Google Colab G4.',
+      aviatorCap1: 'Hero 3/4 Key Art (1080p · 160 spp)',
+      aviatorCap2: 'Portrait Macro: Helmet, Goggles & Pouch',
+      aviatorCap3: 'Biker Vest: Lapels, 3D Zippers & Folded Wing',
+      aviatorCap4: '3-View Turnaround (Front / Profile / Back)',
+      pAviatorPt1:
+        'Tailored distressed biker leather vest mathematically fitted over shared torso surface evaluators: folded motorcycle collar, crisp notched lapels with 4 pewter snap rivets, 3D metallic zipper teeth & hanging pull tabs, slanted welt pockets, back pointed V-yoke, princess seams, and double-stitched waistband.',
+      pAviatorPt2:
+        'Vintage multi-panel leather flying helmet with sagittal/lateral seam welts, 6-rivet gunmetal ear-cup pods, eyelet & buckle hanging chin straps, forehead-normal-aligned chrome goggles, sculpted salmon-peach bill & wrinkled ochre pouch, compact white-over-black folded wings, and zero-error grounded GLB audit (182,198 tris, min_y = 0.0000m, 7 exploded-view groups).',
+      btnOpenAviator3d: 'Inspect Aviator Pelican in 3D Studio →',
+      noteAviator3d: '360° interactive PBR viewer, 5 camera presets & 7-group exploded view',
       pPowerTitle: 'Electricity Market Clearing Engine & Level-4 Power Trader Simulation Workbench',
       pPowerSummary:
         'Zero-dependency Python + SQLite full-stack simulation platform built and deployed to production Linux (Nginx + systemd) in 7 days. Implements core Chinese electricity market clearing algorithms, settlement deviation auditing, and an adapted Spring Boot + Redis + Vue 3 ETS trading sandbox.',
@@ -174,6 +187,19 @@
         '基于自建 W1/W2/W3/W4 羽毛、旧木、玄武岩与大理石素材库派生 19 套 glTF 2.0 原生 PBR 材质（Albedo + OpenGL +Y Normal + 打包 ORM），通过 GLB 自动化拓扑审计（精确接地 0.0000m，8 组语义层级可一键爆炸拆解）。',
       btnOpenPelican3d: '进入 3D 展厅 360° 赏析大白鹈鹕 →',
       notePelican3d: '支持 360° 实时旋转、线框模式、8 组结构爆炸拆解与特写机位',
+      pAviatorTitle: '《飞行员机车大白鹈鹕》— 三视图 1:1 程序化角色精雕、贴体皮甲剪裁与云端 Cycles OptiX 渲染',
+      pAviatorSummary:
+        '严格对照三视图参考精雕打造的飞行员皮甲大白鹈鹕：佩戴做旧复古皮飞行员头盔、额贴镀铬护目镜、铆钉耳罩与双垂下颌带，身着敞怀 V 领翻领铆钉机车皮马甲。全程通过 Blender 4.5 Python（bpy）配合共享体表数学求值实现零穿模服饰剪裁，融合云盘 W1/W2/W3/W5 羽毛与做旧植鞣革贴图并在 Google Colab G4 完成 160 采样 Cycles OptiX 渲染。',
+      aviatorCap1: '全身 3/4 主视觉（1080p · 160 采样）',
+      aviatorCap2: '头部肖像微距：头盔、护目镜与皱褶喉囊',
+      aviatorCap3: '机车皮马甲微距：大翻领、3D 拉链与叠羽双翼',
+      aviatorCap4: '三视图对照定妆照（正面 / 右侧 / 背面）',
+      pAviatorPt1:
+        '基于共享体表方程剪裁做旧机车皮马甲：折翻立领、带 4 颗铆钉的锐利缺口大翻领、真实 3D 金属拉链齿与垂坠拉链头、双侧斜插拉链滚边口袋、背面 V 型肩轭车线、公主线与双按扣腰带。',
+      pAviatorPt2:
+        '多片拼接复古皮头盔配冠脊/侧缝滚边、6 铆钉枪灰耳罩、打孔/日字扣下颌带、沿额面法线紧贴的镀铬深色护目镜、厚实三棱粉橙喙与皱褶金橙喉囊及白覆黑收拢双翼（182,198 三角面，精确接地 0.0000m，7 组可爆炸拆解）。',
+      btnOpenAviator3d: '进入 3D 展厅 360° 赏析飞行员鹈鹕 →',
+      noteAviator3d: '支持 360° 实时 PBR 旋转、5 组特写机位预设与 7 组爆炸拆解',
       pPowerTitle: '四级电力交易员全栈实操仿真与市场出清验算系统',
       pPowerSummary:
         '约 7 天从零构建并部署至 Linux 服务器（Nginx + systemd）的零外部依赖 Python + SQLite 全栈系统。覆盖电力市场中长期/现货核心出清与结算验算，并完成开源 ETS 交易模拟器（Spring Boot + Redis + Vue 3）考纲本地化改造。',
@@ -215,9 +241,9 @@
   };
 
   const TRACK_ORDER = {
-    ai: ['infra', 'pelican', 'webgl', 'mv', 'power', 'game'],
-    power: ['power', 'infra', 'pelican', 'webgl', 'mv', 'game'],
-    game: ['game', 'pelican', 'mv', 'power', 'webgl', 'infra']
+    ai: ['infra', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
+    power: ['power', 'infra', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
+    game: ['game', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
   };
 
   const TRACK_FEATURED = {

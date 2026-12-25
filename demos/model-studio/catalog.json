@@ -5,8 +5,145 @@
   "homeLabel": "← 返回作品集",
   "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
   "companionLabel": "全量实时工作台 (mc) ↗",
-  "defaultProject": "pelican-hero",
+  "defaultProject": "pelican-aviator",
   "projects": [
+    {
+      "id": "pelican-aviator",
+      "title": "Aviator Biker Pelican — 飞行员机车大白鹈鹕",
+      "defaultModel": "pelican_aviator_biker",
+      "models": [
+        {
+          "id": "pelican_aviator_biker",
+          "label": "【飞行员机车大白鹈鹕】",
+          "url": "./models/pelican-aviator/pelican_aviator_biker.glb",
+          "size_bytes": 21323292,
+          "updated": "2026-12-25",
+          "description": "参照用户三视图精雕打造的飞行员皮甲大白鹈鹕（182,198 tris / 7 大语义拆解组 / 16 组 glTF PBR 贴图）：复古深褐做旧皮飞行员头盔与额贴镀铬护目镜、铆钉耳罩与双垂下颌带、厚实三棱粉橙长喙与紧实皱褶金橙喉囊、大敞 V 领翻领铆钉机车皮马甲（含真实 3D 拉链齿、斜插拉链口袋、背面 V 型肩轭与双按扣腰带）、紧凑收拢白覆黑飞羽双翼及精确接地橙红蹼足。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "aviator_hero",
+          "label": "英雄 3/4 主视角",
+          "tag": "HERO",
+          "targetModel": "pelican_aviator_biker",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            -0.62,
+            0.14,
+            0.9
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            -1.45,
+            0.72,
+            1.85
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.58,
+            0.04
+          ]
+        },
+        {
+          "id": "aviator_head_goggles",
+          "label": "飞行员头盔 / 护目镜 / 喙与喉囊",
+          "tag": "HEAD",
+          "targetModel": "pelican_aviator_biker",
+          "mode": "named_offset",
+          "keywords": [
+            "Aviator_Helmet_Cap",
+            "Aviator_Goggle_Lenses",
+            "Pelican_Gular_Pouch"
+          ],
+          "offset": [
+            -0.72,
+            0.08,
+            0.52
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.96,
+            0.14
+          ]
+        },
+        {
+          "id": "aviator_biker_vest",
+          "label": "机车皮马甲 / 翻领铆钉与拉链",
+          "tag": "VEST",
+          "targetModel": "pelican_aviator_biker",
+          "mode": "named_offset",
+          "keywords": [
+            "Biker_Vest_Shell",
+            "Biker_Vest_Lapels",
+            "Biker_Vest_ZippersRivets"
+          ],
+          "offset": [
+            -0.58,
+            0.08,
+            0.72
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.54,
+            0.06
+          ]
+        },
+        {
+          "id": "aviator_back_yoke",
+          "label": "背面 V 型肩轭 / 收拢黑翼尖",
+          "tag": "BACK",
+          "targetModel": "pelican_aviator_biker",
+          "mode": "named_offset",
+          "keywords": [
+            "Biker_Vest_Shell",
+            "Pelican_WingPrimaries_L",
+            "Pelican_WingPrimaries_R"
+          ],
+          "offset": [
+            0.42,
+            0.14,
+            -0.95
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.52,
+            -0.06
+          ]
+        },
+        {
+          "id": "aviator_webbed_feet",
+          "label": "橙红盾鳞胫足 & 接地全蹼足",
+          "tag": "FEET",
+          "targetModel": "pelican_aviator_biker",
+          "mode": "named_offset",
+          "keywords": [
+            "Pelican_Legs_Feet",
+            "Pelican_Webbing_R",
+            "Pelican_Claws_R"
+          ],
+          "offset": [
+            -0.36,
+            0.16,
+            0.52
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.1,
+            0.04
+          ]
+        }
+      ]
+    },
     {
       "id": "pelican-hero",
       "title": "Harbor Sentinel — 大白鹈鹕雕塑",
