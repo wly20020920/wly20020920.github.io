@@ -212,6 +212,76 @@
             </div>
           </article>
 
+          <!-- Project 3-00: Fenrisian Dreadnought 3D Mecha Rig & Animation -->
+          <article class="project-card" data-project="fenrisian-dreadnought">
+            <div class="project-top">
+              <div class="project-badges">
+                <span class="badge" data-role="rank-badge">3D Mecha Rig &amp; Animation / Cycles OptiX</span>
+                <span class="badge badge-live" data-i18n="badgeLive3d">Interactive 3D Studio</span>
+                <span class="badge" id="fenrisian-spec-badge">224,438 Tris · 30 Bones · 4 Actions</span>
+              </div>
+              <span class="project-date">2026.12</span>
+            </div>
+            <h3 class="project-title" data-i18n="pFenrisianTitle">
+              "Fenrisian Dreadnought" — Wolf-Guard Mecha, Secondary-Motion Pelt Rig, 4 NLA Actions &amp; Cloud Cycles OptiX
+            </h3>
+            <p class="project-summary" data-i18n="pFenrisianSummary">
+              Monumental 3.20 m Fenrisian Wolf-Guard Dreadnought authored procedurally in Blender 4.5 Python (bpy) with 224,438 triangles, 12 PBR materials (including frost-cyan plasma emissive glow_frost_cyan, weathered slate ceramite, dry wolf fur, and Nordic runes), 30-bone skeletal skinning across 30 semantic SkinnedMesh assemblies, and 4 seamless looping NLA animations featuring rear wolf-pelt cloak secondary motion, rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.
+            </p>
+
+            <div class="gallery-grid">
+              <figure class="gallery-item" data-lightbox="./assets/fenrisian-dreadnought-hero.jpg" data-caption="Fenrisian Dreadnought — Hero 3/4 Key Art | 1080p Cycles OptiX (160 Samples)">
+                <img src="./assets/fenrisian-dreadnought-hero.jpg" alt="Fenrisian Dreadnought wolf-guard mecha hero 3/4 studio Cycles render" loading="lazy" />
+                <figcaption class="gallery-caption">
+                  <span data-i18n="fenrisianCap1">Hero 3/4 Key Art (1080p · 160 spp)</span>
+                  <span data-i18n="zoomHint">Click to zoom</span>
+                </figcaption>
+              </figure>
+              <figure class="gallery-item" data-lightbox="./assets/fenrisian-dreadnought-shrine.jpg" data-caption="Fenrisian Dreadnought — Chest Great-Wolf Shrine, 6-Fang Necklace, Nordic Runes &amp; Frost-Cyan Eyes Macro">
+                <img src="./assets/fenrisian-dreadnought-shrine.jpg" alt="Fenrisian Dreadnought great-wolf chest sculpture and glowing cyan visor macro" loading="lazy" />
+                <figcaption class="gallery-caption">
+                  <span data-i18n="fenrisianCap2">Great-Wolf Shrine &amp; 6-Fang Necklace Macro</span>
+                  <span data-i18n="zoomHint">Click to zoom</span>
+                </figcaption>
+              </figure>
+              <figure class="gallery-item" data-lightbox="./assets/fenrisian-dreadnought-reactor.jpg" data-caption="Fenrisian Dreadnought — Dorsal 16-Vane Frost-Plasma Reactor, Twin Smokestacks &amp; Yellow Wolf Pauldron">
+                <img src="./assets/fenrisian-dreadnought-reactor.jpg" alt="Fenrisian Dreadnought dorsal 16-vane frost-cyan plasma reactor and yellow wolf pauldron" loading="lazy" />
+                <figcaption class="gallery-caption">
+                  <span data-i18n="fenrisianCap3">Dorsal 16-Vane Frost Reactor &amp; Pauldron</span>
+                  <span data-i18n="zoomHint">Click to zoom</span>
+                </figcaption>
+              </figure>
+              <figure class="gallery-item" data-lightbox="./assets/fenrisian-dreadnought-turnaround.jpg" data-caption="Fenrisian Dreadnought — Front / Profile / Back Studio Turnaround Lineup">
+                <img src="./assets/fenrisian-dreadnought-turnaround.jpg" alt="Fenrisian Dreadnought 3-view studio turnaround lineup" loading="lazy" />
+                <figcaption class="gallery-caption">
+                  <span data-i18n="fenrisianCap4">3-View Turnaround (Front / Profile / Back)</span>
+                  <span data-i18n="zoomHint">Click to zoom</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <ul class="project-points">
+              <li data-i18n="pFenrisianPt1">True 3D physical chirality locked across all views: right shoulder (-X, viewer's left in Front) mounts the crimson/black sawtooth pauldron, trophy snarling wolf head, shaggy rear wolf-pelt cloak, and continuous diagonal strap with 3 fang cords; left shoulder (+X) bears the amber-yellow wolf-emblem pauldron. Front centerpiece combines the 3D snarling great-wolf chest sculpture, 6-fang necklace, glowing glow_frost_cyan visor eyes, 16-vane dorsal plasma reactor, Nordic braided rims, compass knee medallions, and wolf-head greave reliefs (exact 3.2000 m height, Y = 0.0000 m grounded).</li>
+              <li data-i18n="pFenrisianPt2">30-bone glTF 2.0 skeletal rig (30 semantic SkinnedMesh assemblies, 23.51 MB) including 2 soft secondary-motion cloak bones (Pelt_Cloak_Upper/Lower) driving 4 seamless looping NLA actions (Fenris Prowl Idle 4.0s, Wolf Pack March 3.0s, Frost Claw Rend 3.6s, Allfather Oath 3.33s; 0.00mm/0.000° loop seam) with live Three.js AnimationMixer playback, scrubber, Rest Pose reset, SkinnedMesh-safe explode, and static v1 baseline (19.41 MB) comparison.</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tech-tag">Blender 4.5 LTS (bpy)</span>
+              <span class="tech-tag">Cycles OptiX (RTX PRO 6000)</span>
+              <span class="tech-tag">30-Bone Secondary Rig</span>
+              <span class="tech-tag">Three.js AnimationMixer</span>
+              <span class="tech-tag">Automated GLB QA</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="./demos/model-studio/?project=fenrisian-dreadnought" data-i18n="btnOpenFenrisian3d">
+                Inspect &amp; Animate in 3D Studio →
+              </a>
+              <a class="btn btn-secondary btn-sm" href="http://wanliyanghecloud.dpdns.org:8095/?project=fenrisian-dreadnought" target="_blank" rel="noopener noreferrer" data-i18n="btnOpenLiveWorkbench">
+                Live Full Workbench (mc) ↗
+              </a>
+              <span class="inline-note" data-i18n="noteFenrisian3d">Live 4-action playback w/ wolf-pelt cloak sway, scrubber &amp; 30-part explode view</span>
+            </div>
+          </article>
+
           <!-- Project 3-0: Reliquary Dreadnought 3D Mecha Rig & Animation -->
           <article class="project-card" data-project="reliquary-dreadnought">
             <div class="project-top">

@@ -5,8 +5,139 @@
   "homeLabel": "← 返回作品集",
   "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
   "companionLabel": "全量实时工作台 (mc) ↗",
-  "defaultProject": "reliquary-dreadnought",
+  "defaultProject": "fenrisian-dreadnought",
   "projects": [
+    {
+      "id": "fenrisian-dreadnought",
+      "title": "Fenrisian Dreadnought — 芬里斯苍狼无畏重装机甲",
+      "defaultModel": "fenrisian_dreadnought",
+      "models": [
+        {
+          "id": "fenrisian_dreadnought",
+          "label": "【芬里斯苍狼无畏机甲 · v2 骨骼动作版】",
+          "url": "./models/fenrisian-dreadnought/fenrisian_dreadnought.glb?v=2",
+          "size_bytes": 24653128,
+          "updated": "2026-12-26",
+          "description": "224,438 tris · 30 根骨骼（含 2 根狼皮披风柔性次级骨骼）· 30 组语义 SkinnedMesh · 4 套无缝循环 NLA 动作（苍狼警戒 / 狼群行军 / 冰牙撕裂 / 全父誓言）· 12 组写实 PBR 材质 · 精确 3.2000m 身高与 Y=0.0000m 平底接地"
+        },
+        {
+          "id": "fenrisian_dreadnought_v1",
+          "label": "【原版静态基线 · v1】",
+          "url": "./models/fenrisian-dreadnought/fenrisian_dreadnought_v1.glb?v=1",
+          "size_bytes": 20356668,
+          "updated": "2026-12-26",
+          "description": "224,438 tris 静态基线版（10 组语义可爆炸拆解 / 12 组写实 PBR 材质 / 精确 3.2000m 身高与 Y=0.0000m 平底接地 / 背部 16 叶冰蓝等离子反应炉）"
+        }
+      ],
+      "presets": [
+        {
+          "id": "fenris_hero",
+          "label": "3/4 苍狼全貌视角",
+          "tag": "HERO",
+          "targetModel": "fenrisian_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Fenris_Torso_WolfShrine",
+            "Fenris_Pauldron_Pelt_R",
+            "Fenris_Leg_L"
+          ],
+          "offset": [
+            -3.65,
+            0.68,
+            4.35
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.56,
+            0.0
+          ]
+        },
+        {
+          "id": "fenris_wolf_shrine",
+          "label": "胸前巨狼首 / 六牙项链 / 冰蓝眼",
+          "tag": "WOLF_SHRINE",
+          "targetModel": "fenrisian_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Fenris_Head_Helmet",
+            "Fenris_Torso_WolfShrine"
+          ],
+          "offset": [
+            0.62,
+            0.14,
+            2.25
+          ],
+          "fallbackTarget": [
+            0.0,
+            2.2,
+            0.55
+          ]
+        },
+        {
+          "id": "fenris_pelt_mantle",
+          "label": "狼皮披风 / 战利狼首 / 三牙皮绳",
+          "tag": "PELT_MANTLE",
+          "targetModel": "fenrisian_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Fenris_Pauldron_Pelt_R",
+            "Fenris_Pelt_Cloak"
+          ],
+          "offset": [
+            -2.35,
+            0.32,
+            -1.65
+          ],
+          "fallbackTarget": [
+            -0.72,
+            2.1,
+            -0.25
+          ]
+        },
+        {
+          "id": "fenris_frost_reactor",
+          "label": "背部 16 叶冰蓝反应炉 / 双烟囱",
+          "tag": "FROST_REACTOR",
+          "targetModel": "fenrisian_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Fenris_Dorsal_Reactor_Housing",
+            "Fenris_Dorsal_Reactor_Turbine"
+          ],
+          "offset": [
+            1.35,
+            0.24,
+            -2.55
+          ],
+          "fallbackTarget": [
+            0.0,
+            2.3,
+            -0.58
+          ]
+        },
+        {
+          "id": "fenris_greave_runes",
+          "label": "胫甲狼首浮雕 / 符文膝章 / 重足",
+          "tag": "GREAVE_RUNES",
+          "targetModel": "fenrisian_dreadnought",
+          "mode": "named_offset",
+          "keywords": [
+            "Fenris_Leg_L_Greave",
+            "Fenris_Leg_L_Foot"
+          ],
+          "offset": [
+            1.55,
+            0.24,
+            2.05
+          ],
+          "fallbackTarget": [
+            0.55,
+            0.52,
+            0.0
+          ]
+        }
+      ]
+    },
     {
       "id": "reliquary-dreadnought",
       "title": "Reliquary Dreadnought — 圣龛无畏重装机甲",

@@ -69,6 +69,19 @@
         'Derived 19 glTF 2.0-native PBR material sets (Albedo + OpenGL +Y Normal + packed ORM) from custom W1/W2/W3/W4 feather, timber, basalt, and marble libraries; passed zero-error GLB structural audit (min_y = 0.0000m, 8 semantic exploded-view groups).',
       btnOpenPelican3d: 'Inspect 3D Pelican in Studio →',
       notePelican3d: 'Interactive 360° PBR viewer, wireframe & 8-group exploded view',
+      pFenrisianTitle: '"Fenrisian Dreadnought" — Wolf-Guard Mecha, Secondary-Motion Pelt Rig, 4 NLA Actions & Cloud Cycles OptiX',
+      pFenrisianSummary:
+        'Monumental 3.20 m Fenrisian Wolf-Guard Dreadnought authored procedurally in Blender 4.5 Python (bpy) with 224,438 triangles, 12 PBR materials (including frost-cyan plasma emissive glow_frost_cyan, weathered slate ceramite, dry wolf fur, and Nordic runes), 30-bone skeletal skinning across 30 semantic SkinnedMesh assemblies, and 4 seamless looping NLA animations featuring rear wolf-pelt cloak secondary motion, rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.',
+      fenrisianCap1: 'Hero 3/4 Key Art (1080p · 160 spp)',
+      fenrisianCap2: 'Great-Wolf Shrine & 6-Fang Necklace Macro',
+      fenrisianCap3: 'Dorsal 16-Vane Frost Reactor & Pauldron',
+      fenrisianCap4: '3-View Turnaround (Front / Profile / Back)',
+      pFenrisianPt1:
+        "True 3D physical chirality locked across all views: right shoulder (-X, viewer's left in Front) mounts the crimson/black sawtooth pauldron, trophy snarling wolf head, shaggy rear wolf-pelt cloak, and continuous diagonal strap with 3 fang cords; left shoulder (+X) bears the amber-yellow wolf-emblem pauldron. Front centerpiece combines the 3D snarling great-wolf chest sculpture, 6-fang necklace, glowing glow_frost_cyan visor eyes, 16-vane dorsal plasma reactor, Nordic braided rims, compass knee medallions, and wolf-head greave reliefs (exact 3.2000 m height, Y = 0.0000 m grounded).",
+      pFenrisianPt2:
+        '30-bone glTF 2.0 skeletal rig (30 semantic SkinnedMesh assemblies, 23.51 MB) including 2 soft secondary-motion cloak bones (Pelt_Cloak_Upper/Lower) driving 4 seamless looping NLA actions (Fenris Prowl Idle 4.0s, Wolf Pack March 3.0s, Frost Claw Rend 3.6s, Allfather Oath 3.33s; 0.00mm/0.000° loop seam) with live Three.js AnimationMixer playback, scrubber, Rest Pose reset, SkinnedMesh-safe explode, and static v1 baseline (19.41 MB) comparison.',
+      btnOpenFenrisian3d: 'Inspect & Animate in 3D Studio →',
+      noteFenrisian3d: 'Live 4-action playback w/ wolf-pelt cloak sway, scrubber & 30-part explode view',
       pDreadnoughtTitle: '"Reliquary Dreadnought" — Gothic Cathedral Mecha, Skeletal Rigging, 4 NLA Actions & Cloud Cycles OptiX',
       pDreadnoughtSummary:
         'Monumental 3.20 m gothic-industrial Reliquary Dreadnought built procedurally in Blender 4.5 Python (bpy) with 213,128 triangles, 12 PBR materials (ORM + OpenGL +Y Normal + AO + Emissive), 28-bone skeletal skinning across 29 semantic assemblies, and 4 seamless looping NLA animations (Idle Vigil 4.0s, Heavy March 3.0s, Crusader Smash 3.6s, Sanctuary Salute 3.33s), look-dev rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.',
@@ -200,6 +213,19 @@
         '基于自建 W1/W2/W3/W4 羽毛、旧木、玄武岩与大理石素材库派生 19 套 glTF 2.0 原生 PBR 材质（Albedo + OpenGL +Y Normal + 打包 ORM），通过 GLB 自动化拓扑审计（精确接地 0.0000m，8 组语义层级可一键爆炸拆解）。',
       btnOpenPelican3d: '进入 3D 展厅 360° 赏析大白鹈鹕 →',
       notePelican3d: '支持 360° 实时旋转、线框模式、8 组结构爆炸拆解与特写机位',
+      pFenrisianTitle: '《芬里斯苍狼无畏重装机甲》— 狼皮次级骨骼绑定、4 段 NLA 动作与云端 Cycles OptiX 渲染',
+      pFenrisianSummary:
+        '3.20 米级芬里斯苍狼无畏重装机甲：全程以 Blender 4.5 Python（bpy）程序化精雕（224,438 三角面 / 12 套写实 PBR 材质含冰蓝等离子自发光 glow_frost_cyan、风化灰蓝陶瓷甲、干爽粗粝狼皮与北欧符文铜金），完成 30 根骨骼蒙皮绑定（30 组语义 SkinnedMesh 总成，23.51 MB）与 4 段带背部狼皮披风柔性摆动的无缝循环 NLA 动作，在 Google Colab G4（RTX PRO 6000 Blackwell）完成 160 采样 Cycles OptiX 渲染。',
+      fenrisianCap1: '英雄 3/4 主视觉（1080p · 160 采样）',
+      fenrisianCap2: '胸前巨狼首、六牙项链与冰蓝眼微距',
+      fenrisianCap3: '背部 16 叶冰蓝等离子反应炉与黄肩甲微距',
+      fenrisianCap4: '三视图定妆照（正面 / 侧面 / 背面）',
+      pFenrisianPt1:
+        '全视角锁定真实 3D 左右手性：右肩（-X，正视图左侧）配备暗红黑锯齿肩甲、战利咆哮狼首、背部层叠狼皮长披风与连续斜挎皮带三牙坠绳；左肩（+X）配备琥珀黄底黑狼头肩甲。胸前立体巨狼首与六牙项圈、冰蓝护目眼、背部 16 叶冰蓝涡轮反应炉、北欧编织金边、罗盘膝章与胫甲狼首浮雕（精确 3.2000 m 身高、Y = 0.0000 m 平底接地）。',
+      pFenrisianPt2:
+        '30 骨 glTF 2.0 蒙皮含 2 根披风次级柔性骨骼（Pelt_Cloak_Upper/Lower），驱动 4 段零接缝循环动作（苍狼警戒 4.0s、狼群行军 3.0s、冰牙撕裂 3.6s、全父誓言 3.33s；0.00mm/0.000°），展厅内置 Three.js AnimationMixer 实时播放、时间轴拖拽、静止原姿复位、蒙皮安全爆炸拆解，并保留 v1 静态基线（19.41 MB）同台对照。',
+      btnOpenFenrisian3d: '进入 3D 展厅预览苍狼动作 →',
+      noteFenrisian3d: '支持 4 段动作与狼皮披风随动摆动、时间轴拖拽及 30 部件爆炸拆解',
       pDreadnoughtTitle: '《圣龛无畏重装机甲》— 哥特式圣龛机甲程序化精雕、骨骼蒙皮、4 段 NLA 动作与云端 Cycles OptiX 渲染',
       pDreadnoughtSummary:
         '3.20 米级哥特工业风圣龛无畏重装机甲：全程以 Blender 4.5 Python（bpy）程序化构建（213,128 三角面 / 12 套写实 PBR 材质含 ORM、OpenGL +Y 法线、AO 与自发光），完成 28 根骨骼蒙皮绑定（29 组语义 SkinnedMesh 总成，23.68 MB）与 4 段无缝循环 NLA 动作（待机警戒 4.0s、重装行军 3.0s、铁拳重击 3.6s、圣龛宣誓 3.33s），在 Google Colab G4（RTX PRO 6000 Blackwell）完成 160 采样 Cycles OptiX 渲染。',
@@ -267,9 +293,9 @@
   };
 
   const TRACK_ORDER = {
-    ai: ['infra', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
-    power: ['power', 'infra', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
-    game: ['game', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
+    ai: ['infra', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
+    power: ['power', 'infra', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
+    game: ['game', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
   };
 
   const TRACK_FEATURED = {
