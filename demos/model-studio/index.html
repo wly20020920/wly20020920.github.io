@@ -435,6 +435,7 @@
   <script src="./vendor/OrbitControls.js"></script>
   <script src="./vendor/GLTFLoader.js"></script>
   <script src="./vendor/RoomEnvironment.js"></script>
+  <script src="./vendor/meshopt_decoder.js"></script>
 
   <script>
     (function () {
@@ -531,6 +532,7 @@
       scene.add(assetRootGroup);
 
       const loader = new THREE.GLTFLoader();
+      if (typeof MeshoptDecoder !== 'undefined') { loader.setMeshoptDecoder(MeshoptDecoder); }
 
       // Smooth Camera Animation
       let camAnim = null;

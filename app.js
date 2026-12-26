@@ -69,6 +69,69 @@
         'Derived 19 glTF 2.0-native PBR material sets (Albedo + OpenGL +Y Normal + packed ORM) from custom W1/W2/W3/W4 feather, timber, basalt, and marble libraries; passed zero-error GLB structural audit (min_y = 0.0000m, 8 semantic exploded-view groups).',
       btnOpenPelican3d: 'Inspect 3D Pelican in Studio →',
       notePelican3d: 'Interactive 360° PBR viewer, wireframe & 8-group exploded view',
+      pCodexPelicanTitle: '"Codex Aviator Pelican" — 478K Sculpt PBR Look-Dev, Full-Grain Biker Leather & Blender 5.2 Cycles OptiX',
+      pCodexPelicanSummary:
+        'High-density 478K-triangle Aviator Pelican sculpt upgraded on Google Colab G4 (RTX PRO 6000 Blackwell) via our persistent Blender 5.2.6 LTS hot-render daemon: dense pebbled full-grain biker leather vest, 18K brushed gold shades with polarized studio reflections, micro-barb plumage normals, translucent amber pouch, scaly webbed feet, and gltfpack Meshopt delivery (80.2% compression) paired with original clay comparison.',
+      cPelCap1: 'Hero 3/4 Key Art (Blender 5.2 OptiX)',
+      cPelCap2: 'Portrait Macro: Shades, Bill & Pouch',
+      cPelCap3: 'Pebbled Biker Leather & Nickel Hardware',
+      cPelCap4: '3-View Turnaround (Front / Profile / Back)',
+      pCodexPelicanPt1:
+        'Authored NumPy-vectorized world-space box UVs and custom procedural tileable OpenGL +Y normal/roughness maps (32x32 pebbled leather grain, anisotropic feather barbs, reptile foot scales, brushed gold & nickel) rendered in 7.7s total on G4 hot-daemon OptiX.',
+      pCodexPelicanPt2:
+        'Compressed from 13.68 MB to 2.71 MB (80.2% savings) via gltfpack EXT_meshopt_compression while preserving all 29 semantic mesh nodes and side-by-side Clay sculpt baseline (1.60 MB) in Three.js 3D Studio.',
+      btnOpenCodexPelican: 'Inspect PBR & Clay in 3D Studio →',
+      noteCodexCompare: 'Toggle finished PBR look-dev vs original Codex clay sculpt',
+      pVesperHoverTitle: '"Vesper & Sci-Fi Hoverbike" — Aerospace Pearl-Ceramic Look-Dev, Carbon Chassis & 3-Asset Studio Pack',
+      pVesperHoverSummary:
+        'Futuristic twin-prong Hoverbike (217K tris), standalone Vesper mechanical rider (280K tris), and integrated mounted assembly (498K tris) upgraded from Codex white clay into aerospace pearlescent clearcoat ceramic, brushed CNC aluminum, 2x2 twill carbon weave, smoked sapphire canopy, and glowing ice-cyan LED optics on Google Colab G4 Blender 5.2 Cycles OptiX.',
+      vhCap1: 'Mounted Future Ride 3/4 Hero',
+      vhCap2: 'Vesper Mechanical Rider (Solo)',
+      vhCap3: 'Sci-Fi Hoverbike Chassis (Solo)',
+      vhCap4: '3-View Turnaround & Twin Thrusters',
+      pVesperHoverPt1:
+        'All three scenes (mounted ride, solo rider, solo hoverbike) plus original clay baseline processed and Cycles OptiX rendered in 15.0s end-to-end inside our warm Blender 5.2 daemon with zero cold-start overhead.',
+      pVesperHoverPt2:
+        'Every interactive WebGL asset compressed via gltfpack Meshopt (Hoverbike 1.76 MB, Vesper Solo 2.31 MB, Mounted Ride 4.00 MB, Clay 2.61 MB) for instant 360° inspection in 3D Studio.',
+      btnOpenVesperHover: 'Inspect Rider, Bike & Clay in 3D Studio →',
+      noteVesperHover: 'Switch between Mounted PBR, Solo Rider, Solo Bike & Clay',
+      pCruiserTitle: '"Vintage V-Twin Cruiser" — 494K Clay-to-Chrome Automotive PBR Look-Dev & Blender 5.2 Cycles OptiX',
+      pCruiserSummary:
+        'Classic 486-part cruiser motorcycle clay sculpt transformed into showroom automotive PBR: deep metallic oxblood-crimson lacquer clearcoat tank and fenders, mirror-polished chrome twin exhausts and telescopic forks, bead-blasted cast aluminum V-twin cooling fins, cognac pebbled leather saddle, vulcanized rubber tires, and warm halogen headlamp.',
+      crCap1: 'Showroom 3/4 Key Art (OptiX)',
+      crCap2: 'V-Twin Engine & Chrome Exhaust Macro',
+      crCap3: 'Front Headlamp, Tank & Cockpit',
+      crCap4: '3-View Turnaround (Front / Side / Rear)',
+      pCruiserPt1:
+        'Semantic material separation across 11 automotive shader groups (including exhaust-collection chrome override) rendered across all 6 Cycles OptiX studio angles in 10.4s on G4 RTX PRO 6000.',
+      pCruiserPt2:
+        'gltfpack Meshopt shrinks the 494K-triangle PBR assembly from 14.87 MB to 3.69 MB (75.2% reduction) with original 2.37 MB gray clay baseline preserved for instant studio comparison.',
+      btnOpenCruiser: 'Inspect Cruiser PBR & Clay in 3D Studio →',
+      pCodexAstartesTitle: '"Astartes Space Marine" — 621K Clay Sculpt to Ultramarines Ceramite & Imperial Gold PBR Look-Dev',
+      pCodexAstartesSummary:
+        'Monumental 2.55 m, 621K-triangle Astartes Space Marine clay sculpt upgraded to battle-worn Macragge cobalt ceramite armor with micro-scratch roughness/normal maps, hammered antique imperial gold trim and sculpted reliefs (winged skull imperialis, laurel wreath pauldron, belt & dorsal skulls), ruby-crimson glowing optics, ribbed elastomer undersuit, and parchment purity seal.',
+      astCap1: 'Ultramarines Hero 3/4 Key Art',
+      astCap2: 'Helmet Optics, Imperialis & Seal Macro',
+      astCap3: 'Dorsal Power Pack & Laurel Pauldron',
+      astCap4: '3-View Turnaround (Front / Profile / Back)',
+      pCodexAstartesPt1:
+        'Mapped all 1,042 sub-meshes across 8 semantic PBR shaders with micro-scratched ceramite, hammered gold, and AgX-calibrated deep crimson optics; full 6-shot Cycles OptiX suite completed in 18.4s on G4.',
+      pCodexAstartesPt2:
+        'Compressed from 21.21 MB raw glTF to 5.38 MB via gltfpack Meshopt (74.6% reduction) alongside the 3.55 MB original Codex gray clay sculpt for side-by-side 3D Studio inspection.',
+      btnOpenCodexAstartes: 'Inspect Astartes PBR & Clay in 3D Studio →',
+      pVesperErasTitle: '"Vesper Evolution Eras" — Steam Brass, Combustion Cafe-Racer & Cyber Hubless Neon 3-Era Collection',
+      pVesperErasSummary:
+        'Three distinct historical/futuristic iterations of the Vesper rider & motorcycle lineup (1.60M combined triangles across 2,470+ sub-meshes) look-dev rendered in 20.4s on Google Colab G4 Blender 5.2 Cycles OptiX: Victorian British Racing Green enamel & hammered brass/copper boilers (Steam), ivory-crimson cafe-racer lacquer & stainless twin pipes (Combustion), and satin titanium carbon hubless wheel neon (Cyber).',
+      veCap1: 'Era 03 · Cyber Hubless Neon',
+      veCap2: 'Era 01 · Victorian Steam & Brass',
+      veCap3: 'Era 02 · Combustion Cafe-Racer',
+      veCap4: '3-Era Orthographic Profile Lineup',
+      pVesperErasPt1:
+        'Custom per-era Cycles OptiX lighting & PBR shaders (hammered brass/copper patina, automotive cream/crimson lacquer, dark titanium + cyan/rose emissive studio reflections) rendered across all 3 eras in 20.4s total.',
+      pVesperErasPt2:
+        'All three era assemblies (4.22–4.27 MB each) plus Cyber clay baseline (2.87 MB) compressed via gltfpack Meshopt and switchable live inside a single 3D Studio project.',
+      btnOpenVesperEras: 'Explore All 3 Eras & Clay in 3D Studio →',
+      noteVesperEras: 'Switch live between Steam, Combustion, Cyber PBR & Clay',
       pFenrisianTitle: '"Fenrisian Dreadnought" — Wolf-Guard Mecha, Secondary-Motion Pelt Rig, 4 NLA Actions & Cloud Cycles OptiX',
       pFenrisianSummary:
         'Monumental 3.20 m Fenrisian Wolf-Guard Dreadnought authored procedurally in Blender 4.5 Python (bpy) with 224,438 triangles, 12 PBR materials (including frost-cyan plasma emissive glow_frost_cyan, weathered slate ceramite, dry wolf fur, and Nordic runes), 30-bone skeletal skinning across 30 semantic SkinnedMesh assemblies, and 4 seamless looping NLA animations featuring rear wolf-pelt cloak secondary motion, rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.',
@@ -213,6 +276,69 @@
         '基于自建 W1/W2/W3/W4 羽毛、旧木、玄武岩与大理石素材库派生 19 套 glTF 2.0 原生 PBR 材质（Albedo + OpenGL +Y Normal + 打包 ORM），通过 GLB 自动化拓扑审计（精确接地 0.0000m，8 组语义层级可一键爆炸拆解）。',
       btnOpenPelican3d: '进入 3D 展厅 360° 赏析大白鹈鹕 →',
       notePelican3d: '支持 360° 实时旋转、线框模式、8 组结构爆炸拆解与特写机位',
+      pCodexPelicanTitle: '《飞行员大白鹈鹕 · Codex 478K 高精精雕》— Blender 5.2 常驻渲染 PBR 材质重塑与灰模对照',
+      pCodexPelicanSummary:
+        '基于 Codex 478K 三角面高精雕刻，在 Google Colab G4（RTX PRO 6000 Blackwell）上通过常驻 Blender 5.2.6 LTS 极速渲染器完成全套 PBR 写实升级：32x32 密集荔枝纹全粒面机车皮马甲、18K 刷丝金镜框与偏光墨镜、微距羽枝法线、半透明琥珀喉囊与鳞纹橙色蹼足，经 gltfpack Meshopt 压缩至 2.71 MB（瘦身 80.2%）并保留原版灰模同台对照。',
+      cPelCap1: '全身 3/4 棚拍主图（Blender 5.2 OptiX）',
+      cPelCap2: '肖像微距：18K 金墨镜、珊瑚长喙与喉囊',
+      cPelCap3: '荔枝纹机车皮甲与拉丝镍金属拉链微距',
+      cPelCap4: '三视图定妆照（正面 / 侧面 / 背面）',
+      pCodexPelicanPt1:
+        '采用 NumPy 向量化世界空间 Box-UV 与自研无缝程序化 OpenGL +Y 法线/粗糙度贴图，在 G4 Blender 5.2 热驻留守护进程内仅 7.7 秒即完成全部 6 视角 Cycles OptiX 渲染与双版 GLB 导出。',
+      pCodexPelicanPt2:
+        '经 gltfpack EXT_meshopt_compression 将 13.68 MB 无损压缩至 2.71 MB，完整保留 29 组语义部件节点，并在 Three.js 3D 展厅内置 1.60 MB 原版素模一键切换对比。',
+      btnOpenCodexPelican: '进入 3D 展厅对比 PBR 与灰模 →',
+      noteCodexCompare: '支持在 3D 展厅一键切换 PBR 精修成品与 Codex 原版灰模',
+      pVesperHoverTitle: '《Vesper 机械骑士 & 科幻双叉悬浮摩托》— 航天珠光陶瓷清漆、碳纤维车架与三模型交互套件',
+      pVesperHoverSummary:
+        '整合 Codex 科幻悬浮摩托（217K 面）、Vesper 独立机械骑士（280K 面）与未来骑乘总成（498K 面），在 G4 Blender 5.2 上升级为航天珠光白双层清漆、CNC 拉丝铝锻件、2x2 斜纹碳纤维骨架、烟熏蓝宝石风挡与冰蓝 LED 光学灯条，实现全套三模型加原版白灰模同台交互展示。',
+      vhCap1: '未来骑乘总成 3/4 主视觉',
+      vhCap2: 'Vesper 机械骑士独立站姿棚拍',
+      vhCap3: '双叉悬浮摩托独立车体棚拍',
+      vhCap4: '三视图定妆照与尾部双推进喷管',
+      pVesperHoverPt1:
+        '三套独立 .blend 工程加灰模对照在 G4 Blender 5.2 常驻极速渲染器内零冷启动连续跑完，全部 6 张高精 Cycles OptiX 棚拍图与 4 组 GLB 总耗时仅 15.0 秒。',
+      pVesperHoverPt2:
+        '全系列经 gltfpack Meshopt 极致压缩（独立车体 1.76 MB、骑士 2.31 MB、骑乘总成 4.00 MB、原版灰模 2.61 MB），浏览器秒开 360° 实时审查。',
+      btnOpenVesperHover: '进入 3D 展厅体验骑士、悬浮车与灰模 →',
+      noteVesperHover: '支持随时切换未来骑乘 PBR、独立骑士、独立悬浮车与原版白灰模',
+      pCruiserTitle: '《复古 V-Twin 重型巡航摩托》— 494K 灰模到牛血红清漆 & 镜面镀铬汽车级 PBR 重塑',
+      pCruiserSummary:
+        '将 Codex 486 部件、494K 三角面复古巡航摩托纯灰模重塑为展厅级汽车写实 PBR：深酒红金属清漆油箱与挡泥板、镜面镀铬双排气与倒立前叉、喷砂铸铝双缸散热鳍片、干邑棕荔枝纹鞍座、硫化橡胶胎纹与暖光卤素大灯，在 G4 Blender 5.2 Cycles OptiX 上完成全视角棚拍。',
+      crCap1: '汽车影棚 3/4 主视觉（Cycles OptiX）',
+      crCap2: 'V-Twin 风冷双缸引擎与镀铬排气微距',
+      crCap3: '镀铬圆灯、牛血红油箱与车把特写',
+      crCap4: '三视图定妆照（正视 / 左侧 / 后视）',
+      pCruiserPt1:
+        '覆盖全部 11 组语义汽车材质槽（并对双边排气总成精准映射镜面镀铬），G4 热驻留守护进程 10.4 秒完渲 6 视角 Cycles OptiX 与双版 GLB。',
+      pCruiserPt2:
+        'gltfpack Meshopt 将 14.87 MB PBR 模型压缩至 3.69 MB（体积立减 75.2%），同展厅保留 2.37 MB 原版纯灰模供直观对比工业倒角与镀铬反射。',
+      btnOpenCruiser: '进入 3D 展厅对比巡航摩托 PBR 与灰模 →',
+      pCodexAstartesTitle: '《战锤星际战士 · Astartes》— 621K 灰模精雕到极限战士钴蓝陶钢 & 帝国金 PBR 重塑',
+      pCodexAstartesSummary:
+        '2.55 米高、621K 三角面战锤星际战士纯灰模精雕，在 G4 Blender 5.2 上赋予极限战士马库拉格战损微划痕钴蓝陶钢装甲、锻打做旧帝国金肩边与浮雕（胸前翼骨徽、月桂花环肩甲、腰带与背包骸骨）、AgX 校准深红发光目镜、哑光棱纹内衬与羊皮纸纯洁印记。',
+      astCap1: '极限战士全身 3/4 主视觉',
+      astCap2: '头盔炽红目镜、胸前翼骨与纯洁印记微距',
+      astCap3: '背部动力背包喷口与月桂花环肩甲微距',
+      astCap4: '三视图定妆照（正面 / 侧面 / 背面）',
+      pCodexAstartesPt1:
+        '完整映射全角色 1,042 个子部件与 8 组语义 PBR 材质槽（微划痕战损陶钢 + 锻打帝国金 + 炽红发光护目镜），6 视角 Cycles OptiX 在 G4 上 18.4 秒极速出图。',
+      pCodexAstartesPt2:
+        '经 gltfpack Meshopt 由 21.21 MB 压缩至 5.38 MB（节省 74.6%），同展厅保留 3.55 MB 原版纯灰模对照雕刻浮雕与盔甲体块。',
+      btnOpenCodexAstartes: '进入 3D 展厅对比星际战士 PBR 与灰模 →',
+      pVesperErasTitle: '《Vesper 四时代演变 · 蒸汽 / 内燃 / 赛博》— 160 万面跨时代材质美学与棚拍系列',
+      pVesperErasSummary:
+        '围绕 Vesper 机械骑士与座驾打造的三时代演变合集（累计 160 万三角面、2,470+ 机械部件）：维多利亚英国赛车绿烤漆配锻打黄铜/紫铜锅炉（蒸汽时代）、象牙奶白配绯红金属清漆与不锈钢双排气（内燃咖啡赛车时代）、暗钛碳纤维配电光冰蓝无毂轮与玫红脉冲灯（赛博时代），在 G4 Blender 5.2 热驻留渲染器 20.4 秒全量出片。',
+      veCap1: 'Era 03 · 赛博无毂环轮霓虹主视觉',
+      veCap2: 'Era 01 · 维多利亚蒸汽黄铜与绿漆',
+      veCap3: 'Era 02 · 复古内燃咖啡赛车主视觉',
+      veCap4: '三时代正交侧视对比定妆表',
+      pVesperErasPt1:
+        '按时代定制专属影棚布光与 PBR 材质体系（锻打黄铜做旧、复古烤漆清漆、赛博双色霓虹地面反射），单次 20.4 秒完成全部三时代 Cycles OptiX 渲染与导出。',
+      pVesperErasPt2:
+        '三时代 PBR 总成（各 4.22–4.27 MB）加赛博原版灰模对照（2.87 MB）全数经 gltfpack Meshopt 压缩，在 3D 展厅单项目内无缝一键切换。',
+      btnOpenVesperEras: '进入 3D 展厅畅游三时代与灰模 →',
+      noteVesperEras: '支持在 3D 展厅一键切换蒸汽、内燃、赛博 PBR 与灰模对照',
       pFenrisianTitle: '《芬里斯苍狼无畏重装机甲》— 狼皮次级骨骼绑定、4 段 NLA 动作与云端 Cycles OptiX 渲染',
       pFenrisianSummary:
         '3.20 米级芬里斯苍狼无畏重装机甲：全程以 Blender 4.5 Python（bpy）程序化精雕（224,438 三角面 / 12 套写实 PBR 材质含冰蓝等离子自发光 glow_frost_cyan、风化灰蓝陶瓷甲、干爽粗粝狼皮与北欧符文铜金），完成 30 根骨骼蒙皮绑定（30 组语义 SkinnedMesh 总成，23.51 MB）与 4 段带背部狼皮披风柔性摆动的无缝循环 NLA 动作，在 Google Colab G4（RTX PRO 6000 Blackwell）完成 160 采样 Cycles OptiX 渲染。',
@@ -293,9 +419,9 @@
   };
 
   const TRACK_ORDER = {
-    ai: ['infra', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
-    power: ['power', 'infra', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
-    game: ['game', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
+    ai: ['infra', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
+    power: ['power', 'infra', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
+    game: ['game', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
   };
 
   const TRACK_FEATURED = {

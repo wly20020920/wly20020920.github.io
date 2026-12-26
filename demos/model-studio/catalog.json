@@ -5,8 +5,722 @@
   "homeLabel": "← 返回作品集",
   "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
   "companionLabel": "全量实时工作台 (mc) ↗",
-  "defaultProject": "fenrisian-dreadnought",
+  "defaultProject": "codex-pelican-aviator",
   "projects": [
+    {
+      "id": "codex-pelican-aviator",
+      "title": "Codex Aviator Pelican — 飞行员大白鹈鹕高精精雕 (Blender 5.2 PBR)",
+      "defaultModel": "pelican_codex_pbr",
+      "models": [
+        {
+          "id": "pelican_codex_pbr",
+          "label": "【Blender 5.2 PBR 写实精修版】",
+          "url": "./models/codex-pelican-aviator/pelican_codex_pbr.glb?v=1",
+          "size_bytes": 2711672,
+          "updated": "2026-12-27",
+          "description": "478k tris Codex 飞行员大白鹈鹕：18K 刷丝金镜框+镀膜墨镜、微距羽毛羽枝法线、做旧荔枝纹机车皮马甲与拉丝镍金属拉链按扣、半透明琥珀喉囊与鳞纹橙色蹼足（Blender 5.2 LTS Cycles OptiX + gltfpack Meshopt 压缩）。"
+        },
+        {
+          "id": "pelican_codex_clay",
+          "label": "【原版灰模对照 · Clay】",
+          "url": "./models/codex-pelican-aviator/pelican_codex_clay.glb?v=1",
+          "size_bytes": 1597784,
+          "updated": "2026-12-27",
+          "description": "Codex 原版 478k tris 素模拓扑基线对照，保留在同展厅供随时切换对比雕刻结构与 PBR 材质提升。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "cpel_hero",
+          "label": "英雄 3/4 主视角",
+          "tag": "HERO",
+          "targetModel": "pelican_codex_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 0.6,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.58,
+            0.14,
+            0.92
+          ],
+          "targetMult": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "fallbackEye": [
+            0.85,
+            0.65,
+            1.35
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.44,
+            0.04
+          ]
+        },
+        {
+          "id": "cpel_head",
+          "label": "墨镜 / 珊瑚长喙 / 琥珀喉囊",
+          "tag": "HEAD",
+          "targetModel": "pelican_codex_pbr",
+          "mode": "named_offset",
+          "keywords": [
+            "Shades",
+            "Frames",
+            "Upper bill",
+            "Throat pouch"
+          ],
+          "offset": [
+            0.36,
+            0.06,
+            0.48
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.66,
+            0.08
+          ]
+        },
+        {
+          "id": "cpel_vest",
+          "label": "荔枝纹机车皮甲 / 镍金属拉链",
+          "tag": "VEST",
+          "targetModel": "pelican_codex_pbr",
+          "mode": "named_offset",
+          "keywords": [
+            "Vest",
+            "Lapels",
+            "Zip hardware"
+          ],
+          "offset": [
+            -0.46,
+            0.08,
+            0.56
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.38,
+            0.04
+          ]
+        },
+        {
+          "id": "cpel_clay",
+          "label": "切换原版灰模对照",
+          "tag": "CLAY",
+          "targetModel": "pelican_codex_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 0.6,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.58,
+            0.14,
+            0.92
+          ],
+          "targetMult": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "fallbackEye": [
+            0.85,
+            0.65,
+            1.35
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.44,
+            0.04
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vesper-hoverbike",
+      "title": "Vesper & Sci-Fi Hoverbike — 科幻悬浮摩托与机械骑士",
+      "defaultModel": "vesper_hoverbike_pbr",
+      "models": [
+        {
+          "id": "vesper_hoverbike_pbr",
+          "label": "【未来骑乘总成 · PBR 精修】",
+          "url": "./models/vesper-hoverbike/vesper_hoverbike_pbr.glb?v=1",
+          "size_bytes": 4001656,
+          "updated": "2026-12-27",
+          "description": "498k tris Vesper 机械骑士 + 科幻双叉悬浮摩托完整骑乘总成：珠光白清漆主壳、拉丝航天铝锻件、2x2 斜纹碳纤维骨架、烟熏蓝宝石风挡与冰蓝 LED 光学灯条（gltfpack Meshopt 压缩）。"
+        },
+        {
+          "id": "vesper_rider_pbr",
+          "label": "【Vesper 机械骑士 · 独立站姿】",
+          "url": "./models/vesper-hoverbike/vesper_rider_pbr.glb?v=1",
+          "size_bytes": 2306956,
+          "updated": "2026-12-27",
+          "description": "280k tris Vesper 机械骑士独立站姿 PBR 版：1.85m 纤细仿生机电轮廓、陶瓷珠光护甲、碳纤维关节封套与烟熏面罩光学眼。"
+        },
+        {
+          "id": "hoverbike_pbr",
+          "label": "【双叉悬浮摩托 · 独立车体】",
+          "url": "./models/vesper-hoverbike/hoverbike_pbr.glb?v=1",
+          "size_bytes": 1761492,
+          "updated": "2026-12-27",
+          "description": "217k tris 科幻悬浮摩托独立车体 PBR 版：前双浮舱悬臂、三角管状车架、CNC 阳极氧化连杆与尾部双矢量推进喷管。"
+        },
+        {
+          "id": "vesper_hoverbike_clay",
+          "label": "【原版白灰模对照 · Clay】",
+          "url": "./models/vesper-hoverbike/vesper_hoverbike_clay.glb?v=1",
+          "size_bytes": 2612492,
+          "updated": "2026-12-27",
+          "description": "Codex 原版未上材质贴图的白灰模总成基线，供随时对比硬表面结构与 PBR 质地。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "vh_hero",
+          "label": "骑乘 3/4 未来主视角",
+          "tag": "HERO",
+          "targetModel": "vesper_hoverbike_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.76,
+            0.34,
+            0.72
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            2.8,
+            1.6,
+            2.5
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.72,
+            0.0
+          ]
+        },
+        {
+          "id": "vh_rider",
+          "label": "Vesper 机械骑士独立版",
+          "tag": "RIDER",
+          "targetModel": "vesper_rider_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 0.9,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.58,
+            0.16,
+            0.92
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            1.4,
+            1.2,
+            2.2
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.95,
+            0.0
+          ]
+        },
+        {
+          "id": "vh_bike",
+          "label": "双叉悬浮摩托独立车体",
+          "tag": "BIKE",
+          "targetModel": "hoverbike_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.78,
+            0.36,
+            0.7
+          ],
+          "targetMult": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fallbackEye": [
+            2.6,
+            1.4,
+            2.2
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.55,
+            0.0
+          ]
+        },
+        {
+          "id": "vh_clay",
+          "label": "切换原版白灰模对照",
+          "tag": "CLAY",
+          "targetModel": "vesper_hoverbike_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.76,
+            0.34,
+            0.72
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            2.8,
+            1.6,
+            2.5
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.72,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-cruiser",
+      "title": "Vintage V-Twin Cruiser — 复古重型巡航摩托车",
+      "defaultModel": "cruiser_pbr",
+      "models": [
+        {
+          "id": "cruiser_pbr",
+          "label": "【牛血红烤漆 & 镜面镀铬 · PBR 版】",
+          "url": "./models/codex-cruiser/cruiser_pbr.glb?v=1",
+          "size_bytes": 3689476,
+          "updated": "2026-12-27",
+          "description": "494k tris / 486 部件复古 V-Twin 重型巡航摩托：深酒红金属清漆油箱与挡泥板、镜面镀铬双排气与前叉、喷砂铸铝双缸散热鳍片、缎面黑管状车架、干邑棕做旧鞍座与暖光卤素大灯（gltfpack Meshopt 压缩）。"
+        },
+        {
+          "id": "cruiser_clay",
+          "label": "【原版灰模对照 · Clay】",
+          "url": "./models/codex-cruiser/cruiser_clay.glb?v=1",
+          "size_bytes": 2367532,
+          "updated": "2026-12-27",
+          "description": "Codex 原版 494k tris 复古巡航摩托纯灰模基线，供随时切换对照细节倒角与 PBR 镀铬表现。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "cr_hero",
+          "label": "3/4 复古棚拍主视角",
+          "tag": "HERO",
+          "targetModel": "cruiser_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            -0.68,
+            0.32,
+            0.78
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            -2.2,
+            1.25,
+            2.4
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.52,
+            0.0
+          ]
+        },
+        {
+          "id": "cr_side",
+          "label": "左侧 V-Twin 引擎全景",
+          "tag": "V-TWIN",
+          "targetModel": "cruiser_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 0.9,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            -0.08,
+            0.14,
+            1.05
+          ],
+          "targetMult": [
+            0.0,
+            -0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            -0.2,
+            0.72,
+            2.5
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.48,
+            0.0
+          ]
+        },
+        {
+          "id": "cr_clay",
+          "label": "切换原版灰模对照",
+          "tag": "CLAY",
+          "targetModel": "cruiser_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            -0.68,
+            0.32,
+            0.78
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            -2.2,
+            1.25,
+            2.4
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.52,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codex-astartes",
+      "title": "Astartes Space Marine — 战锤星际战士极限战士涂装",
+      "defaultModel": "astartes_pbr",
+      "models": [
+        {
+          "id": "astartes_pbr",
+          "label": "【极限战士钴蓝陶钢 & 帝国金 · PBR 版】",
+          "url": "./models/codex-astartes/astartes_pbr.glb?v=1",
+          "size_bytes": 5378816,
+          "updated": "2026-12-27",
+          "description": "621k tris / 2.55 m 战锤星际战士：马库拉格战损微划痕钴蓝陶钢装甲、锻打做旧帝国金肩边/胸前翼骨徽/月桂花环浮雕、炽红自发光目镜、哑光棱纹内衬、枪铁动力背包与羊皮纸纯洁印记（gltfpack Meshopt 压缩）。"
+        },
+        {
+          "id": "astartes_clay",
+          "label": "【原版灰模对照 · Clay】",
+          "url": "./models/codex-astartes/astartes_clay.glb?v=1",
+          "size_bytes": 3545600,
+          "updated": "2026-12-27",
+          "description": "Codex 原版 621k tris 星际战士纯灰模精雕基线，直观展示原雕浮雕、铆钉与铠甲体块。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "ast_hero",
+          "label": "英雄 3/4 全身视角",
+          "tag": "HERO",
+          "targetModel": "astartes_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.46,
+            0.14,
+            0.94
+          ],
+          "targetMult": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "fallbackEye": [
+            1.8,
+            1.65,
+            3.8
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.32,
+            0.0
+          ]
+        },
+        {
+          "id": "ast_back",
+          "label": "背部动力背包与重甲轮廓",
+          "tag": "PACK",
+          "targetModel": "astartes_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.54,
+            0.22,
+            -0.88
+          ],
+          "targetMult": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "fallbackEye": [
+            2.0,
+            1.85,
+            -3.4
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.5,
+            0.0
+          ]
+        },
+        {
+          "id": "ast_clay",
+          "label": "切换原版灰模对照",
+          "tag": "CLAY",
+          "targetModel": "astartes_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.46,
+            0.14,
+            0.94
+          ],
+          "targetMult": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "fallbackEye": [
+            1.8,
+            1.65,
+            3.8
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.32,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vesper-eras",
+      "title": "Vesper Evolution Eras — 蒸汽 · 内燃 · 赛博三时代演变",
+      "defaultModel": "vesper_cyber_pbr",
+      "models": [
+        {
+          "id": "vesper_cyber_pbr",
+          "label": "【Era 03 · 赛博无毂轮 · PBR 版】",
+          "url": "./models/vesper-eras/vesper_cyber_pbr.glb?v=1",
+          "size_bytes": 4222040,
+          "updated": "2026-12-27",
+          "description": "550k tris 赛博时代 Vesper 骑乘无毂环轮机车：暗钛金属+碳纤维车体、电光冰蓝无毂轮圈与玫红脉冲散热灯条。"
+        },
+        {
+          "id": "vesper_steam_pbr",
+          "label": "【Era 01 · 维多利亚蒸汽 · PBR 版】",
+          "url": "./models/vesper-eras/vesper_steam_pbr.glb?v=1",
+          "size_bytes": 4271784,
+          "updated": "2026-12-27",
+          "description": "518k tris 蒸汽时代 Vesper：英国赛车绿烤漆、锻打黄铜与做旧紫铜锅炉管路、棕革鞍座与暖琥珀蒸汽大灯。"
+        },
+        {
+          "id": "vesper_combustion_pbr",
+          "label": "【Era 02 · 复古内燃咖啡赛车 · PBR 版】",
+          "url": "./models/vesper-eras/vesper_combustion_pbr.glb?v=1",
+          "size_bytes": 4268556,
+          "updated": "2026-12-27",
+          "description": "531k tris 内燃时代 Vesper：象牙奶白与绯红金属清漆复古整流罩、双缸风冷引擎与抛光不锈钢双排气管。"
+        },
+        {
+          "id": "vesper_cyber_clay",
+          "label": "【赛博原版灰模对照 · Clay】",
+          "url": "./models/vesper-eras/vesper_cyber_clay.glb?v=1",
+          "size_bytes": 2869984,
+          "updated": "2026-12-27",
+          "description": "赛博环轮机车与骑士纯灰模拓扑基线对照。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "ve_cyber",
+          "label": "Era 03 · 赛博无毂轮",
+          "tag": "CYBER",
+          "targetModel": "vesper_cyber_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.74,
+            0.32,
+            0.74
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            2.7,
+            1.5,
+            2.6
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.8,
+            0.0
+          ]
+        },
+        {
+          "id": "ve_steam",
+          "label": "Era 01 · 蒸汽黄铜锅炉",
+          "tag": "STEAM",
+          "targetModel": "vesper_steam_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.74,
+            0.32,
+            0.74
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            2.6,
+            1.5,
+            2.5
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.8,
+            0.0
+          ]
+        },
+        {
+          "id": "ve_comb",
+          "label": "Era 02 · 内燃咖啡赛车",
+          "tag": "COMBUST",
+          "targetModel": "vesper_combustion_pbr",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.74,
+            0.32,
+            0.74
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            2.6,
+            1.5,
+            2.5
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.8,
+            0.0
+          ]
+        },
+        {
+          "id": "ve_clay",
+          "label": "切换赛博灰模对照",
+          "tag": "CLAY",
+          "targetModel": "vesper_cyber_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.74,
+            0.32,
+            0.74
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            2.7,
+            1.5,
+            2.6
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.8,
+            0.0
+          ]
+        }
+      ]
+    },
     {
       "id": "fenrisian-dreadnought",
       "title": "Fenrisian Dreadnought — 芬里斯苍狼无畏重装机甲",
