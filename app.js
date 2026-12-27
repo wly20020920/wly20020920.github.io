@@ -158,19 +158,58 @@
         '28-bone glTF 2.0 skeletal rig (29 consolidated SkinnedMesh assemblies, 23.68 MB) driving 4 seamless looping NLA actions (0.00mm/0.000° loop seam) with live Three.js AnimationMixer playback, scrubber, speed toggle, Rest Pose reset, SkinnedMesh-safe exploded view, and animated wireframe overlay; static v1 baseline (20.02 MB) preserved for side-by-side comparison.',
       btnOpenDreadnought3d: 'Inspect & Animate in 3D Studio →',
       noteDreadnought3d: 'Live 4-action playback, timeline scrubber, animated wireframe & exploded view',
-      pAviatorTitle: '"Aviator Biker Pelican" — Reference-Matched Character Sculpt, Leather Garment Tailoring & Cloud Cycles OptiX',
+      pAviatorTitle: '"Aviator Biker Pelican" — v6 Final Character Sculpt, Leather Vest Tailoring & Multi-Version Evolution',
       pAviatorSummary:
-        'Turnaround-matched 3D character build of an Aviator Biker Great White Pelican wearing a vintage distressed leather flying helmet, brow-hugging brushed-chrome pilot goggles, ear-cup pods, and a tailored notched-lapel motorcycle leather vest. Built procedurally in Blender 4.5 Python (bpy) with mathematically conformal garment fitting, W1/W2/W3/W5 PBR textures, and 160-sample Cycles OptiX look-dev on Google Colab G4.',
-      aviatorCap1: 'Hero 3/4 Key Art (1080p · 160 spp)',
-      aviatorCap2: 'Portrait Macro: Helmet, Goggles & Pouch',
-      aviatorCap3: 'Biker Vest: Lapels, 3D Zippers & Folded Wing',
-      aviatorCap4: '3-View Turnaround (Front / Profile / Back)',
+        'Final v6 turnaround-matched Aviator Biker Great White Pelican (44,020 tris, 3.88 MiB, 14 embedded PBR textures, 243 individual 3D wing/tail/ankle feathers): tightened eye sockets & sculpted eyelids, fuller forehead/culmen/gular pouch silhouette, fitted distressed pebbled biker leather vest with 3D zippers and snap rivets, and exact Z = 0.000 m grounding. Preserves Clay, v2 (151K tris), and v1 (182K tris) baselines inside 3D Studio.',
+      aviatorCap1: 'v6 Hero 3/4 Key Art (Cycles OptiX)',
+      aviatorCap2: 'v6 Portrait: Helmet, Goggles & Pouch',
+      aviatorCap3: 'v6 Vest: Lapels, 3D Zippers & Feathers',
+      aviatorCap4: 'v6 3-View Turnaround (Front / Side / Back)',
       pAviatorPt1:
-        'Tailored distressed biker leather vest mathematically fitted over shared torso surface evaluators: folded motorcycle collar, crisp notched lapels with 4 pewter snap rivets, 3D metallic zipper teeth & hanging pull tabs, slanted welt pockets, back pointed V-yoke, princess seams, and double-stitched waistband.',
+        'Refined v6 anatomy & wardrobe: 243 sculpted wing/tail/ankle-covert feathers layered over smooth folded-wing cores, rounded salmon-peach bill & draped ochre gular pouch, distressed pebbled leather vest with open curved armholes, notched lapels, welt pockets, back V-yoke, and 3D zipper hardware across 7 exploded-view groups.',
       pAviatorPt2:
-        'Vintage multi-panel leather flying helmet with sagittal/lateral seam welts, 6-rivet gunmetal ear-cup pods, gently curved chin straps, wide rounded-oval forehead goggles, multi-section sculpted salmon-peach bill & soft wrinkled ochre pouch, staggered anatomical white-over-black folded wings, and zero-error grounded GLB audit (151,450 tris, 17.50 MB, min_y = 0.0000m, 7 exploded-view groups; original v1 preserved in studio for side-by-side comparison).',
-      btnOpenAviator3d: 'Inspect Aviator Pelican in 3D Studio →',
-      noteAviator3d: '360° interactive PBR viewer, 5 camera presets & 7-group exploded view',
+        'Passed zero-degenerate-triangle glTF export checks (44,020 tris, 14 embedded PBR maps, 3.88 MiB PBR + 1.04 MiB Clay baseline) with preserved historical v2 (17.50 MB) and v1 (20.34 MB) builds selectable live in 3D Studio.',
+      btnOpenAviator3d: 'Inspect Aviator Pelican v6 in 3D Studio →',
+      noteAviator3d: 'Switch between v6 PBR, v6 Clay, v2 & v1 baselines w/ 7-group explode',
+      pTruckTitle: '"Heavy Off-Road Truck 6×6" — Armored Box-Body Transport, 3 Live Axles & Blender 5.2 Cycles OptiX',
+      pTruckSummary:
+        'Short-wheelbase 6×6 heavy off-road transport truck (10.79 × 2.92 × 3.89 m, 4.02 m exhaust tip) authored in Blender 5.2.6 LTS with 155,336 triangles, 127 modular meshes, 32 embedded WebP PBR textures, matte-black weathered steel armor, 4 upright non-mirrored skull decals, and full-time planetary-hub off-road tires grounded cleanly at Z = 0.000 m.',
+      truckCap1: 'Hero 3/4 Key Art (Blender 5.2 OptiX)',
+      truckCap2: '6-Panel Assembly & Decal Macros',
+      truckCap3: '5-View Orthographic Turnaround',
+      truckCap4: 'Reference vs 3D Render Alignment',
+      pTruckPt1:
+        'Passed 24/24 automated GLB QA checks (0 WARN, 0 FAIL): ±0.7% dimensional fidelity against spec, 127/127 TEXCOORD_0 + NORMAL coverage, all 6 mud-terrain tires grounded within 0.000 m, and 0.281 m tandem axle clearance.',
+      pTruckPt2:
+        'Compressed from 41.57 MB raw glTF to 5.69 MB PBR (plus 1.06 MB Clay baseline) via gltfpack Meshopt + WebP for instant 360° interactive inspection and decal/chassis verification in 3D Studio.',
+      btnOpenTruck3d: 'Inspect Truck PBR & Clay in 3D Studio →',
+      noteTruck3d: 'Toggle 6×6 PBR finish vs Clay topology & 5 camera presets',
+      pUltraTitle: '"Ultramarines Primaris Mk X" — 21-Bone Rigged Space Marine, 3 NLA Actions & Fast52 Hybrid Pipeline',
+      pUltraSummary:
+        '2.50 m Ultramarines Primaris Mk X Intercessor rigged with a 21-bone glTF 2.0 skeleton driving 3 seamless NLA actions (Vigil Idle, Tactical March, Guilliman Salute). Pairs the refined Art v2 build (160,225 tris, 9 semantic Ultra_* assemblies, 2.62 MB) with the ultra-fast Blender 5.2 + Hunyuan3D + build123d hybrid pipeline baseline (Fast52, 239,891 tris, 1.62 MB).',
+      ultraCap1: 'Hero 3/4 Full Body (Blender 5.2 OptiX)',
+      ultraCap2: 'Helmet Optics, Imperialis & Pauldrons',
+      ultraCap3: 'Dorsal Power Pack & Rear Armor',
+      ultraCap4: '3-View Orthographic Turnaround',
+      pUltraPt1:
+        'Art v2 sculpt refines helmet brow/vents, sculpted gold winged-skull Imperialis, left Omega & right tactical arrow pauldrons, and clean Mk X power pack across 9 semantic Ultra_* exploded-view groups with 21-bone AnimationMixer playback.',
+      pUltraPt2:
+        'Includes the Fast52 hybrid-pipeline baseline (Blender 5.2 hot-daemon + Hunyuan3D-2 + build123d CAD armor, compressed to 1.62 MB via WebP + Meshopt) inside the same 3D Studio project for side-by-side comparison.',
+      btnOpenUltra3d: 'Inspect & Animate Marine in 3D Studio →',
+      noteUltra3d: 'Play 3 seamless actions & toggle Art v2 vs Fast52 baseline',
+      pCrimsonTitle: '"Crimson Vanguard" — 2.06 m Power-Armor Trooper, 4.45 m Heavy Hoverbike & 2-Bone IK Mounted Duo',
+      pCrimsonSummary:
+        'Four-model sci-fi combat showcase pairing a weathered crimson heavy power-armor trooper (2.06 m, 183,736 tris, 20 Mecha_* assemblies) with a twin-turbine armored hoverbike (4.45 m, 16 Bike_* assemblies). Delivered in Mounted 2-Bone IK riding stance, Duo side-by-side display, standalone Hoverbike, and standalone Trooper — compressed from 84.3 MiB raw down to 12.99 MB total via gltfpack (-vtf) WebP + Meshopt.',
+      crimsonCap1: 'Mounted 2-Bone IK Riding Assembly',
+      crimsonCap2: 'Trooper & Hoverbike Scale Duo',
+      crimsonCap3: 'Heavy Hoverbike (Solo Chassis)',
+      crimsonCap4: 'Trooper 3-View Turnaround',
+      pCrimsonPt1:
+        'Exact rigid 2-Bone IK riding fit (0.000 m grip error): flat-planted armored boots on deck footboards, pelvis seated on ribbed leather saddle, twin fists locked onto CNC handlebars, and dorsal dual-jetpack clearing the tail fairing with zero clipping.',
+      pCrimsonPt2:
+        'Recompressed all 4 GLBs with gltfpack -vtf (floating-point UVs, zero texture-warp warnings) + WebP + Meshopt: Mounted 3.85 MB, Duo 3.84 MB, Hoverbike 2.68 MB, Trooper 2.62 MB — preserving all 8 camera presets and Mecha_*/Bike_* explode hierarchy.',
+      btnOpenCrimson3d: 'Inspect All 4 Crimson Models in 3D Studio →',
+      noteCrimson3d: 'Switch Mounted, Duo, Hoverbike & Trooper w/ 8 camera presets',
       pPowerTitle: 'Electricity Market Clearing Engine & Level-4 Power Trader Simulation Workbench',
       pPowerSummary:
         'Zero-dependency Python + SQLite full-stack simulation platform built and deployed to production Linux (Nginx + systemd) in 7 days. Implements core Chinese electricity market clearing algorithms, settlement deviation auditing, and an adapted Spring Boot + Redis + Vue 3 ETS trading sandbox.',
@@ -365,19 +404,58 @@
         '28 骨原生 glTF 2.0 蒙皮驱动 4 段零接缝循环动作（0.00mm/0.000°），展厅内置 Three.js AnimationMixer 实时播放、时间轴拖拽、倍速切换、静止原姿复位、蒙皮安全爆炸拆解与随动线框叠加，并保留 v1 静态基线（20.02 MB）同台对照。',
       btnOpenDreadnought3d: '进入 3D 展厅预览骨骼动作 →',
       noteDreadnought3d: '支持 4 段动作实时播放、时间轴拖拽、随动线框与爆炸拆解',
-      pAviatorTitle: '《飞行员机车大白鹈鹕》— 三视图 1:1 程序化角色精雕、贴体皮甲剪裁与云端 Cycles OptiX 渲染',
+      pAviatorTitle: '《飞行员机车大白鹈鹕 · v6 终版》— 三视图精雕、243 片独立羽片与多版本演进对比',
       pAviatorSummary:
-        '严格对照三视图参考精雕打造的飞行员皮甲大白鹈鹕：佩戴做旧复古皮飞行员头盔、额贴镀铬护目镜、铆钉耳罩与双垂下颌带，身着敞怀 V 领翻领铆钉机车皮马甲。全程通过 Blender 4.5 Python（bpy）配合共享体表数学求值实现零穿模服饰剪裁，融合云盘 W1/W2/W3/W5 羽毛与做旧植鞣革贴图并在 Google Colab G4 完成 160 采样 Cycles OptiX 渲染。',
-      aviatorCap1: '全身 3/4 主视觉（1080p · 160 采样）',
-      aviatorCap2: '头部肖像微距：头盔、护目镜与皱褶喉囊',
-      aviatorCap3: '机车皮马甲微距：大翻领、3D 拉链与叠羽双翼',
-      aviatorCap4: '三视图对照定妆照（正面 / 右侧 / 背面）',
+        '严格对照三视图参考精修的 v6 终版飞行员机车大白鹈鹕（44,020 三角面 / 3.88 MiB / 14 张内嵌 PBR 贴图 / 243 片独立 3D 羽片）：收拢双眼重塑眼睑与额头弧度、圆润喙脊与皱褶金橙喉囊、腿根短羽，以及贴体做旧荔枝纹机车皮马甲与真 3D 拉链按扣，精确接地 0.000 m；同展厅完整保留 v6 灰模、v2（151K 面）与 v1（182K 面）历史版本。',
+      aviatorCap1: 'v6 全身 3/4 主视觉（Cycles OptiX）',
+      aviatorCap2: 'v6 头部肖像：飞行帽、护目镜与喉囊',
+      aviatorCap3: 'v6 皮甲微距：大翻领、3D 拉链与叠羽',
+      aviatorCap4: 'v6 三视图定妆照（正面 / 侧面 / 背面）',
       pAviatorPt1:
-        '基于共享体表方程剪裁做旧机车皮马甲：折翻立领、带 4 颗铆钉的锐利缺口大翻领、真实 3D 金属拉链齿与垂坠拉链头、双侧斜插拉链滚边口袋、背面 V 型肩轭车线、公主线与双按扣腰带。',
+        '全面重构 v6 形体与穿戴细节：243 片独立飞羽/覆羽/尾羽与腿根短羽贴合收翼曲面，圆润粉橙长喙与下垂皱褶喉囊，做旧荔枝纹皮马甲配光滑椭圆袖窿、缺口大翻领、斜插袋、背面 V 型肩轭与真 3D 拉链，共 7 组语义爆炸拆解。',
       pAviatorPt2:
-        '多片拼接圆顶旧皮飞行帽配冠脊/侧缝滚边、6 铆钉枪灰耳罩、自然微弯下颌带、宽额圆角椭圆形镀铬护目镜、深嵌眼窝眼睑、多截面圆润粉橙长喙与贴合皱褶金橙喉囊及错落斜搭白覆黑收拢双翼（151,450 三角面，17.50 MB，精确接地 0.0000m，7 组可爆炸拆解，同展厅保留 v1 原版对照）。',
-      btnOpenAviator3d: '进入 3D 展厅 360° 赏析飞行员鹈鹕 →',
-      noteAviator3d: '支持 360° 实时 PBR 旋转、5 组特写机位预设与 7 组爆炸拆解',
+        '通过零退化三角面 glTF 导出校验（44,020 tris / 14 内嵌贴图 / 3.88 MiB PBR + 1.04 MiB 灰模），同时保留历史 v2（17.50 MB）与 v1（20.34 MB）在 3D 展厅供一键切换回顾演进。',
+      btnOpenAviator3d: '进入 3D 展厅赏析飞行员鹈鹕 v6 →',
+      noteAviator3d: '支持一键切换 v6 PBR、v6 灰模、v2 与 v1 历史版本及 7 组爆炸拆解',
+      pTruckTitle: '《重型越野运输车 6×6》— 装甲货厢、三桥全时越野胎与 Blender 5.2 Cycles OptiX',
+      pTruckSummary:
+        '短款 6×6 重型越野运输车（10.79 × 2.92 × 3.89 m，高位排气管顶 4.02 m）：基于 Blender 5.2.6 LTS 构建，含 155,336 三角面、127 组模块化网格、32 张内嵌 WebP PBR 贴图、哑光黑战损装甲与四面正向不镜像骷髅水渍徽标，六只行星轮毂泥地胎精确接地 Z = 0.000 m。',
+      truckCap1: '英雄 3/4 主视觉（Blender 5.2 OptiX）',
+      truckCap2: '6 联局部装配与骷髅徽标微距',
+      truckCap3: '5 视图正交定妆照（左/右/前/后/顶）',
+      truckCap4: '参考图 / 3D 渲染 / 边缘叠加校准',
+      pTruckPt1:
+        '通过 24/24 自动化 GLB 质检门禁（0 警告 / 0 失败）：三围尺寸误差 ≤0.7%、127/127 网格具完整 UV 与法线、六胎接地误差 0.000 m、后双桥胎间净距 0.281 m。',
+      pTruckPt2:
+        '经 gltfpack Meshopt + WebP 从 41.57 MB 压缩至 5.69 MB PBR（另附 1.06 MB 原版灰模对照），在 3D 展厅秒开 360° 实时检视车厢、悬架与徽标。',
+      btnOpenTruck3d: '进入 3D 展厅对比 6×6 越野车 PBR 与灰模 →',
+      noteTruck3d: '支持切换 6×6 PBR 与灰模拓扑对照及 5 组机位预设',
+      pUltraTitle: '《极限战士 · 原铸星际战士 Mk X》— 21 骨 3 动作绑定与 Fast52 混合管线基线',
+      pUltraSummary:
+        '2.50 米级极限战士原铸星际战士 Mk X 动力甲：21 根 glTF 2.0 骨骼驱动 3 段无缝循环 NLA 动作（警戒待机、战术行军、举拳敬礼）。展厅同台收录精修 Art v2 版（160,225 三角面 / 9 组 Ultra_* 语义部件 / 2.62 MB）与 Blender 5.2 + Hunyuan3D + build123d 极速混合管线基线 Fast52（239,891 三角面 / 1.62 MB）。',
+      ultraCap1: '全身 3/4 主视觉（Blender 5.2 OptiX）',
+      ultraCap2: '头盔目镜、金色翼骨胸徽与肩甲微距',
+      ultraCap3: '背部动力背包与重甲后背 3/4 视角',
+      ultraCap4: '三视图正交定妆照（正 / 左 Ω / 背）',
+      pUltraPt1:
+        'Art v2 精修版优化头盔眉弓与格栅、立体锻造帝国金翼骨胸徽、左肩 Ω 战团徽记与右肩战术箭头及背部 Mk X 动力包，9 组 Ultra_* 部件支持爆炸拆解与 21 骨动作播放。',
+      pUltraPt2:
+        '同项目内置 Fast52 混合管线基线（Blender 5.2 热驻留 + Hunyuan3D-2 + build123d 参数化装甲，WebP + Meshopt 压至 1.62 MB），供随时切换对比两种建模路线。',
+      btnOpenUltra3d: '进入 3D 展厅预览 21 骨动作 →',
+      noteUltra3d: '支持播放 3 段无缝动作并切换 Art v2 与 Fast52 基线',
+      pCrimsonTitle: '《猩红先锋》— 2.06 m 重装动力甲战士、4.45 m 悬浮战车与 2-Bone IK 骑乘套件',
+      pCrimsonSummary:
+        '四模型科幻重装组合：战损猩红动力甲战士（2.06 m / 183,736 三角面 / 20 组 Mecha_* 部件）与双巨型涡轮悬浮战车（4.45 m / 16 组 Bike_* 部件），完整交付骑乘态、人车并立展台、独立悬浮战车与独立战士四套模型；经 gltfpack (-vtf) + WebP + Meshopt 由 84.3 MiB 压缩至合计 12.99 MB。',
+      crimsonCap1: '2-Bone IK 精确骑乘总成主图',
+      crimsonCap2: '人车并立等比例展台主图',
+      crimsonCap3: '4.45 m 悬浮战车独立车体',
+      crimsonCap4: '重装动力甲战士三视图定妆照',
+      pCrimsonPt1:
+        '刚体 2-Bone IK 精确骑乘贴合（握把误差 0.000 m）：双靴平踏装甲踏板、盆骨稳坐横纹皮座、双拳紧锁车把、背部双涡喷零穿模越过靠背与尾翼。',
+      pCrimsonPt2:
+        '全部 4 组 GLB 启用 gltfpack -vtf 浮点 UV 压缩（零纹理扭曲警告）+ WebP + Meshopt（骑乘 3.85 MB / 并立 3.84 MB / 战车 2.68 MB / 战士 2.62 MB），完整保留 8 组特写机位与 36 部件爆炸拆解。',
+      btnOpenCrimson3d: '进入 3D 展厅体验全部 4 套猩红模型 →',
+      noteCrimson3d: '支持切换骑乘、并立、悬浮战车与战士及 8 组特写预设',
       pPowerTitle: '四级电力交易员全栈实操仿真与市场出清验算系统',
       pPowerSummary:
         '约 7 天从零构建并部署至 Linux 服务器（Nginx + systemd）的零外部依赖 Python + SQLite 全栈系统。覆盖电力市场中长期/现货核心出清与结算验算，并完成开源 ETS 交易模拟器（Spring Boot + Redis + Vue 3）考纲本地化改造。',
@@ -419,9 +497,9 @@
   };
 
   const TRACK_ORDER = {
-    ai: ['infra', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'power', 'game'],
-    power: ['power', 'infra', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'webgl', 'mv', 'game'],
-    game: ['game', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'pelican', 'mv', 'power', 'webgl', 'infra']
+    ai: ['infra', 'heavy-offroad-truck-6x6', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'ultramarine-primaris', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'crimson-vanguard', 'pelican', 'webgl', 'mv', 'power', 'game'],
+    power: ['power', 'infra', 'heavy-offroad-truck-6x6', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'ultramarine-primaris', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'crimson-vanguard', 'pelican', 'webgl', 'mv', 'game'],
+    game: ['game', 'heavy-offroad-truck-6x6', 'codex-pelican-aviator', 'vesper-hoverbike', 'codex-cruiser', 'codex-astartes', 'ultramarine-primaris', 'vesper-eras', 'fenrisian-dreadnought', 'reliquary-dreadnought', 'pelican-aviator', 'crimson-vanguard', 'pelican', 'mv', 'power', 'webgl', 'infra']
   };
 
   const TRACK_FEATURED = {

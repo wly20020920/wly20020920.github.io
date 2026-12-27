@@ -5,8 +5,163 @@
   "homeLabel": "← 返回作品集",
   "companionUrl": "http://wanliyanghecloud.dpdns.org:8095/",
   "companionLabel": "全量实时工作台 (mc) ↗",
-  "defaultProject": "codex-pelican-aviator",
+  "defaultProject": "heavy-offroad-truck-6x6",
   "projects": [
+    {
+      "id": "heavy-offroad-truck-6x6",
+      "title": "Heavy Off-Road Truck 6×6 — 重型越野运输车（带车厢）",
+      "defaultModel": "heavy_offroad_truck_6x6",
+      "models": [
+        {
+          "id": "heavy_offroad_truck_6x6",
+          "label": "【6×6 重型越野运输车 · PBR 精修版】",
+          "url": "./models/heavy-offroad-truck-6x6/heavy_offroad_truck_6x6.glb?v=1",
+          "size_bytes": 5690568,
+          "updated": "2026-12-27",
+          "description": "155,336 tris / 127 部件 / 10.79×2.92×3.89m (+4.02m 排气管) / 6×6 三桥全时越野胎与行星轮毂 / 哑光黑战损装甲与四面骷髅水渍徽标 / 32 张内嵌 WebP PBR 贴图 + Meshopt（24/24 QA PASS）。"
+        },
+        {
+          "id": "heavy_offroad_truck_6x6_clay",
+          "label": "【原版灰模对照 · Clay】",
+          "url": "./models/heavy-offroad-truck-6x6/heavy_offroad_truck_6x6_clay.glb?v=1",
+          "size_bytes": 1060940,
+          "updated": "2026-12-27",
+          "description": "155k tris 素模拓扑基线对照，保留在同展厅供随时切换检查车厢、三桥悬架与轮拱间隙。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "truck_hero",
+          "label": "英雄 3/4 主视角",
+          "tag": "HERO",
+          "targetModel": "heavy_offroad_truck_6x6",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 3.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.64,
+            0.28,
+            0.72
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            8.5,
+            -9.5,
+            4.2
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.0,
+            1.9
+          ]
+        },
+        {
+          "id": "truck_front",
+          "label": "前保险杠 / 绞盘红钩 / LED 大灯",
+          "tag": "FRONT",
+          "targetModel": "heavy_offroad_truck_6x6",
+          "mode": "named_offset",
+          "keywords": [
+            "Cab_Bullbar_Guards",
+            "Cab_Headlights_LED",
+            "Cab_Front_RedShackles"
+          ],
+          "offset": [
+            1.8,
+            0.45,
+            4.2
+          ],
+          "fallbackTarget": [
+            0.0,
+            -5.0,
+            1.6
+          ]
+        },
+        {
+          "id": "truck_roof_exhaust",
+          "label": "车顶行李箱 / 四联射灯 / 高位排气管",
+          "tag": "ROOF",
+          "targetModel": "heavy_offroad_truck_6x6",
+          "mode": "named_offset",
+          "keywords": [
+            "Cab_Roof_PelicanCases",
+            "Cab_RoofRack_LightBar",
+            "Cab_Exhaust_Pipe"
+          ],
+          "offset": [
+            3.2,
+            0.95,
+            2.4
+          ],
+          "fallbackTarget": [
+            0.2,
+            -1.5,
+            3.2
+          ]
+        },
+        {
+          "id": "truck_cargo_rear",
+          "label": "装甲货厢 / 骷髅徽标 / 后双开门",
+          "tag": "CARGO",
+          "targetModel": "heavy_offroad_truck_6x6",
+          "mode": "named_offset",
+          "keywords": [
+            "Cargo_Armor_Shell",
+            "Cargo_Skull_Decal_Left",
+            "Cargo_Rear_Doors"
+          ],
+          "offset": [
+            3.6,
+            0.75,
+            -4.5
+          ],
+          "fallbackTarget": [
+            0.0,
+            3.5,
+            2.4
+          ]
+        },
+        {
+          "id": "truck_clay",
+          "label": "切换原版灰模对照",
+          "tag": "CLAY",
+          "targetModel": "heavy_offroad_truck_6x6_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 3.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.64,
+            0.28,
+            0.72
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            8.5,
+            -9.5,
+            4.2
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.0,
+            1.9
+          ]
+        }
+      ]
+    },
     {
       "id": "codex-pelican-aviator",
       "title": "Codex Aviator Pelican — 飞行员大白鹈鹕高精精雕 (Blender 5.2 PBR)",
@@ -553,6 +708,150 @@
       ]
     },
     {
+      "id": "ultramarine-primaris",
+      "title": "Ultramarines Primaris Mk X — 极限战士原铸星际战士（21骨 3动作）",
+      "defaultModel": "ultramarine_primaris",
+      "models": [
+        {
+          "id": "ultramarine_primaris",
+          "label": "【Mk X 动力甲 · Art v2 骨骼动作版】",
+          "url": "./models/ultramarine-primaris/ultramarine_primaris.glb?v=1",
+          "size_bytes": 2621400,
+          "updated": "2026-12-26",
+          "description": "160,225 tris · 9 组 Ultra_* 语义可拆解部件 · 21 根骨骼 · 3 段无缝循环 NLA 动作（警戒待机 / 战术行军 / 举拳敬礼）· Meshopt 2.50 MiB。"
+        },
+        {
+          "id": "ultramarine_primaris_fast52",
+          "label": "【极速混合管线基线 · Fast52】",
+          "url": "./models/ultramarine-primaris/ultramarine_primaris_fast52.glb?v=1",
+          "size_bytes": 1624896,
+          "updated": "2026-12-26",
+          "description": "239,891 tris · Blender 5.2.6 LTS 常驻热进程 + Hunyuan3D-2 + build123d + WebP/Meshopt 1.55 MiB（21 骨 3 动作）。"
+        }
+      ],
+      "presets": [
+        {
+          "id": "ultramarine_primaris_hero",
+          "label": "全身 · 三分之四视角",
+          "tag": "HERO",
+          "targetModel": "ultramarine_primaris",
+          "mode": "fixed",
+          "eye": [
+            2.12,
+            -4.02,
+            1.69
+          ],
+          "target": [
+            0,
+            0,
+            1.26
+          ]
+        },
+        {
+          "id": "ultramarine_primaris_helm",
+          "label": "头盔与翼徽",
+          "tag": "HELM",
+          "targetModel": "ultramarine_primaris",
+          "mode": "fixed",
+          "eye": [
+            -0.42,
+            -1.58,
+            2.31
+          ],
+          "target": [
+            0,
+            -0.07,
+            2.08
+          ]
+        },
+        {
+          "id": "ultramarine_primaris_side",
+          "label": "左肩 · 战团徽记",
+          "tag": "LEFT",
+          "targetModel": "ultramarine_primaris",
+          "mode": "fixed",
+          "eye": [
+            1.89,
+            -0.32,
+            2.28
+          ],
+          "target": [
+            0.43,
+            0,
+            1.98
+          ]
+        },
+        {
+          "id": "ultramarine_primaris_right",
+          "label": "右肩 · 战术箭头",
+          "tag": "RIGHT",
+          "targetModel": "ultramarine_primaris",
+          "mode": "fixed",
+          "eye": [
+            -1.89,
+            -0.32,
+            2.28
+          ],
+          "target": [
+            -0.43,
+            0,
+            1.98
+          ]
+        },
+        {
+          "id": "ultramarine_primaris_pack",
+          "label": "背部动力装置",
+          "tag": "PACK",
+          "targetModel": "ultramarine_primaris",
+          "mode": "fixed",
+          "eye": [
+            -0.74,
+            2.53,
+            2.42
+          ],
+          "target": [
+            0,
+            0.25,
+            2.02
+          ]
+        },
+        {
+          "id": "ultramarine_primaris_lower",
+          "label": "护膝与战靴",
+          "tag": "LEGS",
+          "targetModel": "ultramarine_primaris",
+          "mode": "fixed",
+          "eye": [
+            1.43,
+            -2.37,
+            0.78
+          ],
+          "target": [
+            0,
+            -0.12,
+            0.61
+          ]
+        },
+        {
+          "id": "ultramarine_primaris_fast52_view",
+          "label": "极速混合管线 · Fast52",
+          "tag": "FAST52",
+          "targetModel": "ultramarine_primaris_fast52",
+          "mode": "fixed",
+          "eye": [
+            2.12,
+            -4.02,
+            1.69
+          ],
+          "target": [
+            0,
+            0,
+            1.26
+          ]
+        }
+      ]
+    },
+    {
       "id": "vesper-eras",
       "title": "Vesper Evolution Eras — 蒸汽 · 内燃 · 赛博三时代演变",
       "defaultModel": "vesper_cyber_pbr",
@@ -983,41 +1282,57 @@
     {
       "id": "pelican-aviator",
       "title": "Aviator Biker Pelican — 飞行员机车大白鹈鹕",
-      "defaultModel": "pelican_aviator_biker",
+      "defaultModel": "pelican_aviator_v6_pbr",
       "models": [
         {
+          "id": "pelican_aviator_v6_pbr",
+          "label": "【飞行员机车大白鹈鹕 · v6 终版精雕 PBR】",
+          "url": "./models/pelican-aviator/pelican_aviator_v6_pbr.glb?v=3",
+          "size_bytes": 4073380,
+          "updated": "2026-12-27",
+          "description": "44,020 tris / 3.88 MiB / 14 张内嵌写实贴图 / 243 片独立 3D 羽片 / 7 组可爆炸拆解：收拢双眼重塑眼睑额头、圆润喙脊与皱褶喉囊、腿根短羽、贴体做旧荔枝纹机车皮马甲与真 3D 拉链按扣、精确接地 0.0000m。"
+        },
+        {
+          "id": "pelican_aviator_v6_clay",
+          "label": "【v6 原版灰模对照 · Clay】",
+          "url": "./models/pelican-aviator/pelican_aviator_v6_clay.glb?v=3",
+          "size_bytes": 1088532,
+          "updated": "2026-12-27",
+          "description": "44,020 tris v6 纯灰模基线（保留深灰眼神用于观察视线），与 PBR 终版共享完全一致的三角面坐标与绕序。"
+        },
+        {
           "id": "pelican_aviator_biker",
-          "label": "【飞行员机车大白鹈鹕 · v2 返修版】",
+          "label": "【历史版本 · v2 程序化返修版】",
           "url": "./models/pelican-aviator/pelican_aviator_biker.glb?v=2",
           "size_bytes": 18352684,
           "updated": "2026-12-25",
-          "description": "【v2 返修精雕版】按三视图正交比例从零重构的成年飞行员机车大白鹈鹕（151,450 tris / 17.50 MB / 7 组可爆炸拆解 / 16 组写实 PBR）：肩翼宽 ~42%H、头宽 20%H、喙尖深入领口、马甲下摆 74%H、翼尖 84%H；颈部缓 S 弯与收腹站姿、多截面圆润粉橙长喙与贴合皱褶金橙喉囊、深嵌眼窝眼睑、圆顶旧皮飞行帽与宽额圆角椭圆形镀铬护目镜、椭圆光滑袖窿无空腔贴体机车皮马甲（哑光旧皮 + 领边下摆暖棕磨损 + 3D 拉链按扣）、错落斜搭肩羽/覆羽与紧凑深色主羽翼尖及凹面连贯接地蹼足。"
+          "description": "【v2 历史返修版】151,450 tris / 17.50 MB 程序化高密度建模版本，保留在同展厅供版本演进对比。"
         },
         {
           "id": "pelican_aviator_biker_v1",
-          "label": "【原版基线对照 · v1】",
-          "url": "./models/pelican-aviator/pelican_aviator_biker_v1.glb",
+          "label": "【历史基线 · v1 首版】",
+          "url": "./models/pelican-aviator/pelican_aviator_biker_v1.glb?v=1",
           "size_bytes": 21323292,
           "updated": "2026-12-25",
-          "description": "【v1 原版基线对照】返修前的首版资产（182,198 tris / 20.34 MB），保留在同展厅供与 v2 返修版随时切换对比轮廓、翼羽结构、皮甲贴合度与材质高光差异。"
+          "description": "【v1 原版基线对照】182,198 tris / 20.34 MB 首版资产，保留在同展厅供随时切换回顾。"
         }
       ],
       "presets": [
         {
           "id": "aviator_hero",
-          "label": "英雄 45° 主视角",
+          "label": "英雄 3/4 主视角",
           "tag": "HERO",
-          "targetModel": "pelican_aviator_biker",
+          "targetModel": "pelican_aviator_v6_pbr",
           "mode": "named_scaled",
           "keywordGroups": [
             null
           ],
-          "minScale": 1.0,
+          "minScale": 0.9,
           "mirrorBySideX": false,
           "offsetMult": [
-            -0.66,
+            -0.62,
             0.14,
-            0.88
+            0.92
           ],
           "targetMult": [
             0.0,
@@ -1025,92 +1340,87 @@
             0.0
           ],
           "fallbackEye": [
-            -1.5,
-            0.72,
+            -1.25,
+            0.68,
             1.85
           ],
           "fallbackTarget": [
             0.0,
-            0.58,
+            0.56,
             0.04
           ]
         },
         {
           "id": "aviator_head_goggles",
-          "label": "飞行帽 / 宽额护目镜 / 喙与喉囊",
+          "label": "飞行帽 / 护目镜 / 喙与喉囊",
           "tag": "HEAD",
-          "targetModel": "pelican_aviator_biker",
+          "targetModel": "pelican_aviator_v6_pbr",
           "mode": "named_offset",
           "keywords": [
-            "Aviator_Helmet_Cap",
-            "Aviator_Goggle_Lenses",
-            "Pelican_Gular_Pouch"
+            "Aviator_Helmet_Goggles",
+            "Pelican_Head_Beak"
           ],
           "offset": [
-            -0.72,
+            -0.58,
             0.08,
             0.52
           ],
           "fallbackTarget": [
             0.0,
-            0.96,
-            0.14
+            0.92,
+            0.12
           ]
         },
         {
           "id": "aviator_biker_vest",
           "label": "机车皮马甲 / 翻领铆钉与拉链",
           "tag": "VEST",
-          "targetModel": "pelican_aviator_biker",
+          "targetModel": "pelican_aviator_v6_pbr",
           "mode": "named_offset",
           "keywords": [
-            "Biker_Vest_Shell",
-            "Biker_Vest_Lapels",
-            "Biker_Vest_ZippersRivets"
+            "Biker_Leather_Vest"
           ],
           "offset": [
-            -0.58,
-            0.08,
-            0.72
+            -0.52,
+            0.06,
+            0.68
           ],
           "fallbackTarget": [
             0.0,
-            0.52,
-            0.06
+            0.54,
+            0.04
           ]
         },
         {
-          "id": "aviator_back_yoke",
-          "label": "背面 V 型肩轭 / 收拢黑翼尖",
+          "id": "aviator_wings_back",
+          "label": "背面 V 型肩轭 / 243 片叠羽双翼",
           "tag": "BACK",
-          "targetModel": "pelican_aviator_biker",
+          "targetModel": "pelican_aviator_v6_pbr",
           "mode": "named_offset",
           "keywords": [
-            "Biker_Vest_Shell",
-            "Pelican_WingPrimaries_L",
-            "Pelican_WingPrimaries_R"
+            "Biker_Leather_Vest",
+            "Pelican_Wing_L",
+            "Pelican_Wing_R"
           ],
           "offset": [
             0.42,
-            0.14,
+            0.12,
             -0.95
           ],
           "fallbackTarget": [
             0.0,
             0.5,
-            -0.06
+            -0.04
           ]
         },
         {
           "id": "aviator_webbed_feet",
           "label": "腿根短羽 / 踝部 & 凹面蹼足",
           "tag": "FEET",
-          "targetModel": "pelican_aviator_biker",
+          "targetModel": "pelican_aviator_v6_pbr",
           "mode": "named_offset",
           "keywords": [
-            "Pelican_Legs_Feet",
-            "Pelican_Webbing_R",
-            "Pelican_Claws_R"
+            "Pelican_Legs_Feet"
           ],
           "offset": [
             -0.36,
@@ -1121,6 +1431,290 @@
             0.0,
             0.1,
             0.04
+          ]
+        },
+        {
+          "id": "aviator_v6_clay",
+          "label": "切换 v6 灰模对照",
+          "tag": "CLAY",
+          "targetModel": "pelican_aviator_v6_clay",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            null
+          ],
+          "minScale": 0.9,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            -0.62,
+            0.14,
+            0.92
+          ],
+          "targetMult": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "fallbackEye": [
+            -1.25,
+            0.68,
+            1.85
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.56,
+            0.04
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crimson-vanguard",
+      "title": "猩红重装机甲与悬浮战车 (Crimson Vanguard)",
+      "defaultModel": "crimson_vanguard_mounted",
+      "models": [
+        {
+          "id": "crimson_vanguard_mounted",
+          "label": "【重装机甲骑乘态】Crimson Vanguard Mounted",
+          "url": "./models/crimson-vanguard/crimson_vanguard_mounted.glb?v=1",
+          "size_bytes": 3848184,
+          "updated": "2026-12-21",
+          "description": "2.06m 猩红重装动力甲战士刚体 2-Bone IK 精确骑乘 4.45m 重型机甲悬浮战车：双靴平踏装甲踏板、盆骨稳坐横纹皮座、双拳紧握工业车把、背部双涡喷零穿模越过靠背与尾翼。（已通过 gltfpack -vtf + WebP + Meshopt 无损压缩优化加载）"
+        },
+        {
+          "id": "crimson_vanguard_duo",
+          "label": "【人车并立展台】Crimson Vanguard Duo",
+          "url": "./models/crimson-vanguard/crimson_vanguard_duo.glb?v=1",
+          "size_bytes": 3844940,
+          "updated": "2026-12-21",
+          "description": "2.06m 猩红重装动力甲战士与 4.45m 重型机甲悬浮战车同比例并立展台总成（Trooper_Unit + Hoverbike_Unit 独立语义分层，支持 3D 审查台无穿模全量爆炸拆解）。（已通过 gltfpack -vtf + WebP + Meshopt 无损压缩优化加载）"
+        },
+        {
+          "id": "crimson_hoverbike",
+          "label": "【重型机甲悬浮战车】Crimson Hoverbike",
+          "url": "./models/crimson-vanguard/crimson_hoverbike.glb?v=1",
+          "size_bytes": 2677500,
+          "updated": "2026-12-21",
+          "description": "4.45m 原生重型机甲骑乘级猩红悬浮战车：分体双前掠整流罩与 7 栅垂直进气格栅、发光红灯缝、宽幅机甲踏板与横纹皮座、双巨型橙光等离子悬浮涡轮（1.26m/1.02m）。（已通过 gltfpack -vtf + WebP + Meshopt 无损压缩优化加载）"
+        },
+        {
+          "id": "crimson_trooper",
+          "label": "【重装动力甲战士】Crimson Trooper",
+          "url": "./models/crimson-vanguard/crimson_trooper.glb?v=1",
+          "size_bytes": 2616312,
+          "updated": "2026-12-21",
+          "description": "2.06m 猩红重装动力甲战士（v5 饱满凸面头盔与前倾开放领环）：双斜黑条纹弧面巨型肩甲、发光红 V 形护目镜、裸露液压腹甲、背部双涡喷推进器与宽幅工业战靴。（已通过 gltfpack -vtf + WebP + Meshopt 无损压缩优化加载）"
+        }
+      ],
+      "presets": [
+        {
+          "id": "mounted_hero",
+          "label": "骑乘态 3/4 英雄视角",
+          "tag": "MOUNTED",
+          "targetModel": "crimson_vanguard_mounted",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            [
+              "Trooper_Rider_Unit",
+              "Hoverbike_Mount_Unit"
+            ],
+            [
+              null
+            ]
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.68,
+            0.2,
+            0.92
+          ],
+          "targetMult": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fallbackEye": [
+            3.2,
+            1.65,
+            3.6
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.05,
+            0.0
+          ]
+        },
+        {
+          "id": "mounted_cockpit",
+          "label": "骑乘握把与头盔特写",
+          "tag": "MOUNTED",
+          "targetModel": "crimson_vanguard_mounted",
+          "mode": "named_offset",
+          "keywords": [
+            "Mecha_Hand_L",
+            "Handlebar_RubberGrip_L",
+            "Mecha_Head"
+          ],
+          "offset": [
+            1.35,
+            0.35,
+            1.05
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.55,
+            0.0
+          ]
+        },
+        {
+          "id": "mounted_boots",
+          "label": "战靴踏板与悬浮涡轮",
+          "tag": "MOUNTED",
+          "targetModel": "crimson_vanguard_mounted",
+          "mode": "named_offset",
+          "keywords": [
+            "Mecha_Boot_L",
+            "Footboard_MainDeck_L",
+            "Bike_Turbine_Front"
+          ],
+          "offset": [
+            1.85,
+            0.12,
+            0.85
+          ],
+          "fallbackTarget": [
+            0.55,
+            0.55,
+            -0.2
+          ]
+        },
+        {
+          "id": "duo_hero",
+          "label": "人车并立 3/4 英雄视角",
+          "tag": "DUO",
+          "targetModel": "crimson_vanguard_duo",
+          "mode": "named_scaled",
+          "keywordGroups": [
+            [
+              "Trooper_Unit",
+              "Hoverbike_Unit"
+            ],
+            [
+              null
+            ]
+          ],
+          "minScale": 1.0,
+          "mirrorBySideX": false,
+          "offsetMult": [
+            0.58,
+            0.18,
+            1.08
+          ],
+          "targetMult": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fallbackEye": [
+            2.8,
+            1.55,
+            5.2
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "id": "trooper_visor",
+          "label": "机甲头盔与肩甲特写",
+          "tag": "TROOPER",
+          "targetModel": "crimson_trooper",
+          "mode": "named_offset",
+          "keywords": [
+            "Mecha_Head",
+            "Helmet",
+            "Visor",
+            "Pauldron"
+          ],
+          "offset": [
+            -0.42,
+            0.12,
+            1.15
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.72,
+            0.0
+          ]
+        },
+        {
+          "id": "trooper_jetpack",
+          "label": "背部双涡喷推进器",
+          "tag": "TROOPER",
+          "targetModel": "crimson_trooper",
+          "mode": "named_offset",
+          "keywords": [
+            "Mecha_Jetpack",
+            "Jetpack",
+            "Thruster",
+            "Turbine"
+          ],
+          "offset": [
+            0.45,
+            0.18,
+            -1.45
+          ],
+          "fallbackTarget": [
+            0.0,
+            1.45,
+            -0.25
+          ]
+        },
+        {
+          "id": "bike_prow",
+          "label": "重型战车双前掠整流罩",
+          "tag": "BIKE",
+          "targetModel": "crimson_hoverbike",
+          "mode": "named_offset",
+          "keywords": [
+            "Bike_Front_Fairing",
+            "Bike_Front_Grille",
+            "Headlight",
+            "Fairing"
+          ],
+          "offset": [
+            1.85,
+            0.45,
+            2.25
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.9,
+            1.15
+          ]
+        },
+        {
+          "id": "bike_turbines",
+          "label": "底部双巨型橙光悬浮涡轮",
+          "tag": "BIKE",
+          "targetModel": "crimson_hoverbike",
+          "mode": "named_offset",
+          "keywords": [
+            "Bike_Turbine_Front",
+            "Bike_Turbine_Rear",
+            "Turbine"
+          ],
+          "offset": [
+            2.15,
+            -0.25,
+            1.85
+          ],
+          "fallbackTarget": [
+            0.0,
+            0.48,
+            0.35
           ]
         }
       ]
