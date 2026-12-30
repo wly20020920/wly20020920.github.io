@@ -160,7 +160,99 @@
             1.9
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "heavy-offroad-truck-6x6",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "Hard-Surface Vehicle / Blender 5.2 LTS",
+            "zh": "Hard-Surface Vehicle / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "155K Tris · 127 Parts · 32 WebP PBR · 5.69 MB",
+            "zh": "155K Tris · 127 Parts · 32 WebP PBR · 5.69 MB"
+          }
+        ],
+        "title": {
+          "en": "\"Heavy Off-Road Truck 6×6\" — Armored Box-Body Transport, 3 Live Axles & Blender 5.2 Cycles OptiX",
+          "zh": "《重型越野运输车 6×6》— 装甲货厢、三桥全时越野胎与 Blender 5.2 Cycles OptiX"
+        },
+        "summary": {
+          "en": "Short-wheelbase 6×6 heavy off-road transport truck (10.79 × 2.92 × 3.89 m, 4.02 m exhaust tip) authored in Blender 5.2.6 LTS with 155,336 triangles, 127 modular meshes, 32 embedded WebP PBR textures, matte-black weathered steel armor, 4 upright non-mirrored skull decals, and full-time planetary-hub off-road tires grounded cleanly at Z = 0.000 m.",
+          "zh": "短款 6×6 重型越野运输车（10.79 × 2.92 × 3.89 m，高位排气管顶 4.02 m）：基于 Blender 5.2.6 LTS 构建，含 155,336 三角面、127 组模块化网格、32 张内嵌 WebP PBR 贴图、哑光黑战损装甲与四面正向不镜像骷髅水渍徽标，六只行星轮毂泥地胎精确接地 Z = 0.000 m。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/heavy-truck-6x6-hero.jpg",
+            "alt": "Heavy Off-Road Truck 6x6 armored matte-black transport 3/4 Cycles render",
+            "lightbox": "./assets/heavy-truck-6x6-hero.jpg",
+            "lightboxCaption": "Heavy Off-Road Truck 6×6 — Hero 3/4 Key Art | Blender 5.2 Cycles OptiX (AgX)",
+            "captionEn": "Hero 3/4 Key Art (Blender 5.2 OptiX)",
+            "captionZh": "英雄 3/4 主视觉（Blender 5.2 OptiX）"
+          },
+          {
+            "src": "./assets/heavy-truck-6x6-macros.jpg",
+            "alt": "Heavy Off-Road Truck 6x6 6-panel mechanical and decal macros",
+            "lightbox": "./assets/heavy-truck-6x6-macros.jpg",
+            "lightboxCaption": "Heavy Off-Road Truck 6×6 — 6-Panel Assembly & Decal Macros (Bullbar, LED Roof Rack, Tires, Skulls, Rear Doors)",
+            "captionEn": "6-Panel Assembly & Decal Macros",
+            "captionZh": "6 联局部装配与骷髅徽标微距"
+          },
+          {
+            "src": "./assets/heavy-truck-6x6-turnaround.jpg",
+            "alt": "Heavy Off-Road Truck 6x6 5-view orthographic turnaround",
+            "lightbox": "./assets/heavy-truck-6x6-turnaround.jpg",
+            "lightboxCaption": "Heavy Off-Road Truck 6×6 — 5-View Orthographic Turnaround (Left, Right, Front, Rear, Top)",
+            "captionEn": "5-View Orthographic Turnaround",
+            "captionZh": "5 视图正交定妆照（左/右/前/后/顶）"
+          },
+          {
+            "src": "./assets/heavy-truck-6x6-compare.jpg",
+            "alt": "Heavy Off-Road Truck 6x6 reference alignment comparison sheet",
+            "lightbox": "./assets/heavy-truck-6x6-compare.jpg",
+            "lightboxCaption": "Heavy Off-Road Truck 6×6 — Reference vs 3D Render vs Edge Overlay Alignment Check",
+            "captionEn": "Reference vs 3D Render Alignment",
+            "captionZh": "参考图 / 3D 渲染 / 边缘叠加校准"
+          }
+        ],
+        "points": [
+          {
+            "en": "Passed 24/24 automated GLB QA checks (0 WARN, 0 FAIL): ±0.7% dimensional fidelity against spec, 127/127 TEXCOORD_0 + NORMAL coverage, all 6 mud-terrain tires grounded within 0.000 m, and 0.281 m tandem axle clearance.",
+            "zh": "通过 24/24 自动化 GLB 质检门禁（0 警告 / 0 失败）：三围尺寸误差 ≤0.7%、127/127 网格具完整 UV 与法线、六胎接地误差 0.000 m、后双桥胎间净距 0.281 m。"
+          },
+          {
+            "en": "Compressed from 41.57 MB raw glTF to 5.69 MB PBR (plus 1.06 MB Clay baseline) via gltfpack Meshopt + WebP for instant 360° interactive inspection and decal/chassis verification in 3D Studio.",
+            "zh": "经 gltfpack Meshopt + WebP 从 41.57 MB 压缩至 5.69 MB PBR（另附 1.06 MB 原版灰模对照），在 3D 展厅秒开 360° 实时检视车厢、悬架与徽标。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS",
+          "Cycles OptiX (RTX PRO 6000)",
+          "24/24 GLB QA Pass",
+          "WebP + Meshopt",
+          "PBR + Clay Compare"
+        ],
+        "studioHref": "./demos/model-studio/?project=heavy-offroad-truck-6x6",
+        "btnStudio": {
+          "en": "Inspect Truck PBR & Clay in 3D Studio →",
+          "zh": "进入 3D 展厅对比 6×6 越野车 PBR 与灰模 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=heavy-offroad-truck-6x6",
+        "noteStudio": {
+          "en": "Toggle 6×6 PBR finish vs Clay topology & 5 camera presets",
+          "zh": "支持切换 6×6 PBR 与灰模拓扑对照及 5 组机位预设"
+        }
+      }
     },
     {
       "id": "codex-pelican-aviator",
@@ -294,7 +386,98 @@
             0.04
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "codex-pelican-aviator",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "3D Character Look-Dev / Blender 5.2 LTS",
+            "zh": "3D Character Look-Dev / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "478K Tris · 14 PBR Mats · Meshopt 2.7 MB",
+            "zh": "478K Tris · 14 PBR Mats · Meshopt 2.7 MB"
+          }
+        ],
+        "title": {
+          "en": "\"Codex Aviator Pelican\" — 478K Sculpt PBR Look-Dev, Full-Grain Biker Leather & Blender 5.2 Cycles OptiX",
+          "zh": "《飞行员大白鹈鹕 · Codex 478K 高精精雕》— Blender 5.2 常驻渲染 PBR 材质重塑与灰模对照"
+        },
+        "summary": {
+          "en": "High-density 478K-triangle Aviator Pelican sculpt upgraded on Google Colab G4 (RTX PRO 6000 Blackwell) via our persistent Blender 5.2.6 LTS hot-render daemon: dense pebbled full-grain biker leather vest, 18K brushed gold shades with polarized studio reflections, micro-barb plumage normals, translucent amber pouch, scaly webbed feet, and gltfpack Meshopt delivery (80.2% compression) paired with original clay comparison.",
+          "zh": "基于 Codex 478K 三角面高精雕刻，在 Google Colab G4（RTX PRO 6000 Blackwell）上通过常驻 Blender 5.2.6 LTS 极速渲染器完成全套 PBR 写实升级：32x32 密集荔枝纹全粒面机车皮马甲、18K 刷丝金镜框与偏光墨镜、微距羽枝法线、半透明琥珀喉囊与鳞纹橙色蹼足，经 gltfpack Meshopt 压缩至 2.71 MB（瘦身 80.2%）并保留原版灰模同台对照。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/codex-pelican-hero.jpg",
+            "alt": "Codex Aviator Pelican full-body 3/4 Cycles OptiX studio render",
+            "lightbox": "./assets/codex-pelican-hero.jpg",
+            "lightboxCaption": "Codex Aviator Pelican — Full-Body 3/4 Studio Key Art | Blender 5.2 Cycles OptiX (128 spp)",
+            "captionEn": "Hero 3/4 Key Art (Blender 5.2 OptiX)",
+            "captionZh": "全身 3/4 棚拍主图（Blender 5.2 OptiX）"
+          },
+          {
+            "src": "./assets/codex-pelican-head.jpg",
+            "alt": "Codex Aviator Pelican shades, coral bill and amber pouch portrait macro",
+            "lightbox": "./assets/codex-pelican-head.jpg",
+            "lightboxCaption": "Codex Aviator Pelican — 18K Gold Shades, Sunlit Coral Bill & Amber Pouch Portrait Macro",
+            "captionEn": "Portrait Macro: Shades, Bill & Pouch",
+            "captionZh": "肖像微距：18K 金墨镜、珊瑚长喙与喉囊"
+          },
+          {
+            "src": "./assets/codex-pelican-vest.jpg",
+            "alt": "Codex Aviator Pelican pebbled leather biker vest and nickel zippers macro",
+            "lightbox": "./assets/codex-pelican-vest.jpg",
+            "lightboxCaption": "Codex Aviator Pelican — Pebbled Biker Leather Vest, Brushed Nickel Zippers & Folded Wings",
+            "captionEn": "Pebbled Biker Leather & Nickel Hardware",
+            "captionZh": "荔枝纹机车皮甲与拉丝镍金属拉链微距"
+          },
+          {
+            "src": "./assets/codex-pelican-turnaround.jpg",
+            "alt": "Codex Aviator Pelican 3-view studio turnaround",
+            "lightbox": "./assets/codex-pelican-turnaround.jpg",
+            "lightboxCaption": "Codex Aviator Pelican — Front / Right Profile / Back Orthographic 3-View Turnaround",
+            "captionEn": "3-View Turnaround (Front / Profile / Back)",
+            "captionZh": "三视图定妆照（正面 / 侧面 / 背面）"
+          }
+        ],
+        "points": [
+          {
+            "en": "Authored NumPy-vectorized world-space box UVs and custom procedural tileable OpenGL +Y normal/roughness maps (32x32 pebbled leather grain, anisotropic feather barbs, reptile foot scales, brushed gold & nickel) rendered in 7.7s total on G4 hot-daemon OptiX.",
+            "zh": "采用 NumPy 向量化世界空间 Box-UV 与自研无缝程序化 OpenGL +Y 法线/粗糙度贴图，在 G4 Blender 5.2 热驻留守护进程内仅 7.7 秒即完成全部 6 视角 Cycles OptiX 渲染与双版 GLB 导出。"
+          },
+          {
+            "en": "Compressed from 13.68 MB to 2.71 MB (80.2% savings) via gltfpack EXT_meshopt_compression while preserving all 29 semantic mesh nodes and side-by-side Clay sculpt baseline (1.60 MB) in Three.js 3D Studio.",
+            "zh": "经 gltfpack EXT_meshopt_compression 将 13.68 MB 无损压缩至 2.71 MB，完整保留 29 组语义部件节点，并在 Three.js 3D 展厅内置 1.60 MB 原版素模一键切换对比。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS Hot-Daemon",
+          "Cycles OptiX (RTX PRO 6000)",
+          "gltfpack Meshopt",
+          "PBR + Clay Compare"
+        ],
+        "studioHref": "./demos/model-studio/?project=codex-pelican-aviator",
+        "btnStudio": {
+          "en": "Inspect PBR & Clay in 3D Studio →",
+          "zh": "进入 3D 展厅对比 PBR 与灰模 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=codex-pelican-aviator",
+        "noteStudio": {
+          "en": "Toggle finished PBR look-dev vs original Codex clay sculpt",
+          "zh": "支持在 3D 展厅一键切换 PBR 精修成品与 Codex 原版灰模"
+        }
+      }
     },
     {
       "id": "vesper-hoverbike",
@@ -463,7 +646,98 @@
             0.0
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "vesper-hoverbike",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "Sci-Fi Vehicle & Rider / Blender 5.2 LTS",
+            "zh": "Sci-Fi Vehicle & Rider / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "498K Tris · 4 Models (Ride / Rider / Bike / Clay)",
+            "zh": "498K Tris · 4 Models (Ride / Rider / Bike / Clay)"
+          }
+        ],
+        "title": {
+          "en": "\"Vesper & Sci-Fi Hoverbike\" — Aerospace Pearl-Ceramic Look-Dev, Carbon Chassis & 3-Asset Studio Pack",
+          "zh": "《Vesper 机械骑士 & 科幻双叉悬浮摩托》— 航天珠光陶瓷清漆、碳纤维车架与三模型交互套件"
+        },
+        "summary": {
+          "en": "Futuristic twin-prong Hoverbike (217K tris), standalone Vesper mechanical rider (280K tris), and integrated mounted assembly (498K tris) upgraded from Codex white clay into aerospace pearlescent clearcoat ceramic, brushed CNC aluminum, 2x2 twill carbon weave, smoked sapphire canopy, and glowing ice-cyan LED optics on Google Colab G4 Blender 5.2 Cycles OptiX.",
+          "zh": "整合 Codex 科幻悬浮摩托（217K 面）、Vesper 独立机械骑士（280K 面）与未来骑乘总成（498K 面），在 G4 Blender 5.2 上升级为航天珠光白双层清漆、CNC 拉丝铝锻件、2x2 斜纹碳纤维骨架、烟熏蓝宝石风挡与冰蓝 LED 光学灯条，实现全套三模型加原版白灰模同台交互展示。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/vesper-hoverbike-hero.jpg",
+            "alt": "Vesper mechanical rider on futuristic sci-fi hoverbike 3/4 Cycles render",
+            "lightbox": "./assets/vesper-hoverbike-hero.jpg",
+            "lightboxCaption": "Vesper & Sci-Fi Hoverbike — Mounted Future Ride 3/4 Key Art | Blender 5.2 Cycles OptiX",
+            "captionEn": "Mounted Future Ride 3/4 Hero",
+            "captionZh": "未来骑乘总成 3/4 主视觉"
+          },
+          {
+            "src": "./assets/vesper-hoverbike-rider.jpg",
+            "alt": "Vesper mechanical rider standing studio Cycles render",
+            "lightbox": "./assets/vesper-hoverbike-rider.jpg",
+            "lightboxCaption": "Vesper Mechanical Rider — Standalone 1.85m Bionic Character Studio Render",
+            "captionEn": "Vesper Mechanical Rider (Solo)",
+            "captionZh": "Vesper 机械骑士独立站姿棚拍"
+          },
+          {
+            "src": "./assets/vesper-hoverbike-chassis.jpg",
+            "alt": "Sci-fi twin-prong hoverbike standalone studio Cycles render",
+            "lightbox": "./assets/vesper-hoverbike-chassis.jpg",
+            "lightboxCaption": "Sci-Fi Hoverbike — Standalone Twin-Pod Chassis, Trellis Frame & Rear Twin Drives",
+            "captionEn": "Sci-Fi Hoverbike Chassis (Solo)",
+            "captionZh": "双叉悬浮摩托独立车体棚拍"
+          },
+          {
+            "src": "./assets/vesper-hoverbike-turnaround.jpg",
+            "alt": "Vesper and sci-fi hoverbike 3-view turnaround",
+            "lightbox": "./assets/vesper-hoverbike-turnaround.jpg",
+            "lightboxCaption": "Vesper & Hoverbike — Front / Right Profile / Rear Orthographic 3-View Turnaround",
+            "captionEn": "3-View Turnaround & Twin Thrusters",
+            "captionZh": "三视图定妆照与尾部双推进喷管"
+          }
+        ],
+        "points": [
+          {
+            "en": "All three scenes (mounted ride, solo rider, solo hoverbike) plus original clay baseline processed and Cycles OptiX rendered in 15.0s end-to-end inside our warm Blender 5.2 daemon with zero cold-start overhead.",
+            "zh": "三套独立 .blend 工程加灰模对照在 G4 Blender 5.2 常驻极速渲染器内零冷启动连续跑完，全部 6 张高精 Cycles OptiX 棚拍图与 4 组 GLB 总耗时仅 15.0 秒。"
+          },
+          {
+            "en": "Every interactive WebGL asset compressed via gltfpack Meshopt (Hoverbike 1.76 MB, Vesper Solo 2.31 MB, Mounted Ride 4.00 MB, Clay 2.61 MB) for instant 360° inspection in 3D Studio.",
+            "zh": "全系列经 gltfpack Meshopt 极致压缩（独立车体 1.76 MB、骑士 2.31 MB、骑乘总成 4.00 MB、原版灰模 2.61 MB），浏览器秒开 360° 实时审查。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS",
+          "Cycles OptiX",
+          "Clearcoat + Carbon PBR",
+          "gltfpack Meshopt"
+        ],
+        "studioHref": "./demos/model-studio/?project=vesper-hoverbike",
+        "btnStudio": {
+          "en": "Inspect Rider, Bike & Clay in 3D Studio →",
+          "zh": "进入 3D 展厅体验骑士、悬浮车与灰模 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=vesper-hoverbike",
+        "noteStudio": {
+          "en": "Switch between Mounted PBR, Solo Rider, Solo Bike & Clay",
+          "zh": "支持随时切换未来骑乘 PBR、独立骑士、独立悬浮车与原版白灰模"
+        }
+      }
     },
     {
       "id": "codex-cruiser",
@@ -584,7 +858,98 @@
             0.0
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "codex-cruiser",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "Hard-Surface Vehicle / Blender 5.2 LTS",
+            "zh": "Hard-Surface Vehicle / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "494K Tris · 486 Parts · Meshopt 3.7 MB",
+            "zh": "494K Tris · 486 Parts · Meshopt 3.7 MB"
+          }
+        ],
+        "title": {
+          "en": "\"Vintage V-Twin Cruiser\" — 494K Clay-to-Chrome Automotive PBR Look-Dev & Blender 5.2 Cycles OptiX",
+          "zh": "《复古 V-Twin 重型巡航摩托》— 494K 灰模到牛血红清漆 & 镜面镀铬汽车级 PBR 重塑"
+        },
+        "summary": {
+          "en": "Classic 486-part cruiser motorcycle clay sculpt transformed into showroom automotive PBR: deep metallic oxblood-crimson lacquer clearcoat tank and fenders, mirror-polished chrome twin exhausts and telescopic forks, bead-blasted cast aluminum V-twin cooling fins, cognac pebbled leather saddle, vulcanized rubber tires, and warm halogen headlamp.",
+          "zh": "将 Codex 486 部件、494K 三角面复古巡航摩托纯灰模重塑为展厅级汽车写实 PBR：深酒红金属清漆油箱与挡泥板、镜面镀铬双排气与倒立前叉、喷砂铸铝双缸散热鳍片、干邑棕荔枝纹鞍座、硫化橡胶胎纹与暖光卤素大灯，在 G4 Blender 5.2 Cycles OptiX 上完成全视角棚拍。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/codex-cruiser-hero.jpg",
+            "alt": "Vintage V-Twin Cruiser motorcycle metallic red and chrome 3/4 Cycles render",
+            "lightbox": "./assets/codex-cruiser-hero.jpg",
+            "lightboxCaption": "Vintage V-Twin Cruiser — Showroom 3/4 Studio Key Art | Blender 5.2 Cycles OptiX",
+            "captionEn": "Showroom 3/4 Key Art (OptiX)",
+            "captionZh": "汽车影棚 3/4 主视觉（Cycles OptiX）"
+          },
+          {
+            "src": "./assets/codex-cruiser-engine.jpg",
+            "alt": "Vintage cruiser V-twin finned aluminum engine and chrome exhaust macro",
+            "lightbox": "./assets/codex-cruiser-engine.jpg",
+            "lightboxCaption": "Vintage V-Twin Cruiser — Finned Cast Aluminum Engine Block, Chrome Exhaust & Footboard Macro",
+            "captionEn": "V-Twin Engine & Chrome Exhaust Macro",
+            "captionZh": "V-Twin 风冷双缸引擎与镀铬排气微距"
+          },
+          {
+            "src": "./assets/codex-cruiser-front.jpg",
+            "alt": "Vintage cruiser front headlamp, handlebars and oxblood tank macro",
+            "lightbox": "./assets/codex-cruiser-front.jpg",
+            "lightboxCaption": "Vintage V-Twin Cruiser — Chrome Headlamp, Forks, Oxblood Fuel Tank & Cognac Saddle",
+            "captionEn": "Front Headlamp, Tank & Cockpit",
+            "captionZh": "镀铬圆灯、牛血红油箱与车把特写"
+          },
+          {
+            "src": "./assets/codex-cruiser-turnaround.jpg",
+            "alt": "Vintage cruiser 3-view studio turnaround",
+            "lightbox": "./assets/codex-cruiser-turnaround.jpg",
+            "lightboxCaption": "Vintage V-Twin Cruiser — Front / Left Profile / Rear Orthographic 3-View Turnaround",
+            "captionEn": "3-View Turnaround (Front / Side / Rear)",
+            "captionZh": "三视图定妆照（正视 / 左侧 / 后视）"
+          }
+        ],
+        "points": [
+          {
+            "en": "Semantic material separation across 11 automotive shader groups (including exhaust-collection chrome override) rendered across all 6 Cycles OptiX studio angles in 10.4s on G4 RTX PRO 6000.",
+            "zh": "覆盖全部 11 组语义汽车材质槽（并对双边排气总成精准映射镜面镀铬），G4 热驻留守护进程 10.4 秒完渲 6 视角 Cycles OptiX 与双版 GLB。"
+          },
+          {
+            "en": "gltfpack Meshopt shrinks the 494K-triangle PBR assembly from 14.87 MB to 3.69 MB (75.2% reduction) with original 2.37 MB gray clay baseline preserved for instant studio comparison.",
+            "zh": "gltfpack Meshopt 将 14.87 MB PBR 模型压缩至 3.69 MB（体积立减 75.2%），同展厅保留 2.37 MB 原版纯灰模供直观对比工业倒角与镀铬反射。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS",
+          "Automotive Clearcoat PBR",
+          "Cycles OptiX",
+          "gltfpack Meshopt"
+        ],
+        "studioHref": "./demos/model-studio/?project=codex-cruiser",
+        "btnStudio": {
+          "en": "Inspect Cruiser PBR & Clay in 3D Studio →",
+          "zh": "进入 3D 展厅对比巡航摩托 PBR 与灰模 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=codex-cruiser",
+        "noteStudio": {
+          "en": "Toggle finished PBR look-dev vs original Codex clay sculpt",
+          "zh": "支持在 3D 展厅一键切换 PBR 精修成品与 Codex 原版灰模"
+        }
+      }
     },
     {
       "id": "codex-astartes",
@@ -705,7 +1070,98 @@
             0.0
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "codex-astartes",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "Character Armor Look-Dev / Blender 5.2 LTS",
+            "zh": "Character Armor Look-Dev / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "621K Tris · 2.55 m · Meshopt 5.4 MB",
+            "zh": "621K Tris · 2.55 m · Meshopt 5.4 MB"
+          }
+        ],
+        "title": {
+          "en": "\"Astartes Space Marine\" — 621K Clay Sculpt to Ultramarines Ceramite & Imperial Gold PBR Look-Dev",
+          "zh": "《战锤星际战士 · Astartes》— 621K 灰模精雕到极限战士钴蓝陶钢 & 帝国金 PBR 重塑"
+        },
+        "summary": {
+          "en": "Monumental 2.55 m, 621K-triangle Astartes Space Marine clay sculpt upgraded to battle-worn Macragge cobalt ceramite armor with micro-scratch roughness/normal maps, hammered antique imperial gold trim and sculpted reliefs (winged skull imperialis, laurel wreath pauldron, belt & dorsal skulls), ruby-crimson glowing optics, ribbed elastomer undersuit, and parchment purity seal.",
+          "zh": "2.55 米高、621K 三角面战锤星际战士纯灰模精雕，在 G4 Blender 5.2 上赋予极限战士马库拉格战损微划痕钴蓝陶钢装甲、锻打做旧帝国金肩边与浮雕（胸前翼骨徽、月桂花环肩甲、腰带与背包骸骨）、AgX 校准深红发光目镜、哑光棱纹内衬与羊皮纸纯洁印记。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/codex-astartes-hero.jpg",
+            "alt": "Astartes Space Marine Ultramarines cobalt blue and gold full-body Cycles render",
+            "lightbox": "./assets/codex-astartes-hero.jpg",
+            "lightboxCaption": "Astartes Space Marine — Ultramarines Full-Body 3/4 Key Art | Blender 5.2 Cycles OptiX",
+            "captionEn": "Ultramarines Hero 3/4 Key Art",
+            "captionZh": "极限战士全身 3/4 主视觉"
+          },
+          {
+            "src": "./assets/codex-astartes-bust.jpg",
+            "alt": "Astartes helmet glowing crimson lenses, chest imperialis and purity seal macro",
+            "lightbox": "./assets/codex-astartes-bust.jpg",
+            "lightboxCaption": "Astartes Space Marine — Mk X Helmet Ruby Optics, Winged Skull Imperialis & Purity Seal Macro",
+            "captionEn": "Helmet Optics, Imperialis & Seal Macro",
+            "captionZh": "头盔炽红目镜、胸前翼骨与纯洁印记微距"
+          },
+          {
+            "src": "./assets/codex-astartes-back.jpg",
+            "alt": "Astartes dorsal power pack thrusters and laurel wreath pauldron rear macro",
+            "lightbox": "./assets/codex-astartes-back.jpg",
+            "lightboxCaption": "Astartes Space Marine — Dorsal Power Pack Turbines, Skull Medallion & Laurel Pauldron",
+            "captionEn": "Dorsal Power Pack & Laurel Pauldron",
+            "captionZh": "背部动力背包喷口与月桂花环肩甲微距"
+          },
+          {
+            "src": "./assets/codex-astartes-turnaround.jpg",
+            "alt": "Astartes Space Marine 3-view studio turnaround",
+            "lightbox": "./assets/codex-astartes-turnaround.jpg",
+            "lightboxCaption": "Astartes Space Marine — Front / Profile / Back Orthographic 3-View Turnaround",
+            "captionEn": "3-View Turnaround (Front / Profile / Back)",
+            "captionZh": "三视图定妆照（正面 / 侧面 / 背面）"
+          }
+        ],
+        "points": [
+          {
+            "en": "Mapped all 1,042 sub-meshes across 8 semantic PBR shaders with micro-scratched ceramite, hammered gold, and AgX-calibrated deep crimson optics; full 6-shot Cycles OptiX suite completed in 18.4s on G4.",
+            "zh": "完整映射全角色 1,042 个子部件与 8 组语义 PBR 材质槽（微划痕战损陶钢 + 锻打帝国金 + 炽红发光护目镜），6 视角 Cycles OptiX 在 G4 上 18.4 秒极速出图。"
+          },
+          {
+            "en": "Compressed from 21.21 MB raw glTF to 5.38 MB via gltfpack Meshopt (74.6% reduction) alongside the 3.55 MB original Codex gray clay sculpt for side-by-side 3D Studio inspection.",
+            "zh": "经 gltfpack Meshopt 由 21.21 MB 压缩至 5.38 MB（节省 74.6%），同展厅保留 3.55 MB 原版纯灰模对照雕刻浮雕与盔甲体块。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS",
+          "Weathered Ceramite PBR",
+          "Cycles OptiX",
+          "gltfpack Meshopt"
+        ],
+        "studioHref": "./demos/model-studio/?project=codex-astartes",
+        "btnStudio": {
+          "en": "Inspect Astartes PBR & Clay in 3D Studio →",
+          "zh": "进入 3D 展厅对比星际战士 PBR 与灰模 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=codex-astartes",
+        "noteStudio": {
+          "en": "Toggle finished PBR look-dev vs original Codex clay sculpt",
+          "zh": "支持在 3D 展厅一键切换 PBR 精修成品与 Codex 原版灰模"
+        }
+      }
     },
     {
       "id": "ultramarine-primaris",
@@ -849,7 +1305,99 @@
             1.26
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "ultramarine-primaris",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "3D Character Rig & Animation / Blender 5.2 LTS",
+            "zh": "3D Character Rig & Animation / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "160K Tris · 21 Bones · 3 Actions · 2.62 MB",
+            "zh": "160K Tris · 21 Bones · 3 Actions · 2.62 MB"
+          }
+        ],
+        "title": {
+          "en": "\"Ultramarines Primaris Mk X\" — 21-Bone Rigged Space Marine, 3 NLA Actions & Fast52 Hybrid Pipeline",
+          "zh": "《极限战士 · 原铸星际战士 Mk X》— 21 骨 3 动作绑定与 Fast52 混合管线基线"
+        },
+        "summary": {
+          "en": "2.50 m Ultramarines Primaris Mk X Intercessor rigged with a 21-bone glTF 2.0 skeleton driving 3 seamless NLA actions (Vigil Idle, Tactical March, Guilliman Salute). Pairs the refined Art v2 build (160,225 tris, 9 semantic Ultra_* assemblies, 2.62 MB) with the ultra-fast Blender 5.2 + Hunyuan3D + build123d hybrid pipeline baseline (Fast52, 239,891 tris, 1.62 MB).",
+          "zh": "2.50 米级极限战士原铸星际战士 Mk X 动力甲：21 根 glTF 2.0 骨骼驱动 3 段无缝循环 NLA 动作（警戒待机、战术行军、举拳敬礼）。展厅同台收录精修 Art v2 版（160,225 三角面 / 9 组 Ultra_* 语义部件 / 2.62 MB）与 Blender 5.2 + Hunyuan3D + build123d 极速混合管线基线 Fast52（239,891 三角面 / 1.62 MB）。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/ultramarine-primaris-hero.jpg",
+            "alt": "Ultramarines Primaris Mk X full-body 3/4 studio Cycles render",
+            "lightbox": "./assets/ultramarine-primaris-hero.jpg",
+            "lightboxCaption": "Ultramarines Primaris Mk X — Full-Body 3/4 Key Art | Blender 5.2 Cycles OptiX",
+            "captionEn": "Hero 3/4 Full Body (Blender 5.2 OptiX)",
+            "captionZh": "全身 3/4 主视觉（Blender 5.2 OptiX）"
+          },
+          {
+            "src": "./assets/ultramarine-primaris-head.jpg",
+            "alt": "Ultramarines Primaris Mk X helmet glowing red optics and gold winged skull macro",
+            "lightbox": "./assets/ultramarine-primaris-head.jpg",
+            "lightboxCaption": "Ultramarines Primaris Mk X — Helmet Optics, Skull Stud, Gold Winged Imperialis & Pauldrons Macro",
+            "captionEn": "Helmet Optics, Imperialis & Pauldrons",
+            "captionZh": "头盔目镜、金色翼骨胸徽与肩甲微距"
+          },
+          {
+            "src": "./assets/ultramarine-primaris-pack.jpg",
+            "alt": "Ultramarines Primaris Mk X dorsal power pack rear 3/4 studio render",
+            "lightbox": "./assets/ultramarine-primaris-pack.jpg",
+            "lightboxCaption": "Ultramarines Primaris Mk X — Dorsal Power Pack, Dual Turbine Vents & Rear Armor",
+            "captionEn": "Dorsal Power Pack & Rear Armor",
+            "captionZh": "背部动力背包与重甲后背 3/4 视角"
+          },
+          {
+            "src": "./assets/ultramarine-primaris-turnaround.jpg",
+            "alt": "Ultramarines Primaris Mk X 3-view orthographic turnaround",
+            "lightbox": "./assets/ultramarine-primaris-turnaround.jpg",
+            "lightboxCaption": "Ultramarines Primaris Mk X — Front / Left (+X Omega) / Back 3-View Orthographic Turnaround",
+            "captionEn": "3-View Orthographic Turnaround",
+            "captionZh": "三视图正交定妆照（正 / 左 Ω / 背）"
+          }
+        ],
+        "points": [
+          {
+            "en": "Art v2 sculpt refines helmet brow/vents, sculpted gold winged-skull Imperialis, left Omega & right tactical arrow pauldrons, and clean Mk X power pack across 9 semantic Ultra_* exploded-view groups with 21-bone AnimationMixer playback.",
+            "zh": "Art v2 精修版优化头盔眉弓与格栅、立体锻造帝国金翼骨胸徽、左肩 Ω 战团徽记与右肩战术箭头及背部 Mk X 动力包，9 组 Ultra_* 部件支持爆炸拆解与 21 骨动作播放。"
+          },
+          {
+            "en": "Includes the Fast52 hybrid-pipeline baseline (Blender 5.2 hot-daemon + Hunyuan3D-2 + build123d CAD armor, compressed to 1.62 MB via WebP + Meshopt) inside the same 3D Studio project for side-by-side comparison.",
+            "zh": "同项目内置 Fast52 混合管线基线（Blender 5.2 热驻留 + Hunyuan3D-2 + build123d 参数化装甲，WebP + Meshopt 压至 1.62 MB），供随时切换对比两种建模路线。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS",
+          "21-Bone Rig & 3 NLA Clips",
+          "Hunyuan3D-2 + build123d",
+          "Three.js AnimationMixer",
+          "gltfpack Meshopt"
+        ],
+        "studioHref": "./demos/model-studio/?project=ultramarine-primaris",
+        "btnStudio": {
+          "en": "Inspect & Animate Marine in 3D Studio →",
+          "zh": "进入 3D 展厅预览 21 骨动作 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=ultramarine-primaris",
+        "noteStudio": {
+          "en": "Play 3 seamless actions & toggle Art v2 vs Fast52 baseline",
+          "zh": "支持播放 3 段无缝动作并切换 Art v2 与 Fast52 基线"
+        }
+      }
     },
     {
       "id": "vesper-eras",
@@ -1018,7 +1566,98 @@
             0.0
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "vesper-eras",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "Multi-Era 3D Look-Dev / Blender 5.2 LTS",
+            "zh": "Multi-Era 3D Look-Dev / Blender 5.2 LTS"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "1.60M Total Tris · 3 Eras + Clay Baseline",
+            "zh": "1.60M Total Tris · 3 Eras + Clay Baseline"
+          }
+        ],
+        "title": {
+          "en": "\"Vesper Evolution Eras\" — Steam Brass, Combustion Cafe-Racer & Cyber Hubless Neon 3-Era Collection",
+          "zh": "《Vesper 四时代演变 · 蒸汽 / 内燃 / 赛博》— 160 万面跨时代材质美学与棚拍系列"
+        },
+        "summary": {
+          "en": "Three distinct historical/futuristic iterations of the Vesper rider & motorcycle lineup (1.60M combined triangles across 2,470+ sub-meshes) look-dev rendered in 20.4s on Google Colab G4 Blender 5.2 Cycles OptiX: Victorian British Racing Green enamel & hammered brass/copper boilers (Steam), ivory-crimson cafe-racer lacquer & stainless twin pipes (Combustion), and satin titanium carbon hubless wheel neon (Cyber).",
+          "zh": "围绕 Vesper 机械骑士与座驾打造的三时代演变合集（累计 160 万三角面、2,470+ 机械部件）：维多利亚英国赛车绿烤漆配锻打黄铜/紫铜锅炉（蒸汽时代）、象牙奶白配绯红金属清漆与不锈钢双排气（内燃咖啡赛车时代）、暗钛碳纤维配电光冰蓝无毂轮与玫红脉冲灯（赛博时代），在 G4 Blender 5.2 热驻留渲染器 20.4 秒全量出片。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/vesper-eras-cyber.jpg",
+            "alt": "Vesper Cyber Era hubless wheel neon motorcycle Cycles render",
+            "lightbox": "./assets/vesper-eras-cyber.jpg",
+            "lightboxCaption": "Vesper Era 03 — Cyber Hubless Wheel Motorcycle | Dark Titanium, Cyan & Rose Neon OptiX",
+            "captionEn": "Era 03 · Cyber Hubless Neon",
+            "captionZh": "Era 03 · 赛博无毂环轮霓虹主视觉"
+          },
+          {
+            "src": "./assets/vesper-eras-steam.jpg",
+            "alt": "Vesper Steam Era brass copper boiler and green enamel motorcycle Cycles render",
+            "lightbox": "./assets/vesper-eras-steam.jpg",
+            "lightboxCaption": "Vesper Era 01 — Steam Age | Racing Green Enamel, Hammered Brass & Copper Boiler",
+            "captionEn": "Era 01 · Victorian Steam & Brass",
+            "captionZh": "Era 01 · 维多利亚蒸汽黄铜与绿漆"
+          },
+          {
+            "src": "./assets/vesper-eras-combustion.jpg",
+            "alt": "Vesper Combustion Era ivory and crimson cafe-racer motorcycle Cycles render",
+            "lightbox": "./assets/vesper-eras-combustion.jpg",
+            "lightboxCaption": "Vesper Era 02 — Combustion Age | Ivory & Crimson Cafe-Racer with Twin Stainless Pipes",
+            "captionEn": "Era 02 · Combustion Cafe-Racer",
+            "captionZh": "Era 02 · 复古内燃咖啡赛车主视觉"
+          },
+          {
+            "src": "./assets/vesper-eras-lineup.jpg",
+            "alt": "Vesper 3-era orthographic side profile lineup Steam Combustion Cyber",
+            "lightbox": "./assets/vesper-eras-lineup.jpg",
+            "lightboxCaption": "Vesper Evolution Eras — Side-by-Side Orthographic Profile Comparison (Steam / Combustion / Cyber)",
+            "captionEn": "3-Era Orthographic Profile Lineup",
+            "captionZh": "三时代正交侧视对比定妆表"
+          }
+        ],
+        "points": [
+          {
+            "en": "Custom per-era Cycles OptiX lighting & PBR shaders (hammered brass/copper patina, automotive cream/crimson lacquer, dark titanium + cyan/rose emissive studio reflections) rendered across all 3 eras in 20.4s total.",
+            "zh": "按时代定制专属影棚布光与 PBR 材质体系（锻打黄铜做旧、复古烤漆清漆、赛博双色霓虹地面反射），单次 20.4 秒完成全部三时代 Cycles OptiX 渲染与导出。"
+          },
+          {
+            "en": "All three era assemblies (4.22–4.27 MB each) plus Cyber clay baseline (2.87 MB) compressed via gltfpack Meshopt and switchable live inside a single 3D Studio project.",
+            "zh": "三时代 PBR 总成（各 4.22–4.27 MB）加赛博原版灰模对照（2.87 MB）全数经 gltfpack Meshopt 压缩，在 3D 展厅单项目内无缝一键切换。"
+          }
+        ],
+        "techTags": [
+          "Blender 5.2 LTS",
+          "Multi-Era PBR Look-Dev",
+          "Cycles OptiX",
+          "gltfpack Meshopt"
+        ],
+        "studioHref": "./demos/model-studio/?project=vesper-eras",
+        "btnStudio": {
+          "en": "Explore All 3 Eras & Clay in 3D Studio →",
+          "zh": "进入 3D 展厅畅游三时代与灰模 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=vesper-eras",
+        "noteStudio": {
+          "en": "Switch live between Steam, Combustion, Cyber PBR & Clay",
+          "zh": "支持在 3D 展厅一键切换蒸汽、内燃、赛博 PBR 与灰模对照"
+        }
+      }
     },
     {
       "id": "fenrisian-dreadnought",
@@ -1149,7 +1788,99 @@
             0.0
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "fenrisian-dreadnought",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "3D Mecha Rig & Animation / Cycles OptiX",
+            "zh": "3D Mecha Rig & Animation / Cycles OptiX"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "224,438 Tris · 30 Bones · 4 Actions",
+            "zh": "224,438 Tris · 30 Bones · 4 Actions"
+          }
+        ],
+        "title": {
+          "en": "\"Fenrisian Dreadnought\" — Wolf-Guard Mecha, Secondary-Motion Pelt Rig, 4 NLA Actions & Cloud Cycles OptiX",
+          "zh": "《芬里斯苍狼无畏重装机甲》— 狼皮次级骨骼绑定、4 段 NLA 动作与云端 Cycles OptiX 渲染"
+        },
+        "summary": {
+          "en": "Monumental 3.20 m Fenrisian Wolf-Guard Dreadnought authored procedurally in Blender 4.5 Python (bpy) with 224,438 triangles, 12 PBR materials (including frost-cyan plasma emissive glow_frost_cyan, weathered slate ceramite, dry wolf fur, and Nordic runes), 30-bone skeletal skinning across 30 semantic SkinnedMesh assemblies, and 4 seamless looping NLA animations featuring rear wolf-pelt cloak secondary motion, rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.",
+          "zh": "3.20 米级芬里斯苍狼无畏重装机甲：全程以 Blender 4.5 Python（bpy）程序化精雕（224,438 三角面 / 12 套写实 PBR 材质含冰蓝等离子自发光 glow_frost_cyan、风化灰蓝陶瓷甲、干爽粗粝狼皮与北欧符文铜金），完成 30 根骨骼蒙皮绑定（30 组语义 SkinnedMesh 总成，23.51 MB）与 4 段带背部狼皮披风柔性摆动的无缝循环 NLA 动作，在 Google Colab G4（RTX PRO 6000 Blackwell）完成 160 采样 Cycles OptiX 渲染。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/fenrisian-dreadnought-hero.jpg",
+            "alt": "Fenrisian Dreadnought wolf-guard mecha hero 3/4 studio Cycles render",
+            "lightbox": "./assets/fenrisian-dreadnought-hero.jpg",
+            "lightboxCaption": "Fenrisian Dreadnought — Hero 3/4 Key Art | 1080p Cycles OptiX (160 Samples)",
+            "captionEn": "Hero 3/4 Key Art (1080p · 160 spp)",
+            "captionZh": "英雄 3/4 主视觉（1080p · 160 采样）"
+          },
+          {
+            "src": "./assets/fenrisian-dreadnought-shrine.jpg",
+            "alt": "Fenrisian Dreadnought great-wolf chest sculpture and glowing cyan visor macro",
+            "lightbox": "./assets/fenrisian-dreadnought-shrine.jpg",
+            "lightboxCaption": "Fenrisian Dreadnought — Chest Great-Wolf Shrine, 6-Fang Necklace, Nordic Runes & Frost-Cyan Eyes Macro",
+            "captionEn": "Great-Wolf Shrine & 6-Fang Necklace Macro",
+            "captionZh": "胸前巨狼首、六牙项链与冰蓝眼微距"
+          },
+          {
+            "src": "./assets/fenrisian-dreadnought-reactor.jpg",
+            "alt": "Fenrisian Dreadnought dorsal 16-vane frost-cyan plasma reactor and yellow wolf pauldron",
+            "lightbox": "./assets/fenrisian-dreadnought-reactor.jpg",
+            "lightboxCaption": "Fenrisian Dreadnought — Dorsal 16-Vane Frost-Plasma Reactor, Twin Smokestacks & Yellow Wolf Pauldron",
+            "captionEn": "Dorsal 16-Vane Frost Reactor & Pauldron",
+            "captionZh": "背部 16 叶冰蓝等离子反应炉与黄肩甲微距"
+          },
+          {
+            "src": "./assets/fenrisian-dreadnought-turnaround.jpg",
+            "alt": "Fenrisian Dreadnought 3-view studio turnaround lineup",
+            "lightbox": "./assets/fenrisian-dreadnought-turnaround.jpg",
+            "lightboxCaption": "Fenrisian Dreadnought — Front / Profile / Back Studio Turnaround Lineup",
+            "captionEn": "3-View Turnaround (Front / Profile / Back)",
+            "captionZh": "三视图定妆照（正面 / 侧面 / 背面）"
+          }
+        ],
+        "points": [
+          {
+            "en": "True 3D physical chirality locked across all views: right shoulder (-X, viewer's left in Front) mounts the crimson/black sawtooth pauldron, trophy snarling wolf head, shaggy rear wolf-pelt cloak, and continuous diagonal strap with 3 fang cords; left shoulder (+X) bears the amber-yellow wolf-emblem pauldron. Front centerpiece combines the 3D snarling great-wolf chest sculpture, 6-fang necklace, glowing glow_frost_cyan visor eyes, 16-vane dorsal plasma reactor, Nordic braided rims, compass knee medallions, and wolf-head greave reliefs (exact 3.2000 m height, Y = 0.0000 m grounded).",
+            "zh": "全视角锁定真实 3D 左右手性：右肩（-X，正视图左侧）配备暗红黑锯齿肩甲、战利咆哮狼首、背部层叠狼皮长披风与连续斜挎皮带三牙坠绳；左肩（+X）配备琥珀黄底黑狼头肩甲。胸前立体巨狼首与六牙项圈、冰蓝护目眼、背部 16 叶冰蓝涡轮反应炉、北欧编织金边、罗盘膝章与胫甲狼首浮雕（精确 3.2000 m 身高、Y = 0.0000 m 平底接地）。"
+          },
+          {
+            "en": "30-bone glTF 2.0 skeletal rig (30 semantic SkinnedMesh assemblies, 23.51 MB) including 2 soft secondary-motion cloak bones (Pelt_Cloak_Upper/Lower) driving 4 seamless looping NLA actions (Fenris Prowl Idle 4.0s, Wolf Pack March 3.0s, Frost Claw Rend 3.6s, Allfather Oath 3.33s; 0.00mm/0.000° loop seam) with live Three.js AnimationMixer playback, scrubber, Rest Pose reset, SkinnedMesh-safe explode, and static v1 baseline (19.41 MB) comparison.",
+            "zh": "30 骨 glTF 2.0 蒙皮含 2 根披风次级柔性骨骼（Pelt_Cloak_Upper/Lower），驱动 4 段零接缝循环动作（苍狼警戒 4.0s、狼群行军 3.0s、冰牙撕裂 3.6s、全父誓言 3.33s；0.00mm/0.000°），展厅内置 Three.js AnimationMixer 实时播放、时间轴拖拽、静止原姿复位、蒙皮安全爆炸拆解，并保留 v1 静态基线（19.41 MB）同台对照。"
+          }
+        ],
+        "techTags": [
+          "Blender 4.5 LTS (bpy)",
+          "Cycles OptiX (RTX PRO 6000)",
+          "30-Bone Secondary Rig",
+          "Three.js AnimationMixer",
+          "Automated GLB QA"
+        ],
+        "studioHref": "./demos/model-studio/?project=fenrisian-dreadnought",
+        "btnStudio": {
+          "en": "Inspect & Animate in 3D Studio →",
+          "zh": "进入 3D 展厅预览苍狼动作 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=fenrisian-dreadnought",
+        "noteStudio": {
+          "en": "Live 4-action playback w/ wolf-pelt cloak sway, scrubber & 30-part explode view",
+          "zh": "支持 4 段动作与狼皮披风随动摆动、时间轴拖拽及 30 部件爆炸拆解"
+        }
+      }
     },
     {
       "id": "reliquary-dreadnought",
@@ -1277,7 +2008,99 @@
             0.0
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "reliquary-dreadnought",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "3D Mecha Rig & Animation / Cycles OptiX",
+            "zh": "3D Mecha Rig & Animation / Cycles OptiX"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "213,128 Tris · 28 Bones · 4 Actions",
+            "zh": "213,128 Tris · 28 Bones · 4 Actions"
+          }
+        ],
+        "title": {
+          "en": "\"Reliquary Dreadnought\" — Gothic Cathedral Mecha, Skeletal Rigging, 4 NLA Actions & Cloud Cycles OptiX",
+          "zh": "《圣龛无畏重装机甲》— 哥特式圣龛机甲程序化精雕、骨骼蒙皮、4 段 NLA 动作与云端 Cycles OptiX 渲染"
+        },
+        "summary": {
+          "en": "Monumental 3.20 m gothic-industrial Reliquary Dreadnought built procedurally in Blender 4.5 Python (bpy) with 213,128 triangles, 12 PBR materials (ORM + OpenGL +Y Normal + AO + Emissive), 28-bone skeletal skinning across 29 semantic assemblies, and 4 seamless looping NLA animations (Idle Vigil 4.0s, Heavy March 3.0s, Crusader Smash 3.6s, Sanctuary Salute 3.33s), look-dev rendered on Google Colab G4 (RTX PRO 6000 Blackwell) Cycles OptiX.",
+          "zh": "3.20 米级哥特工业风圣龛无畏重装机甲：全程以 Blender 4.5 Python（bpy）程序化构建（213,128 三角面 / 12 套写实 PBR 材质含 ORM、OpenGL +Y 法线、AO 与自发光），完成 28 根骨骼蒙皮绑定（29 组语义 SkinnedMesh 总成，23.68 MB）与 4 段无缝循环 NLA 动作（待机警戒 4.0s、重装行军 3.0s、铁拳重击 3.6s、圣龛宣誓 3.33s），在 Google Colab G4（RTX PRO 6000 Blackwell）完成 160 采样 Cycles OptiX 渲染。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/reliquary-dreadnought-hero.jpg",
+            "alt": "Reliquary Dreadnought gothic mecha hero 3/4 studio Cycles render",
+            "lightbox": "./assets/reliquary-dreadnought-hero.jpg",
+            "lightboxCaption": "Reliquary Dreadnought — Hero 3/4 Key Art | 1080p Cycles OptiX (160 Samples)",
+            "captionEn": "Hero 3/4 Key Art (1080p · 160 spp)",
+            "captionZh": "英雄 3/4 主视觉（1080p · 160 采样）"
+          },
+          {
+            "src": "./assets/reliquary-dreadnought-cathedral.jpg",
+            "alt": "Reliquary Dreadnought cathedral torso and glowing visor helmet macro",
+            "lightbox": "./assets/reliquary-dreadnought-cathedral.jpg",
+            "lightboxCaption": "Reliquary Dreadnought — Cathedral Chest Tri-Arch, Helmet Visor & Liturgical Brass Trim Macro",
+            "captionEn": "Cathedral Torso & Glowing Helmet Macro",
+            "captionZh": "圣龛胸甲三联拱与头盔橙眼微距"
+          },
+          {
+            "src": "./assets/reliquary-dreadnought-reactor.jpg",
+            "alt": "Reliquary Dreadnought dorsal glowing orange skull reactor and exhaust stacks",
+            "lightbox": "./assets/reliquary-dreadnought-reactor.jpg",
+            "lightboxCaption": "Reliquary Dreadnought — Dorsal 12-Spoke Skull Reactor, Twin Exhaust Stacks & S-Curve Hoses",
+            "captionEn": "Dorsal 12-Spoke Skull Reactor Macro",
+            "captionZh": "背部十二辐骸骨反应炉与双烟囱微距"
+          },
+          {
+            "src": "./assets/reliquary-dreadnought-turnaround.jpg",
+            "alt": "Reliquary Dreadnought 3-view studio turnaround lineup",
+            "lightbox": "./assets/reliquary-dreadnought-turnaround.jpg",
+            "lightboxCaption": "Reliquary Dreadnought — Front / Profile / Back Studio Turnaround Lineup",
+            "captionEn": "3-View Turnaround (Front / Profile / Back)",
+            "captionZh": "三视图定妆照（正面 / 侧面 / 背面）"
+          }
+        ],
+        "points": [
+          {
+            "en": "Cathedral-hull torso with recessed triple lancet arches, skull-crested helm and glowing amber visor, asymmetric saint-niche pauldrons with rear stained-glass windows, dorsal 12-spoke skull reactor with twin exhaust stacks, and hydraulic pistons across knees, ankles, and elbows (exact 3.2000 m height, Y = 0.0000 m grounded).",
+            "zh": "圣龛三联拱胸甲与嵌灯头盔、斜条纹圣徒龛巨型肩甲配背面彩色花窗、背部十二辐炽橙骸骨反应炉与双排气管、双膝骸骨圆章及肘踝液压连杆（精确 3.2000 m 身高、Y = 0.0000 m 平底接地）。"
+          },
+          {
+            "en": "28-bone glTF 2.0 skeletal rig (29 consolidated SkinnedMesh assemblies, 23.68 MB) driving 4 seamless looping NLA actions (0.00mm/0.000° loop seam) with live Three.js AnimationMixer playback, scrubber, speed toggle, Rest Pose reset, SkinnedMesh-safe exploded view, and animated wireframe overlay; static v1 baseline (20.02 MB) preserved for side-by-side comparison.",
+            "zh": "28 骨原生 glTF 2.0 蒙皮驱动 4 段零接缝循环动作（0.00mm/0.000°），展厅内置 Three.js AnimationMixer 实时播放、时间轴拖拽、倍速切换、静止原姿复位、蒙皮安全爆炸拆解与随动线框叠加，并保留 v1 静态基线（20.02 MB）同台对照。"
+          }
+        ],
+        "techTags": [
+          "Blender 4.5 LTS (bpy)",
+          "Cycles OptiX (RTX PRO 6000)",
+          "glTF 2.0 Rig & NLA",
+          "Three.js AnimationMixer",
+          "Automated GLB QA"
+        ],
+        "studioHref": "./demos/model-studio/?project=reliquary-dreadnought",
+        "btnStudio": {
+          "en": "Inspect & Animate in 3D Studio →",
+          "zh": "进入 3D 展厅预览骨骼动作 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=reliquary-dreadnought",
+        "noteStudio": {
+          "en": "Live 4-action playback, timeline scrubber, animated wireframe & exploded view",
+          "zh": "支持 4 段动作实时播放、时间轴拖拽、随动线框与爆炸拆解"
+        }
+      }
     },
     {
       "id": "pelican-aviator",
@@ -1465,7 +2288,99 @@
             0.04
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "pelican-aviator",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "3D Character / Cycles OptiX",
+            "zh": "3D Character / Cycles OptiX"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "44K Tris · 14 PBR Maps · v6 + Clay / v2 / v1",
+            "zh": "44K Tris · 14 PBR Maps · v6 + Clay / v2 / v1"
+          }
+        ],
+        "title": {
+          "en": "\"Aviator Biker Pelican\" — v6 Final Character Sculpt, Leather Vest Tailoring & Multi-Version Evolution",
+          "zh": "《飞行员机车大白鹈鹕 · v6 终版》— 三视图精雕、243 片独立羽片与多版本演进对比"
+        },
+        "summary": {
+          "en": "Final v6 turnaround-matched Aviator Biker Great White Pelican (44,020 tris, 3.88 MiB, 14 embedded PBR textures, 243 individual 3D wing/tail/ankle feathers): tightened eye sockets & sculpted eyelids, fuller forehead/culmen/gular pouch silhouette, fitted distressed pebbled biker leather vest with 3D zippers and snap rivets, and exact Z = 0.000 m grounding. Preserves Clay, v2 (151K tris), and v1 (182K tris) baselines inside 3D Studio.",
+          "zh": "严格对照三视图参考精修的 v6 终版飞行员机车大白鹈鹕（44,020 三角面 / 3.88 MiB / 14 张内嵌 PBR 贴图 / 243 片独立 3D 羽片）：收拢双眼重塑眼睑与额头弧度、圆润喙脊与皱褶金橙喉囊、腿根短羽，以及贴体做旧荔枝纹机车皮马甲与真 3D 拉链按扣，精确接地 0.000 m；同展厅完整保留 v6 灰模、v2（151K 面）与 v1（182K 面）历史版本。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/aviator-pelican-v6-hero.jpg",
+            "alt": "Aviator Biker Great White Pelican v6 full-body 3/4 studio Cycles render",
+            "lightbox": "./assets/aviator-pelican-v6-hero.jpg",
+            "lightboxCaption": "Aviator Biker Pelican v6 — Full-Body 3/4 Key Art | Cycles OptiX",
+            "captionEn": "v6 Hero 3/4 Key Art (Cycles OptiX)",
+            "captionZh": "v6 全身 3/4 主视觉（Cycles OptiX）"
+          },
+          {
+            "src": "./assets/aviator-pelican-v6-head.jpg",
+            "alt": "Aviator Biker Pelican v6 leather helmet, goggles and wrinkled pouch portrait",
+            "lightbox": "./assets/aviator-pelican-v6-head.jpg",
+            "lightboxCaption": "Aviator Biker Pelican v6 — Leather Helmet, Chrome Goggles, Eyelids & Wrinkled Pouch Macro",
+            "captionEn": "v6 Portrait: Helmet, Goggles & Pouch",
+            "captionZh": "v6 头部肖像：飞行帽、护目镜与喉囊"
+          },
+          {
+            "src": "./assets/aviator-pelican-v6-vest.jpg",
+            "alt": "Aviator Biker Pelican v6 biker leather vest zippers and folded wing macro",
+            "lightbox": "./assets/aviator-pelican-v6-vest.jpg",
+            "lightboxCaption": "Aviator Biker Pelican v6 — Distressed Pebbled Leather Vest, 3D Zippers & Shingled Feathers",
+            "captionEn": "v6 Vest: Lapels, 3D Zippers & Feathers",
+            "captionZh": "v6 皮甲微距：大翻领、3D 拉链与叠羽"
+          },
+          {
+            "src": "./assets/aviator-pelican-v6-turnaround.jpg",
+            "alt": "Aviator Biker Pelican v6 3-view studio turnaround lineup",
+            "lightbox": "./assets/aviator-pelican-v6-turnaround.jpg",
+            "lightboxCaption": "Aviator Biker Pelican v6 — Front / Right Profile / Back Orthographic 3-View Turnaround",
+            "captionEn": "v6 3-View Turnaround (Front / Side / Back)",
+            "captionZh": "v6 三视图定妆照（正面 / 侧面 / 背面）"
+          }
+        ],
+        "points": [
+          {
+            "en": "Refined v6 anatomy & wardrobe: 243 sculpted wing/tail/ankle-covert feathers layered over smooth folded-wing cores, rounded salmon-peach bill & draped ochre gular pouch, distressed pebbled leather vest with open curved armholes, notched lapels, welt pockets, back V-yoke, and 3D zipper hardware across 7 exploded-view groups.",
+            "zh": "全面重构 v6 形体与穿戴细节：243 片独立飞羽/覆羽/尾羽与腿根短羽贴合收翼曲面，圆润粉橙长喙与下垂皱褶喉囊，做旧荔枝纹皮马甲配光滑椭圆袖窿、缺口大翻领、斜插袋、背面 V 型肩轭与真 3D 拉链，共 7 组语义爆炸拆解。"
+          },
+          {
+            "en": "Passed zero-degenerate-triangle glTF export checks (44,020 tris, 14 embedded PBR maps, 3.88 MiB PBR + 1.04 MiB Clay baseline) with preserved historical v2 (17.50 MB) and v1 (20.34 MB) builds selectable live in 3D Studio.",
+            "zh": "通过零退化三角面 glTF 导出校验（44,020 tris / 14 内嵌贴图 / 3.88 MiB PBR + 1.04 MiB 灰模），同时保留历史 v2（17.50 MB）与 v1（20.34 MB）在 3D 展厅供一键切换回顾演进。"
+          }
+        ],
+        "techTags": [
+          "Blender 4.5 LTS (bpy)",
+          "Cycles OptiX (RTX PRO 6000)",
+          "glTF 2.0 PBR / ORM",
+          "Conformal Garment Math",
+          "Three.js 3D Studio"
+        ],
+        "studioHref": "./demos/model-studio/?project=pelican-aviator",
+        "btnStudio": {
+          "en": "Inspect Aviator Pelican v6 in 3D Studio →",
+          "zh": "进入 3D 展厅赏析飞行员鹈鹕 v6 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=pelican-aviator",
+        "noteStudio": {
+          "en": "Switch between v6 PBR, v6 Clay, v2 & v1 baselines w/ 7-group explode",
+          "zh": "支持一键切换 v6 PBR、v6 灰模、v2 与 v1 历史版本及 7 组爆炸拆解"
+        }
+      }
     },
     {
       "id": "crimson-vanguard",
@@ -1717,7 +2632,99 @@
             0.35
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "crimson-vanguard",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "Hard-Surface Mecha & Vehicle / Cycles",
+            "zh": "Hard-Surface Mecha & Vehicle / Cycles"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "296K Tris · 4 Models · WebP Meshopt 12.99 MB",
+            "zh": "296K Tris · 4 Models · WebP Meshopt 12.99 MB"
+          }
+        ],
+        "title": {
+          "en": "\"Crimson Vanguard\" — 2.06 m Power-Armor Trooper, 4.45 m Heavy Hoverbike & 2-Bone IK Mounted Duo",
+          "zh": "《猩红先锋》— 2.06 m 重装动力甲战士、4.45 m 悬浮战车与 2-Bone IK 骑乘套件"
+        },
+        "summary": {
+          "en": "Four-model sci-fi combat showcase pairing a weathered crimson heavy power-armor trooper (2.06 m, 183,736 tris, 20 Mecha_* assemblies) with a twin-turbine armored hoverbike (4.45 m, 16 Bike_* assemblies). Delivered in Mounted 2-Bone IK riding stance, Duo side-by-side display, standalone Hoverbike, and standalone Trooper — compressed from 84.3 MiB raw down to 12.99 MB total via gltfpack (-vtf) WebP + Meshopt.",
+          "zh": "四模型科幻重装组合：战损猩红动力甲战士（2.06 m / 183,736 三角面 / 20 组 Mecha_* 部件）与双巨型涡轮悬浮战车（4.45 m / 16 组 Bike_* 部件），完整交付骑乘态、人车并立展台、独立悬浮战车与独立战士四套模型；经 gltfpack (-vtf) + WebP + Meshopt 由 84.3 MiB 压缩至合计 12.99 MB。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/crimson-vanguard-mounted.jpg",
+            "alt": "Crimson Vanguard power-armor trooper riding heavy hoverbike beauty render",
+            "lightbox": "./assets/crimson-vanguard-mounted.jpg",
+            "lightboxCaption": "Crimson Vanguard — Mounted 2-Bone IK Riding Assembly | 296K Tris Beauty Render",
+            "captionEn": "Mounted 2-Bone IK Riding Assembly",
+            "captionZh": "2-Bone IK 精确骑乘总成主图"
+          },
+          {
+            "src": "./assets/crimson-vanguard-duo.jpg",
+            "alt": "Crimson Vanguard trooper standing beside heavy hoverbike duo render",
+            "lightbox": "./assets/crimson-vanguard-duo.jpg",
+            "lightboxCaption": "Crimson Vanguard — Trooper & Heavy Hoverbike Side-by-Side Scale Duo",
+            "captionEn": "Trooper & Hoverbike Scale Duo",
+            "captionZh": "人车并立等比例展台主图"
+          },
+          {
+            "src": "./assets/crimson-vanguard-hoverbike.jpg",
+            "alt": "Crimson Vanguard heavy hoverbike standalone studio render",
+            "lightbox": "./assets/crimson-vanguard-hoverbike.jpg",
+            "lightboxCaption": "Crimson Vanguard — 4.45 m Heavy Hoverbike, 7-Slat Intake & Dual Plasma Turbines",
+            "captionEn": "Heavy Hoverbike (Solo Chassis)",
+            "captionZh": "4.45 m 悬浮战车独立车体"
+          },
+          {
+            "src": "./assets/crimson-vanguard-trooper.jpg",
+            "alt": "Crimson Vanguard power-armor trooper 3-view turnaround",
+            "lightbox": "./assets/crimson-vanguard-trooper.jpg",
+            "lightboxCaption": "Crimson Vanguard — 2.06 m Power-Armor Trooper Front / Left / Back Turnaround",
+            "captionEn": "Trooper 3-View Turnaround",
+            "captionZh": "重装动力甲战士三视图定妆照"
+          }
+        ],
+        "points": [
+          {
+            "en": "Exact rigid 2-Bone IK riding fit (0.000 m grip error): flat-planted armored boots on deck footboards, pelvis seated on ribbed leather saddle, twin fists locked onto CNC handlebars, and dorsal dual-jetpack clearing the tail fairing with zero clipping.",
+            "zh": "刚体 2-Bone IK 精确骑乘贴合（握把误差 0.000 m）：双靴平踏装甲踏板、盆骨稳坐横纹皮座、双拳紧锁车把、背部双涡喷零穿模越过靠背与尾翼。"
+          },
+          {
+            "en": "Recompressed all 4 GLBs with gltfpack -vtf (floating-point UVs, zero texture-warp warnings) + WebP + Meshopt: Mounted 3.85 MB, Duo 3.84 MB, Hoverbike 2.68 MB, Trooper 2.62 MB — preserving all 8 camera presets and Mecha_*/Bike_* explode hierarchy.",
+            "zh": "全部 4 组 GLB 启用 gltfpack -vtf 浮点 UV 压缩（零纹理扭曲警告）+ WebP + Meshopt（骑乘 3.85 MB / 并立 3.84 MB / 战车 2.68 MB / 战士 2.62 MB），完整保留 8 组特写机位与 36 部件爆炸拆解。"
+          }
+        ],
+        "techTags": [
+          "Blender bpy (IK Fit)",
+          "Hard-Surface PBR",
+          "gltfpack -vtf Meshopt",
+          "4-Model Studio Suite",
+          "36-Part Explode View"
+        ],
+        "studioHref": "./demos/model-studio/?project=crimson-vanguard",
+        "btnStudio": {
+          "en": "Inspect All 4 Crimson Models in 3D Studio →",
+          "zh": "进入 3D 展厅体验全部 4 套猩红模型 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=crimson-vanguard",
+        "noteStudio": {
+          "en": "Switch Mounted, Duo, Hoverbike & Trooper w/ 8 camera presets",
+          "zh": "支持切换骑乘、并立、悬浮战车与战士及 8 组特写预设"
+        }
+      }
     },
     {
       "id": "pelican-hero",
@@ -1831,7 +2838,99 @@
             0.02
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "cardKey": "pelican",
+        "date": "2026.12",
+        "badges": [
+          {
+            "className": "badge",
+            "role": "rank-badge",
+            "en": "3D Sculpture / Cycles OptiX",
+            "zh": "3D Sculpture / Cycles OptiX"
+          },
+          {
+            "className": "badge badge-live",
+            "i18nKey": "badgeLive3d",
+            "en": "Interactive 3D Studio",
+            "zh": "3D 交互审查台"
+          },
+          {
+            "className": "badge",
+            "en": "123,694 Tris · 19 PBR Mats",
+            "zh": "123,694 Tris · 19 PBR Mats"
+          }
+        ],
+        "title": {
+          "en": "\"Harbor Sentinel\" Great White Pelican — Procedural Blender 4.5 Organic Sculpture & Cloud Cycles OptiX Look-Dev",
+          "zh": "《海港哨兵 · 大白鹈鹕》— Blender 4.5 纯程序化生物雕塑与云端 Cycles OptiX 渲染"
+        },
+        "summary": {
+          "en": "Museum-grade Great White Pelican (Pelecanus onocrotalus) perched on a weathered coastal harbor timber piling, 3-strand twisted mooring rope, barnacle-studded basalt tide rock, and matte black marble brass plinth. Authored purely in Blender 4.5 Python (bpy) and rendered on Google Colab G4 (RTX PRO 6000 Blackwell) with custom-derived OpenGL +Y normal & glTF ORM PBR texture sets.",
+          "zh": "博物馆收藏级大白鹈鹕（Pelecanus onocrotalus）高精 3D 雕塑：栖息于风化银灰海港木桩、三股绞合麻绳、附着藤壶的湿润玄武岩礁石与拉丝黄铜嵌边黑大理石底座之上。全程以 Blender 4.5 Python（bpy）程序化构建，并在 Google Colab G4（RTX PRO 6000 Blackwell）上完成 160 采样 Cycles OptiX 渲染与全套 OpenGL +Y 法线/ORM PBR 派生。"
+        },
+        "gallery": [
+          {
+            "src": "./assets/pelican-hero-studio.jpg",
+            "alt": "Harbor Sentinel Great White Pelican museum studio Cycles render",
+            "lightbox": "./assets/pelican-hero-studio.jpg",
+            "lightboxCaption": "Harbor Sentinel — Great White Pelican | Museum Studio 1080p Cycles OptiX (160 Samples)",
+            "captionEn": "Museum Studio Key Art (1080p · 160 spp)",
+            "captionZh": "博物馆棚拍主图（1080p · 160 采样）"
+          },
+          {
+            "src": "./assets/pelican-hero-golden.jpg",
+            "alt": "Harbor Sentinel Great White Pelican golden-hour coastal Cycles render",
+            "lightbox": "./assets/pelican-hero-golden.jpg",
+            "lightboxCaption": "Harbor Sentinel — Great White Pelican | Golden-Hour Coastal Lighting (160 Samples)",
+            "captionEn": "Golden-Hour Coastal Lighting (1080p · 160 spp)",
+            "captionZh": "黄金时段海岸暮光主图（1080p · 160 采样）"
+          },
+          {
+            "src": "./assets/pelican-hero-turnaround.jpg",
+            "alt": "Harbor Sentinel Great White Pelican 6-view turnaround and macro sheet",
+            "lightbox": "./assets/pelican-hero-turnaround.jpg",
+            "lightboxCaption": "Harbor Sentinel — Great White Pelican | 6-View Turnaround & Anatomical Macro Sheet",
+            "captionEn": "6-View Turnaround & Webbed Feet / Beak Macros",
+            "captionZh": "6 视角展示表与全蹼足/喙部特写"
+          },
+          {
+            "src": "./assets/pelican-hero-macro-head.jpg",
+            "alt": "Harbor Sentinel Great White Pelican head, coral beak, amber gular pouch macro",
+            "lightbox": "./assets/pelican-hero-macro-head.jpg",
+            "lightboxCaption": "Harbor Sentinel — Great White Pelican | Head, Coral Culmen, Amber Gular Pouch & Eye Catchlight Macro",
+            "captionEn": "Macro Portrait: Beak, Amber Pouch & Eye",
+            "captionZh": "头部、珊瑚喙脊、黄金喉囊与眼神光微距"
+          }
+        ],
+        "points": [
+          {
+            "en": "Built 200+ individually sculpted closed-manifold 3D wing, tail, mantle, and nuchal crest feathers with aligned barb UVs, unified coral-culmen & slate spoon-bill with downturned hook, translucent amber gular pouch, and 4-toed totipalmate webbed feet gripping the harbor piling.",
+            "zh": "构建 200+ 根独立封闭流形 3D 飞羽/覆羽/尾羽与枕部冠羽，配齐珊瑚喙脊+蓝灰侧板+弯钩喙尖一体化勺状上喙、半透明琥珀喉囊与紧抓木桩的四趾全蹼足（总计 123,694 三角面）。"
+          },
+          {
+            "en": "Derived 19 glTF 2.0-native PBR material sets (Albedo + OpenGL +Y Normal + packed ORM) from custom W1/W2/W3/W4 feather, timber, basalt, and marble libraries; passed zero-error GLB structural audit (min_y = 0.0000m, 8 semantic exploded-view groups).",
+            "zh": "基于自建 W1/W2/W3/W4 羽毛、旧木、玄武岩与大理石素材库派生 19 套 glTF 2.0 原生 PBR 材质（Albedo + OpenGL +Y Normal + 打包 ORM），通过 GLB 自动化拓扑审计（精确接地 0.0000m，8 组语义层级可一键爆炸拆解）。"
+          }
+        ],
+        "techTags": [
+          "Blender 4.5 LTS (bpy)",
+          "Cycles OptiX (RTX PRO 6000)",
+          "glTF 2.0 PBR / ORM",
+          "Three.js 3D Studio",
+          "Automated GLB QA"
+        ],
+        "studioHref": "./demos/model-studio/?project=pelican-hero",
+        "btnStudio": {
+          "en": "Inspect 3D Pelican in Studio →",
+          "zh": "进入 3D 展厅 360° 赏析大白鹈鹕 →"
+        },
+        "liveWorkbenchUrl": "http://wanliyanghecloud.dpdns.org:8095/?project=pelican-hero",
+        "noteStudio": {
+          "en": "Interactive 360° PBR viewer, wireframe & 8-group exploded view",
+          "zh": "支持 360° 实时旋转、线框模式、8 组结构爆炸拆解与特写机位"
+        }
+      }
     },
     {
       "id": "pelican-v11",
@@ -2035,7 +3134,10 @@
             1.25
           ]
         }
-      ]
+      ],
+      "homepage": {
+        "omitAutoCard": true
+      }
     }
   ]
 }
